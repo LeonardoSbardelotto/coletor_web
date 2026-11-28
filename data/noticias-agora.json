@@ -1,15 +1,147 @@
 {
  "mercado": {},
- "hoje": [],
+ "hoje": [
+  {
+   "titulo": "Itaú (ITUB4), BB Seguridade (BBSE3) e outras três ações para investir, segundo a Terra Investimentos",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZDlERERjWTA2b3JvQTZvS3Y5QU9wZG5TLU5JWUVwcEFuMmVkU1VvX05PcmNhdlVSSm9MZ0lJajRhclc2ekcyQmJJcXFXM2FqMEo1NzdtajFxQlpMdnhoU1h1YzJoWG5kMVg4bGJ0aEQyaUk1eThNUWc0QWZCNGppV25FYWZyTW8xenA2LW5MZHdPekFCdFZPYTBJeE1KMWsyamZXNjRxb3VmZXhhMGdvNG9NOEpmUjFudHNzNzRpZw?oc=5",
+   "publicado": "2026-11-28T11:50-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BBSE3",
+    "ITUB4"
+   ]
+  },
+  {
+   "titulo": "Se em 40 anos o Brasil cresceu menos que outros países, algo deve mudar, diz David Feffer, da Suzano",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/entrevista-david-feffer-suzano-crescimento-brasil/",
+   "publicado": "2026-11-28T12:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "SUZB3"
+   ]
+  },
+  {
+   "titulo": "IA será como a eletricidade, mas a transição no emprego será dolorosa, diz David Feffer, da Suzano",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/entrevista-david-feffer-presidente-conselho-suzano-ia-emprego-dignidade/",
+   "publicado": "2026-11-28T12:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": [
+    "SUZB3"
+   ]
+  },
+  {
+   "titulo": "Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUROUHl4aTliVEVROGN2Um1DV2VISVRaaGltVTVmd0RhQ3VlOUxPNkR5dExzNV9TSWZoN19mR1VHZkw1alNaaFpJQXJmTTUwZEJOeU02UUYwN3JzelZueEpDUEdPdGlJRXF5bEFLZEljVEZqWDFlVThRV3VhMzBkdjRjc3hxTGFoN2h0M3JteEV1NDJyaUFqczYtNW9DNDdFX0RBUnpWcWN3RFhybjNhN3FHU3I5dnFieDYw0gHAAUFVX3lxTE9mVkc5UktiQV9CTEpna0ljVzFrTzFNNFdRZUR2cWZVeHpSQWZESGk2Umg2aGpPLVBWVDJZNlFNa3VKVFZaV1dMZ205NVBOSWlnRnBNM19NdlEyMzQ4enR1dmFtc0xLUGtpUXFfdDcySHVteEtlRVl4amlXaXNfR3g5aGtod182N0dIcXN2Znh5Q3ZHbURqSE5NdVB2ajFmM2VUMWd1QUxQNTNxeTdudzB4N2RHMFV2Nm93b3FsQXVydA?oc=5",
+   "publicado": "2026-11-28T13:39-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  }
+ ],
  "enviadas": [],
- "atualizado_em": "2026-11-28T11:05-03:00",
+ "atualizado_em": "2026-11-28T14:32-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha"
+  "Folha",
+  "InfoMoney",
+  "Money Times"
  ],
- "noticias": []
+ "noticias": [
+  {
+   "titulo": "Ceron vai comandar transição com Trabuco e discutir agenda além do ajuste fiscal",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUROUHl4aTliVEVROGN2Um1DV2VISVRaaGltVTVmd0RhQ3VlOUxPNkR5dExzNV9TSWZoN19mR1VHZkw1alNaaFpJQXJmTTUwZEJOeU02UUYwN3JzelZueEpDUEdPdGlJRXF5bEFLZEljVEZqWDFlVThRV3VhMzBkdjRjc3hxTGFoN2h0M3JteEV1NDJyaUFqczYtNW9DNDdFX0RBUnpWcWN3RFhybjNhN3FHU3I5dnFieDYw0gHAAUFVX3lxTE9mVkc5UktiQV9CTEpna0ljVzFrTzFNNFdRZUR2cWZVeHpSQWZESGk2Umg2aGpPLVBWVDJZNlFNa3VKVFZaV1dMZ205NVBOSWlnRnBNM19NdlEyMzQ4enR1dmFtc0xLUGtpUXFfdDcySHVteEtlRVl4amlXaXNfR3g5aGtod182N0dIcXN2Znh5Q3ZHbURqSE5NdVB2ajFmM2VUMWd1QUxQNTNxeTdudzB4N2RHMFV2Nm93b3FsQXVydA?oc=5",
+   "publicado": "2026-11-28T13:39-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Na nova 'economia feminina' da China, mulheres transformam homens em entretenimento",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/na-nova-economia-feminina-da-china-mulheres-transformam-homens-em-entretenimento.shtml",
+   "publicado": "2026-11-28T12:12-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Se em 40 anos o Brasil cresceu menos que outros países, algo deve mudar, diz David Feffer, da Suzano",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/entrevista-david-feffer-suzano-crescimento-brasil/",
+   "publicado": "2026-11-28T12:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "SUZB3"
+   ]
+  },
+  {
+   "titulo": "IA será como a eletricidade, mas a transição no emprego será dolorosa, diz David Feffer, da Suzano",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/entrevista-david-feffer-presidente-conselho-suzano-ia-emprego-dignidade/",
+   "publicado": "2026-11-28T12:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": [
+    "SUZB3"
+   ]
+  },
+  {
+   "titulo": "Itaú (ITUB4), BB Seguridade (BBSE3) e outras três ações para investir, segundo a Terra Investimentos",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZDlERERjWTA2b3JvQTZvS3Y5QU9wZG5TLU5JWUVwcEFuMmVkU1VvX05PcmNhdlVSSm9MZ0lJajRhclc2ekcyQmJJcXFXM2FqMEo1NzdtajFxQlpMdnhoU1h1YzJoWG5kMVg4bGJ0aEQyaUk1eThNUWc0QWZCNGppV25FYWZyTW8xenA2LW5MZHdPekFCdFZPYTBJeE1KMWsyamZXNjRxb3VmZXhhMGdvNG9NOEpmUjFudHNzNzRpZw?oc=5",
+   "publicado": "2026-11-28T11:50-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BBSE3",
+    "ITUB4"
+   ]
+  },
+  {
+   "titulo": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+   "publicado": "2026-11-28T11:34-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  }
+ ]
 }
