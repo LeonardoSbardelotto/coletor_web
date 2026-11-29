@@ -1,27 +1,37 @@
 {
  "mercado": {},
- "hoje": [],
+ "hoje": [
+  {
+   "titulo": "Pendências da reforma tributária geram pedido de adiamento e colocam ajuste fiscal em risco",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/pendencias-da-reforma-tributaria-geram-pedido-de-adiamento-e-colocam-ajuste-fiscal-em-risco.shtml",
+   "publicado": "2026-11-28T23:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  }
+ ],
  "enviadas": [],
- "atualizado_em": "2026-11-28T18:43-03:00",
+ "atualizado_em": "2026-11-28T23:41-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Exame",
   "Folha"
  ],
  "noticias": [
   {
-   "titulo": "É preciso levar a China a sério no agro",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/marcos-jank/e-preciso-levar-a-china-a-serio-no-agro/",
-   "publicado": "2026-11-28T17:00-03:00",
+   "titulo": "Pendências da reforma tributária geram pedido de adiamento e colocam ajuste fiscal em risco",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/pendencias-da-reforma-tributaria-geram-pedido-de-adiamento-e-colocam-ajuste-fiscal-em-risco.shtml",
+   "publicado": "2026-11-28T23:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO"
+    "DI"
    ],
    "tickers": []
   }
