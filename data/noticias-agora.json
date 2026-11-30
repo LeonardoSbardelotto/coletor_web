@@ -2,73 +2,214 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "C&A, Renner, Pão de Açúcar: como as gigantes do varejo estão se preparando para o fim da escala 6x1",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/cea-renner-pao-de-acucar-varejo-fim-escala-6x1/",
-   "publicado": "2026-11-30T05:30-03:00",
+   "titulo": "Dólar termina novembro em R$ 5,56 e sobe 2,3% no mês; leilão do BC não deu alívio",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3R2REZoaC1GUk9BQjV0cWN6SDZxQkZoUWgtempUZHlWXzNVeDNfSDhSQ0thRzhQaHduUjRNcnlHRUdvWkx1OU5VNGFuajlucndGYVBPbEtLRFZDV2V4Z2ZjZFBEUS0zRjRHUmtPRzVMNmk5Qm5ud1BZNUtWZ1doTTJjVGJqSWJkS1lnU1RuajBiU0poenIxanIyZ1h6cmc3cGF2ZUg3NHNUalR5czgzNA?oc=5",
+   "publicado": "2026-11-30T17:45-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "MRV lidera altas do Ibovespa hoje com salto de 15%; apenas uma ação cai",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcHVtQUZGQ1BHbDBIZGtmSXBWSk1NOVBzYUJGTU8xdEpkdXloOVNSQ21Dd2doZ0RXRjNZTzZRUnlkRVpGX2xLa2w2SXZIMm53Z0tvblZmcmdLa0c1RjJnTXF3bEQzQ0FrdTN4Sko3S2t4ell6SF92dG0tREZ1QUxIVURfZWJMdTZBQjg0MThrNm9xdFAzTGVOR1lmWlEwSnE5RWUwUG1ka3B0SlItOUdzMi1WZ0lvb2UxeEtiSXd6LXJMajlXaU9ZeFpRcVhDRmYtZDhn?oc=5",
+   "publicado": "2026-11-30T17:52-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros têm queda firme após Caged reforçar perspectiva de cortes da Selic",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1ZlaVNYTDZUMUl0WU5UT3FQREJlenZrcHFoYkc2ZkcxQjMzQXN5V0hqQ1kzVDlFR3hISU9uZDZYN2RpRlRkV2d5TVc1NlRDLV9mNWlkVmZCajBobGJSbEVTNHFHVnFUUjRYOHJrS3NDRmtKNnFoZjFFNF9OaHRGSlZEWjVlZ0MwSUJ3blhVS09mX0NzTTM0eUozWkNxWFQ0aDZEalltZDcyTW5STWt0LUJ3Y2NQNGpqRExrZWhaaDFsZHpxTTN6RF9GclFMckdXX1pyZtIB4wFBVV95cUxQOWlxYmFxczBNSmVOeWxLVHMwRnNNYjd6MWRpWkdMOW9UdWlvbzFvMnQ5VGRwVDdrZE9SUWFlRlNXZkNJQlBXWnQ5WWNUX3JneXhPQ19SOFJTWEFfZDhPV1pPb1VtaE04dWpURnYxdlBIN2tRYVRabXV5MGk2MkczZnVmZU9iVlR6VWlPUVk3VTl3bGJZN1RsSjJmMWVWRjR6RFhEbE90QmRZdm9TRXU1RGF1emJtSWdsOXNXT0hJakRIcUJnYWlxUDVWbjQ2OVV6eGpkbkZxMmNmZWh1SENxdXg1aw?oc=5",
+   "publicado": "2026-11-30T17:52-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
     "DI"
    ],
+   "tickers": []
+  },
+  {
+   "titulo": "Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/entrevista-grazielle-parenti-sustentabilidade-vale-mudancas-climaticas/",
+   "publicado": "2026-11-30T18:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
    "tickers": [
-    "LREN3"
+    "VALE3"
    ]
   },
   {
-   "titulo": "Ações globais ampliam a alta após melhor semana desde 2023; dólar ganha força",
-   "fonte": "Bloomberg Línea",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3NZUkZFdEdDQVRxaFdORUg1OThoQ0kxQkhBVzRGeDFVbUw1bnkxZE56aE1ScEJ3TGtkMzVvOUdQdjFYUHU0WE5pM29laVpwb2theFpWTGpxNUpFam9kcGFrY09VOWd0WUdxanBnU19CM242bTNDZFRDaWhpc0dmM0VtNlhPRGtNalJ5dmtSOWlMUUs4NVY0ckkxRjFMSzIySTlWU0FnazEteWdvLXhpNXNrRjk4NkZmZGQyMtIB0AFBVV95cUxPYkRybVNXaGVnTWkteUhUV3hsRk9QSXJYekh1NVNybGV0dGhsMlgzSU1FMEtpRHdHM0NiTGswbnhwc3BNWkFzeG1ONVA3bjllMVR1X1EtTXZNVDZtaFl5bUMtY0pkRzdrbko1ZzZoZlpSOTZRMXk2ZlpNUmItWktCNUNzb1FLTHNETFh5bTNreXpOT2h1aTV1WFN0cWZQLWVmT1JVb3FPUVExY3ZBcjVKM0xhTzliSFBzSzM0ZGRKd2NoZFg3ZUlCRGNkUkwwdVY2?oc=5",
-   "publicado": "2026-11-30T05:32-03:00",
-   "impacto": "medio",
+   "titulo": "Dólar e Ibovespa: o que esperar do mercado em dezembro de 2026",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYldZblF0b2RvZTJMNW1UR0JlNmZNSDBxOHdSU0EtQ1ZSV1hLRlRLTUFUOE51dUQydHE2aFpyVFh5UUNtUUJDYWNkX0c3bHdZV1YwOXNJWXd6RnR4X2VDYWctMlUxQjRfUDFNSmZPU21tYU4zOC11d3J6dGhmeVVhZFIyQk9ZRDVnWEc5REJ5S2NrdzRLREtVUy1nNnFZQkFOWWh3bGFFZWktTkw4Z1BidkdZWHpsQlNuaEQ1WUxoY2g3NElFRm9zZ0hjWGRyZmRFalliSWxyTWFOUnVfWXRWMUgtTkItSlZrcnJnODBzcGlpb0cw?oc=5",
+   "publicado": "2026-11-30T18:20-03:00",
+   "impacto": "alto",
    "ativos": [
+    "WIN",
     "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Tempo real: Ibovespa acompanha Boletim Focus e Caged; veja os destaques desta segunda-feira (30)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLdGpoamZSSFREZDlQNlBBb1ZnSWtiNVNOdHNCaTRPZFZfa2Z0TkhIanZXS0JpX2x4YzJESEtoT1ZuR1hneEs0VVM3cnJpZC1DV0xjeWg1WEJFcXJabW50Z1hPR3FEUWFr?oc=5",
-   "publicado": "2026-11-30T06:15-03:00",
+   "titulo": "Ibovespa avança 1% e mantém fôlego após ‘efeito Trabuco’; dólar sobe a R$ 5,56",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXBHRmgtTmhzd05CcDRpdV9ZQnllb3huUG10RGloMVItWXJPQ2ZtT0ZHamVkYk15LTF4T05Hem1WUFhQSkpqTlZPM1R3N3JHcXZoMWhVaXJRa0ltcHA3cUNTTHZ2a2h3WF83dTRNVHp1OW5fSC03VG1MS1VkakRFT3VEX09ueEhpUFdBN0pSb1A1UEx6aEZIczhRNFAwYVF0NFFkS3VpQ2VIXzRfb3JGeDhjdlN3NG9jcHA2eF9GYmJWbTlwUWFQaEdR0gHPAUFVX3lxTFB0MzZLWGoxUlhpc0VIZ1R0Wi1vdkJoazFYZlp4N3NHdTE1V2JjWnViRW9rR0xvVHY4Nmt4NUplZzhRNl8tWWNaWFR4QjlLOW03QnBZNU43QzhPS1hxZ3EwLS1LbW9YNERZVHRGM0h1QWRpZHY1bktlT1VyTlZTSW43T1NuYkNvRzRnUWU3a051YWRneTNJSE1oXzF6MGV3ZVJoZlFOQ0dTc0F3TEduSXZmbU1LUk1PbkpFZ3NzaXBnQmxEcXR5dFlOMnN6QUVIdw?oc=5",
+   "publicado": "2026-11-30T18:21-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "A virada de roteiro que fez o Ibovespa ter 2º melhor mês do ano – e os desafios agora",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMnAtZlAxMjlHaWhFQ0Exd1RyUHJOQWxLR05yWHNpWDhKdGcwdmI2eVVGbHhqQnNmQWxwa05aaTBhU1ZmaVE2NzlvMUs0U0xzZlktQ2pWN2NZejFEMWFWR2E1ZmZUbU9RejUwaVUtbTZ0TnlvOFptU2RfWFlpZmxwdWR0TmRGcml5c0l2ZDNoeV9qU3R2RGdBcXJWUWhvVEk3d3JBMEFJczJ3Ulg0elNGcnJTOEhfWEh0UVVkUWdoUdIBxAFBVV95cUxOUUpWaTF4NVNQdWFPZHNZR3NUNmI5bGN4aVhGUmlHTVRzSTE1a3AzME5qMVJFcFZuTk9lbE5hUVI1TjNSWkU0cGJ5NkVNbUlRTnlLbTFBeXVGXzNDWVM0ajhJY2xmV2lnTmlaTGRnMjZmLUU3STQ4NnhqQ3lIVlM2d2c4dDhmT1pJMmZERy1ncU1OT3JrcUt1eTJaWnRxbENkVkZKU201akxhUzZQSjRvZ0JqajVmN2w4QmNFRGF0NTBaSW5w?oc=5",
+   "publicado": "2026-11-30T18:26-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa acumula alta de mais de 6% em novembro e recupera os 178 mil pontos",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0TmZnT1gzamhVamExUmo0RHhkTEpJVW52cUdXVVIzYTA1RXphMFZXeXhFN3kwMFFoaV96TEpVMVRlUmRnTnM4LVJ4eWxxYTg5Q0tjVWxaS0VmT01GcnBVc3daVDJJZw?oc=5",
+   "publicado": "2026-11-30T18:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar e Ibovespa têm novembro turbulento e esperam sinais positivos da Fazenda em dezembro",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEtTUEs2a2E4WTBndVkzaWNoSndHZVJsSnZISUdtMDQwc01HZ0FUQnh2MXZaZ0lwS0dwWS1JTW1nY0pHSWdGdnBxOUJKOHg5aURxejE2SF9sVnd4NmlnWE42SDVreDNKU0k3dVp4UGdWSktsdkQ2MEx2eWtaQlNlMHdDRy1xUUFSMnFFTWFDY3BLbExGVmxhenpNMEgxbWs0UmNJNXh5c3RCdUlEZ3UtODExbkRXbUFwYWtGUXF6N1RuSDFQYTV3bUJoRFEzVDlxLXdXMlZETUlyRHFya05GTVk2LUI2UTlsS25UaXNn?oc=5",
+   "publicado": "2026-11-30T18:31-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa passa dos 178 mil pontos; dólar sobe quase 1% e vai a R$ 5,56",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScTFoZTFneXg4WThQM2Q5Q1VoNVBOVkFLZFZQMkh6MlZQeFBxYWdQSjJrTnRlc3dzOHBjWXZPT0hiM29RWGJBdFoxY1p0YTFCVU5VdWNucXVnUE55aUtqX2oyQ053VW5WekdZ?oc=5",
+   "publicado": "2026-11-30T18:33-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Trabuco conversa com líder do PT na Câmara em meio a críticas a ajuste fiscal",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-conversa-com-lider-do-pt-na-camara-em-meio-a-criticas-a-ajuste-fiscal.shtml",
+   "publicado": "2026-11-30T18:58-03:00",
+   "impacto": "medio",
+   "ativos": [
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2lxc3JvSGVCTjlaV2ZobmFaSkU0U0ZSY0oyUERjUjFyOWJmcWZjOW1YdWU2cGhIQ0hqRC1XOF9kQkNRUjBsYXdTcTFOM3FlTTI2dnNSSnRNYkVxNkVaS3RabnRJc2ctaFJnNUtFc2s2ZnJncjlpWlp4ajBHdFhXV1VoUGt5Tm13Z0NNVGhCYXBQcV9nd0l0Vy1uZGhUMlVaWEpRMGlrSnVKQS0zd05lNDUwTQ?oc=5",
-   "publicado": "2026-11-30T06:30-03:00",
+   "titulo": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+   "publicado": "2026-11-30T19:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Relator do projeto fiscal sugere PEC de controle de despesas administrativas, emendas e precatórios",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/relator-do-projeto-fiscal-sugere-pec-de-controle-de-despesas-administrativas-emendas-e-precatorios/",
+   "publicado": "2026-11-30T19:08-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Magalu sobe 127% em novembro e lidera virada do Ibovespa; veja altas e quedas do mês",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2lrblNTTzQ3MGEyZHFvR1h0WElaZnNqWVR1emthY1FORUZSZ3BaYU02clAxZlRkMzFYTTY1eFhySnd0cV9UdXFQWlJOS2x2emlvNWdoR2xoWDlpUXd6WVlMX1piczhQeHR2X2dEbl9hR0N3V3VOUTJ6Nkg2dTV6ZklPbno2UVlIcEhpNWRaWS0tYTcteERkMVZOQ0ZOWHI2aFJVV0s3YmhqMmU4MjUwTUtLZDctbFNK?oc=5",
+   "publicado": "2026-11-30T19:10-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "MGLU3"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-11-30T07:00-03:00",
+ "atualizado_em": "2026-11-30T19:35-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
   "Exame",
   "Folha",
   "InfoMoney",
-  "Money Times"
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+   "titulo": "Magalu sobe 127% em novembro e lidera virada do Ibovespa; veja altas e quedas do mês",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2lrblNTTzQ3MGEyZHFvR1h0WElaZnNqWVR1emthY1FORUZSZ3BaYU02clAxZlRkMzFYTTY1eFhySnd0cV9UdXFQWlJOS2x2emlvNWdoR2xoWDlpUXd6WVlMX1piczhQeHR2X2dEbl9hR0N3V3VOUTJ6Nkg2dTV6ZklPbno2UVlIcEhpNWRaWS0tYTcteERkMVZOQ0ZOWHI2aFJVV0s3YmhqMmU4MjUwTUtLZDctbFNK?oc=5",
+   "publicado": "2026-11-30T19:10-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "MGLU3"
+   ]
+  },
+  {
+   "titulo": "Relator do projeto fiscal sugere PEC de controle de despesas administrativas, emendas e precatórios",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/relator-do-projeto-fiscal-sugere-pec-de-controle-de-despesas-administrativas-emendas-e-precatorios/",
+   "publicado": "2026-11-30T19:08-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-   "publicado": "2026-11-30T06:51-03:00",
+   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+   "publicado": "2026-11-30T19:02-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -77,64 +218,155 @@
    "tickers": []
   },
   {
-   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2lxc3JvSGVCTjlaV2ZobmFaSkU0U0ZSY0oyUERjUjFyOWJmcWZjOW1YdWU2cGhIQ0hqRC1XOF9kQkNRUjBsYXdTcTFOM3FlTTI2dnNSSnRNYkVxNkVaS3RabnRJc2ctaFJnNUtFc2s2ZnJncjlpWlp4ajBHdFhXV1VoUGt5Tm13Z0NNVGhCYXBQcV9nd0l0Vy1uZGhUMlVaWEpRMGlrSnVKQS0zd05lNDUwTQ?oc=5",
-   "publicado": "2026-11-30T06:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "titulo": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "publicado": "2026-11-30T06:24-03:00",
+   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+   "publicado": "2026-11-30T19:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
     "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Tempo real: Ibovespa acompanha Boletim Focus e Caged; veja os destaques desta segunda-feira (30)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLdGpoamZSSFREZDlQNlBBb1ZnSWtiNVNOdHNCaTRPZFZfa2Z0TkhIanZXS0JpX2x4YzJESEtoT1ZuR1hneEs0VVM3cnJpZC1DV0xjeWg1WEJFcXJabW50Z1hPR3FEUWFr?oc=5",
-   "publicado": "2026-11-30T06:15-03:00",
+   "titulo": "Trabuco conversa com líder do PT na Câmara em meio a críticas a ajuste fiscal",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-conversa-com-lider-do-pt-na-camara-em-meio-a-criticas-a-ajuste-fiscal.shtml",
+   "publicado": "2026-11-30T18:58-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa passa dos 178 mil pontos; dólar sobe quase 1% e vai a R$ 5,56",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ScTFoZTFneXg4WThQM2Q5Q1VoNVBOVkFLZFZQMkh6MlZQeFBxYWdQSjJrTnRlc3dzOHBjWXZPT0hiM29RWGJBdFoxY1p0YTFCVU5VdWNucXVnUE55aUtqX2oyQ053VW5WekdZ?oc=5",
+   "publicado": "2026-11-30T18:33-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ações globais ampliam a alta após melhor semana desde 2023; dólar ganha força",
-   "fonte": "Bloomberg Línea",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3NZUkZFdEdDQVRxaFdORUg1OThoQ0kxQkhBVzRGeDFVbUw1bnkxZE56aE1ScEJ3TGtkMzVvOUdQdjFYUHU0WE5pM29laVpwb2theFpWTGpxNUpFam9kcGFrY09VOWd0WUdxanBnU19CM242bTNDZFRDaWhpc0dmM0VtNlhPRGtNalJ5dmtSOWlMUUs4NVY0ckkxRjFMSzIySTlWU0FnazEteWdvLXhpNXNrRjk4NkZmZGQyMtIB0AFBVV95cUxPYkRybVNXaGVnTWkteUhUV3hsRk9QSXJYekh1NVNybGV0dGhsMlgzSU1FMEtpRHdHM0NiTGswbnhwc3BNWkFzeG1ONVA3bjllMVR1X1EtTXZNVDZtaFl5bUMtY0pkRzdrbko1ZzZoZlpSOTZRMXk2ZlpNUmItWktCNUNzb1FLTHNETFh5bTNreXpOT2h1aTV1WFN0cWZQLWVmT1JVb3FPUVExY3ZBcjVKM0xhTzliSFBzSzM0ZGRKd2NoZFg3ZUlCRGNkUkwwdVY2?oc=5",
-   "publicado": "2026-11-30T05:32-03:00",
-   "impacto": "medio",
-   "ativos": [
     "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "C&A, Renner, Pão de Açúcar: como as gigantes do varejo estão se preparando para o fim da escala 6x1",
+   "titulo": "Dólar e Ibovespa têm novembro turbulento e esperam sinais positivos da Fazenda em dezembro",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/cea-renner-pao-de-acucar-varejo-fim-escala-6x1/",
-   "publicado": "2026-11-30T05:30-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEtTUEs2a2E4WTBndVkzaWNoSndHZVJsSnZISUdtMDQwc01HZ0FUQnh2MXZaZ0lwS0dwWS1JTW1nY0pHSWdGdnBxOUJKOHg5aURxejE2SF9sVnd4NmlnWE42SDVreDNKU0k3dVp4UGdWSktsdkQ2MEx2eWtaQlNlMHdDRy1xUUFSMnFFTWFDY3BLbExGVmxhenpNMEgxbWs0UmNJNXh5c3RCdUlEZ3UtODExbkRXbUFwYWtGUXF6N1RuSDFQYTV3bUJoRFEzVDlxLXdXMlZETUlyRHFya05GTVk2LUI2UTlsS25UaXNn?oc=5",
+   "publicado": "2026-11-30T18:31-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa acumula alta de mais de 6% em novembro e recupera os 178 mil pontos",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0TmZnT1gzamhVamExUmo0RHhkTEpJVW52cUdXVVIzYTA1RXphMFZXeXhFN3kwMFFoaV96TEpVMVRlUmRnTnM4LVJ4eWxxYTg5Q0tjVWxaS0VmT01GcnBVc3daVDJJZw?oc=5",
+   "publicado": "2026-11-30T18:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "A virada de roteiro que fez o Ibovespa ter 2º melhor mês do ano – e os desafios agora",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMnAtZlAxMjlHaWhFQ0Exd1RyUHJOQWxLR05yWHNpWDhKdGcwdmI2eVVGbHhqQnNmQWxwa05aaTBhU1ZmaVE2NzlvMUs0U0xzZlktQ2pWN2NZejFEMWFWR2E1ZmZUbU9RejUwaVUtbTZ0TnlvOFptU2RfWFlpZmxwdWR0TmRGcml5c0l2ZDNoeV9qU3R2RGdBcXJWUWhvVEk3d3JBMEFJczJ3Ulg0elNGcnJTOEhfWEh0UVVkUWdoUdIBxAFBVV95cUxOUUpWaTF4NVNQdWFPZHNZR3NUNmI5bGN4aVhGUmlHTVRzSTE1a3AzME5qMVJFcFZuTk9lbE5hUVI1TjNSWkU0cGJ5NkVNbUlRTnlLbTFBeXVGXzNDWVM0ajhJY2xmV2lnTmlaTGRnMjZmLUU3STQ4NnhqQ3lIVlM2d2c4dDhmT1pJMmZERy1ncU1OT3JrcUt1eTJaWnRxbENkVkZKU201akxhUzZQSjRvZ0JqajVmN2w4QmNFRGF0NTBaSW5w?oc=5",
+   "publicado": "2026-11-30T18:26-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa avança 1% e mantém fôlego após ‘efeito Trabuco’; dólar sobe a R$ 5,56",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXBHRmgtTmhzd05CcDRpdV9ZQnllb3huUG10RGloMVItWXJPQ2ZtT0ZHamVkYk15LTF4T05Hem1WUFhQSkpqTlZPM1R3N3JHcXZoMWhVaXJRa0ltcHA3cUNTTHZ2a2h3WF83dTRNVHp1OW5fSC03VG1MS1VkakRFT3VEX09ueEhpUFdBN0pSb1A1UEx6aEZIczhRNFAwYVF0NFFkS3VpQ2VIXzRfb3JGeDhjdlN3NG9jcHA2eF9GYmJWbTlwUWFQaEdR0gHPAUFVX3lxTFB0MzZLWGoxUlhpc0VIZ1R0Wi1vdkJoazFYZlp4N3NHdTE1V2JjWnViRW9rR0xvVHY4Nmt4NUplZzhRNl8tWWNaWFR4QjlLOW03QnBZNU43QzhPS1hxZ3EwLS1LbW9YNERZVHRGM0h1QWRpZHY1bktlT1VyTlZTSW43T1NuYkNvRzRnUWU3a051YWRneTNJSE1oXzF6MGV3ZVJoZlFOQ0dTc0F3TEduSXZmbU1LUk1PbkpFZ3NzaXBnQmxEcXR5dFlOMnN6QUVIdw?oc=5",
+   "publicado": "2026-11-30T18:21-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar e Ibovespa: o que esperar do mercado em dezembro de 2026",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYldZblF0b2RvZTJMNW1UR0JlNmZNSDBxOHdSU0EtQ1ZSV1hLRlRLTUFUOE51dUQydHE2aFpyVFh5UUNtUUJDYWNkX0c3bHdZV1YwOXNJWXd6RnR4X2VDYWctMlUxQjRfUDFNSmZPU21tYU4zOC11d3J6dGhmeVVhZFIyQk9ZRDVnWEc5REJ5S2NrdzRLREtVUy1nNnFZQkFOWWh3bGFFZWktTkw4Z1BidkdZWHpsQlNuaEQ1WUxoY2g3NElFRm9zZ0hjWGRyZmRFalliSWxyTWFOUnVfWXRWMUgtTkItSlZrcnJnODBzcGlpb0cw?oc=5",
+   "publicado": "2026-11-30T18:20-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/entrevista-grazielle-parenti-sustentabilidade-vale-mudancas-climaticas/",
+   "publicado": "2026-11-30T18:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "VALE3"
+   ]
+  },
+  {
+   "titulo": "MRV lidera altas do Ibovespa hoje com salto de 15%; apenas uma ação cai",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcHVtQUZGQ1BHbDBIZGtmSXBWSk1NOVBzYUJGTU8xdEpkdXloOVNSQ21Dd2doZ0RXRjNZTzZRUnlkRVpGX2xLa2w2SXZIMm53Z0tvblZmcmdLa0c1RjJnTXF3bEQzQ0FrdTN4Sko3S2t4ell6SF92dG0tREZ1QUxIVURfZWJMdTZBQjg0MThrNm9xdFAzTGVOR1lmWlEwSnE5RWUwUG1ka3B0SlItOUdzMi1WZ0lvb2UxeEtiSXd6LXJMajlXaU9ZeFpRcVhDRmYtZDhn?oc=5",
+   "publicado": "2026-11-30T17:52-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros têm queda firme após Caged reforçar perspectiva de cortes da Selic",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1ZlaVNYTDZUMUl0WU5UT3FQREJlenZrcHFoYkc2ZkcxQjMzQXN5V0hqQ1kzVDlFR3hISU9uZDZYN2RpRlRkV2d5TVc1NlRDLV9mNWlkVmZCajBobGJSbEVTNHFHVnFUUjRYOHJrS3NDRmtKNnFoZjFFNF9OaHRGSlZEWjVlZ0MwSUJ3blhVS09mX0NzTTM0eUozWkNxWFQ0aDZEalltZDcyTW5STWt0LUJ3Y2NQNGpqRExrZWhaaDFsZHpxTTN6RF9GclFMckdXX1pyZtIB4wFBVV95cUxQOWlxYmFxczBNSmVOeWxLVHMwRnNNYjd6MWRpWkdMOW9UdWlvbzFvMnQ5VGRwVDdrZE9SUWFlRlNXZkNJQlBXWnQ5WWNUX3JneXhPQ19SOFJTWEFfZDhPV1pPb1VtaE04dWpURnYxdlBIN2tRYVRabXV5MGk2MkczZnVmZU9iVlR6VWlPUVk3VTl3bGJZN1RsSjJmMWVWRjR6RFhEbE90QmRZdm9TRXU1RGF1emJtSWdsOXNXT0hJakRIcUJnYWlxUDVWbjQ2OVV6eGpkbkZxMmNmZWh1SENxdXg1aw?oc=5",
+   "publicado": "2026-11-30T17:52-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Petróleo fecha em queda e amplia perdas em novembro após sessão volátil",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcUlJWV9QSWZZVjM2V0x6Yi1FZDVJS1VxemJuUFpyTXNDOGNrakpkRFh2T01UMFdpRENVQUtKWll3dm9vZS15VDI4NXgxRTFjMk1jZllmbzVGZkI3M1owcEU5UGYxbmVVX3NfaVpUaUczblBoR2NoT3JZcjY4dEJjaWpLTTVfYlU3T2Vvb0dMNzA3aDVlUE02SkYwTU9Mdy1BbmVtNFIwWWdKODZOM21BV05ubmI1YU0xeGtsaVhpSnI2QkUwenpGSw?oc=5",
+   "publicado": "2026-11-30T17:48-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
-    "DI"
+    "WDO"
    ],
-   "tickers": [
-    "LREN3"
-   ]
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar termina novembro em R$ 5,56 e sobe 2,3% no mês; leilão do BC não deu alívio",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3R2REZoaC1GUk9BQjV0cWN6SDZxQkZoUWgtempUZHlWXzNVeDNfSDhSQ0thRzhQaHduUjRNcnlHRUdvWkx1OU5VNGFuajlucndGYVBPbEtLRFZDV2V4Z2ZjZFBEUS0zRjRHUmtPRzVMNmk5Qm5ud1BZNUtWZ1doTTJjVGJqSWJkS1lnU1RuajBiU0poenIxanIyZ1h6cmc3cGF2ZUg3NHNUalR5czgzNA?oc=5",
+   "publicado": "2026-11-30T17:45-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
   }
  ]
 }
