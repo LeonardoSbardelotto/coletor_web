@@ -1,28 +1,140 @@
 {
  "mercado": {},
- "hoje": [],
+ "hoje": [
+  {
+   "titulo": "C&A, Renner, Pão de Açúcar: como as gigantes do varejo estão se preparando para o fim da escala 6x1",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/cea-renner-pao-de-acucar-varejo-fim-escala-6x1/",
+   "publicado": "2026-11-30T05:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": [
+    "LREN3"
+   ]
+  },
+  {
+   "titulo": "Ações globais ampliam a alta após melhor semana desde 2023; dólar ganha força",
+   "fonte": "Bloomberg Línea",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3NZUkZFdEdDQVRxaFdORUg1OThoQ0kxQkhBVzRGeDFVbUw1bnkxZE56aE1ScEJ3TGtkMzVvOUdQdjFYUHU0WE5pM29laVpwb2theFpWTGpxNUpFam9kcGFrY09VOWd0WUdxanBnU19CM242bTNDZFRDaWhpc0dmM0VtNlhPRGtNalJ5dmtSOWlMUUs4NVY0ckkxRjFMSzIySTlWU0FnazEteWdvLXhpNXNrRjk4NkZmZGQyMtIB0AFBVV95cUxPYkRybVNXaGVnTWkteUhUV3hsRk9QSXJYekh1NVNybGV0dGhsMlgzSU1FMEtpRHdHM0NiTGswbnhwc3BNWkFzeG1ONVA3bjllMVR1X1EtTXZNVDZtaFl5bUMtY0pkRzdrbko1ZzZoZlpSOTZRMXk2ZlpNUmItWktCNUNzb1FLTHNETFh5bTNreXpOT2h1aTV1WFN0cWZQLWVmT1JVb3FPUVExY3ZBcjVKM0xhTzliSFBzSzM0ZGRKd2NoZFg3ZUlCRGNkUkwwdVY2?oc=5",
+   "publicado": "2026-11-30T05:32-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Tempo real: Ibovespa acompanha Boletim Focus e Caged; veja os destaques desta segunda-feira (30)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLdGpoamZSSFREZDlQNlBBb1ZnSWtiNVNOdHNCaTRPZFZfa2Z0TkhIanZXS0JpX2x4YzJESEtoT1ZuR1hneEs0VVM3cnJpZC1DV0xjeWg1WEJFcXJabW50Z1hPR3FEUWFr?oc=5",
+   "publicado": "2026-11-30T06:15-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2lxc3JvSGVCTjlaV2ZobmFaSkU0U0ZSY0oyUERjUjFyOWJmcWZjOW1YdWU2cGhIQ0hqRC1XOF9kQkNRUjBsYXdTcTFOM3FlTTI2dnNSSnRNYkVxNkVaS3RabnRJc2ctaFJnNUtFc2s2ZnJncjlpWlp4ajBHdFhXV1VoUGt5Tm13Z0NNVGhCYXBQcV9nd0l0Vy1uZGhUMlVaWEpRMGlrSnVKQS0zd05lNDUwTQ?oc=5",
+   "publicado": "2026-11-30T06:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  }
+ ],
  "enviadas": [],
- "atualizado_em": "2026-11-29T21:15-03:00",
+ "atualizado_em": "2026-11-30T07:00-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha"
+  "Exame",
+  "Folha",
+  "InfoMoney",
+  "Money Times"
  ],
  "noticias": [
   {
-   "titulo": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "titulo": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-   "publicado": "2026-11-29T20:03-03:00",
+   "publicado": "2026-11-30T06:51-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2lxc3JvSGVCTjlaV2ZobmFaSkU0U0ZSY0oyUERjUjFyOWJmcWZjOW1YdWU2cGhIQ0hqRC1XOF9kQkNRUjBsYXdTcTFOM3FlTTI2dnNSSnRNYkVxNkVaS3RabnRJc2ctaFJnNUtFc2s2ZnJncjlpWlp4ajBHdFhXV1VoUGt5Tm13Z0NNVGhCYXBQcV9nd0l0Vy1uZGhUMlVaWEpRMGlrSnVKQS0zd05lNDUwTQ?oc=5",
+   "publicado": "2026-11-30T06:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "publicado": "2026-11-30T06:24-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Tempo real: Ibovespa acompanha Boletim Focus e Caged; veja os destaques desta segunda-feira (30)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLdGpoamZSSFREZDlQNlBBb1ZnSWtiNVNOdHNCaTRPZFZfa2Z0TkhIanZXS0JpX2x4YzJESEtoT1ZuR1hneEs0VVM3cnJpZC1DV0xjeWg1WEJFcXJabW50Z1hPR3FEUWFr?oc=5",
+   "publicado": "2026-11-30T06:15-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ações globais ampliam a alta após melhor semana desde 2023; dólar ganha força",
+   "fonte": "Bloomberg Línea",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc3NZUkZFdEdDQVRxaFdORUg1OThoQ0kxQkhBVzRGeDFVbUw1bnkxZE56aE1ScEJ3TGtkMzVvOUdQdjFYUHU0WE5pM29laVpwb2theFpWTGpxNUpFam9kcGFrY09VOWd0WUdxanBnU19CM242bTNDZFRDaWhpc0dmM0VtNlhPRGtNalJ5dmtSOWlMUUs4NVY0ckkxRjFMSzIySTlWU0FnazEteWdvLXhpNXNrRjk4NkZmZGQyMtIB0AFBVV95cUxPYkRybVNXaGVnTWkteUhUV3hsRk9QSXJYekh1NVNybGV0dGhsMlgzSU1FMEtpRHdHM0NiTGswbnhwc3BNWkFzeG1ONVA3bjllMVR1X1EtTXZNVDZtaFl5bUMtY0pkRzdrbko1ZzZoZlpSOTZRMXk2ZlpNUmItWktCNUNzb1FLTHNETFh5bTNreXpOT2h1aTV1WFN0cWZQLWVmT1JVb3FPUVExY3ZBcjVKM0xhTzliSFBzSzM0ZGRKd2NoZFg3ZUlCRGNkUkwwdVY2?oc=5",
+   "publicado": "2026-11-30T05:32-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "C&A, Renner, Pão de Açúcar: como as gigantes do varejo estão se preparando para o fim da escala 6x1",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/cea-renner-pao-de-acucar-varejo-fim-escala-6x1/",
+   "publicado": "2026-11-30T05:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": [
+    "LREN3"
+   ]
   }
  ]
 }
