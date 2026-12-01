@@ -2,29 +2,6 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Reforma tributária pode pressionar inflação em 2027 e colocar novo desafio ao BC no corte dos juros",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/reforma-tributaria-pode-pressionar-inflacao-em-2027-e-colocar-novo-desafio-ao-bc-no-corte-dos-juros/",
-   "publicado": "2026-12-01T05:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar em LatAm em 2027 dependerá do Fed, da situação fiscal e do risco global, diz UBS",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/mercados/dolar-em-latam-em-2027-dependera-do-fed-da-situacao-fiscal-e-do-risco-global-diz-ubs/",
-   "publicado": "2026-12-01T05:39-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "A melhor política social é o equilíbrio fiscal",
    "fonte": "Folha",
    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-melhor-politica-social-e-o-equilibrio-fiscal.shtml",
@@ -47,17 +24,6 @@
    "tickers": [
     "EQTL3"
    ]
-  },
-  {
-   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta terça-feira (1º)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTk5NLVRvTExlalN3LWlqQVRXTXFsbFE0Qmxfc3p3d0tSUzJpYW43Nlg2ZENneUhtVnF3UkEtQUpkeW45NGF0ZEt2djZFek5ldEhNMGpwZ1k3RG5yMUVITUhIaS1UWG9ldVMyQ1U3cGNDQ04wakdiOVZOSEk5dDBrMm9jbWhNRkZNakJHcTdtWjB2cllsa0RtSFdBWDNZb0tYa2N1bU95cC1WRWVMbTdTNQ?oc=5",
-   "publicado": "2026-12-01T06:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
   },
   {
    "titulo": "Tarifa da Sabesp subirá 6,2% em 2027; fundo do Governo de SP injetou R$ 4 bi para amortecer reajuste",
@@ -95,25 +61,13 @@
    "tickers": []
   },
   {
-   "titulo": "Minidólar (WDOF27): após cinco quedas, lateralização pode definir próximo movimento",
+   "titulo": "Day Trade hoje (1): Ibovespa mira média de 200 dias e Bitcoin testa suporte decisivo",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV2dHcV9IY2NhdnphbFlQQjlVSHBSbVFjVzYxZ250b2xueG1qaVpCWGF3bWlwS3NTWGJGekpZaGozYWVWNDdfVS1aNmJiRkVoRWp5WWNrM1psVmx0R3RYSXNhaUY1S21sR2F5SFJkZXdvYWprVXo3eHlPUTRiYU02WUdkVHd1SVE1dDY4RmZn0gGTAUFVX3lxTE9SaXFPUTVFZllIaGtLZlpoU2QteEZNcHBMY2E3ZGMyS1FVQVo3VXdrUnFqMzlyVjluRWVwcndtamRZdVE5c09IbEwtYW9fdTRnQmFCOTBIc1VPNzRxM3Q5aFRWX2lYSEhENjYyRF96RllIbUV4N3pWem5SUWZHZ0p0SDBlR1VkVEpiVlNINnotTVRsYw?oc=5",
-   "publicado": "2026-12-01T07:07-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3o4TGhkRGVCMjFwbEc1MkVPQ2YtUWp3OV9ma1JGcHZEUnVDalNxMWItaHFLZXZaeDNnd0dCek9WU3BRVFliZndxNHdSejZ5ZkNXXzB3M3ZVcWg5c3M1ekFuaDJfbW1lSzRRUlhZRWtxMUY2bnJQeExWTE9uWW5pR3RjdW5ZZXZZ0gGOAUFVX3lxTE5pVmNQS3ZLNW5xM2N5SVY4eFlubUV4MzE2NzhJYms2aDlkMDVXQUltV3VwdWd3WUoya0xmQlVvZG92TDhra2dXdlhLLWJWLXZxVEhaMExORm5JT2w3d1pvNnVSNmQ4V0xRZEtlcldjSzAxNllVeUZLeWQzOGZkU2Z5OWx3eDg2eHp4SmF4MkE?oc=5",
+   "publicado": "2026-12-01T07:03-03:00",
    "impacto": "medio",
    "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-   "publicado": "2026-12-01T07:15-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
+    "WIN"
    ],
    "tickers": []
   },
@@ -143,20 +97,67 @@
    ]
   },
   {
+   "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlZjSEtrb3FEZXEzUHFBMFRwNERoVnllN2ZlOUVDQy1TcGVPWTdVZFhiamxPdTRZdVJMR3lmZWE5SHBqUG0tQjZJbUxuUnI5eDVVN3dGZVo5MHdNYUtLSUlCRHlZYnpYR1dpQ1pqTFU5amFhTWFRS1hMaUNsNmVYUDFtaGdFXzJuTkZVTTNDcDQzSy1tdVJwenZvMGNnWDBpX09sTGVVOHBXQXg4NkJhTjFtUVJpa1diX3duM0V3Wlc?oc=5",
+   "publicado": "2026-12-01T08:12-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "B3SA3"
+   ]
+  },
+  {
+   "titulo": "Plano de saúde, gasolina e aluguel lideram pesos em nova cesta do IPCA",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/plano-saude-gasolina-aluguel-pesos-nova-cesta-ipca/",
+   "publicado": "2026-12-01T08:20-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
    "titulo": "Euro zone inflation eases from three-year high — but rate hike still looms",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "publicado": "2026-12-01T08:12-03:00",
+   "publicado": "2026-12-01T08:23-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
     "DI"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "XP vê espaço para alta de curto prazo da Bolsa e projeta Ibovespa a 205 mil para 2027",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYXM4ZFlsTzZiNWNBVE12SWdYa0JXdGZPNHBkUW5SdU5ibmFsbW56TGdQemMwTzRHeHBXSXNKS2JxVEROSzZHbzZ0TVFVbzVyTkJkTUNGWkl1MjFGT1lNd29YY014THlFOGd5emtEQWhLRENyc05BSXZmNGJxLUpJRGxmZ0c0cGVBWHBnNUVkN2FaX0tiSkpFVEFINE4zTENPMy1qT1dsYzN0N3FTNFYxUlJLcWFQcVBFUVpCV3p3UHVCblpMMjZIYlRmRdIB0AFBVV95cUxORE5KQ196SUJhREJwanFtODJJOWRxQ2duNUdYTENjQmpSUExtck9tQmFyWXh5T1JvZ1RCdGNaYXNFRHVFZEJwUTFUWXlMeG9yRV9EbFhzY1JxYkNYY2d6U2p4TU1qYkY4aVRuR242a04tSlhLOWFoU2NmQnM1SFlGemZDU082MEhoeWx0cEVNa1k3NGhUYV9mZTVqSDlieWtUUlhUbGpUbWFWTGwxblRNTkRjX3pPS0JlZTAxOEoycTBkdVZBVHRURVhycjlBb21Y?oc=5",
+   "publicado": "2026-12-01T08:53-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+   "publicado": "2026-12-01T08:53-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-01T08:13-03:00",
+ "atualizado_em": "2026-12-01T08:57-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -171,16 +172,63 @@
  ],
  "noticias": [
   {
+   "titulo": "XP vê espaço para alta de curto prazo da Bolsa e projeta Ibovespa a 205 mil para 2027",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYXM4ZFlsTzZiNWNBVE12SWdYa0JXdGZPNHBkUW5SdU5ibmFsbW56TGdQemMwTzRHeHBXSXNKS2JxVEROSzZHbzZ0TVFVbzVyTkJkTUNGWkl1MjFGT1lNd29YY014THlFOGd5emtEQWhLRENyc05BSXZmNGJxLUpJRGxmZ0c0cGVBWHBnNUVkN2FaX0tiSkpFVEFINE4zTENPMy1qT1dsYzN0N3FTNFYxUlJLcWFQcVBFUVpCV3p3UHVCblpMMjZIYlRmRdIB0AFBVV95cUxORE5KQ196SUJhREJwanFtODJJOWRxQ2duNUdYTENjQmpSUExtck9tQmFyWXh5T1JvZ1RCdGNaYXNFRHVFZEJwUTFUWXlMeG9yRV9EbFhzY1JxYkNYY2d6U2p4TU1qYkY4aVRuR242a04tSlhLOWFoU2NmQnM1SFlGemZDU082MEhoeWx0cEVNa1k3NGhUYV9mZTVqSDlieWtUUlhUbGpUbWFWTGwxblRNTkRjX3pPS0JlZTAxOEoycTBkdVZBVHRURVhycjlBb21Y?oc=5",
+   "publicado": "2026-12-01T08:53-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+   "publicado": "2026-12-01T08:53-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
    "titulo": "Euro zone inflation eases from three-year high — but rate hike still looms",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "publicado": "2026-12-01T08:12-03:00",
+   "publicado": "2026-12-01T08:23-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
     "DI"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Plano de saúde, gasolina e aluguel lideram pesos em nova cesta do IPCA",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/plano-saude-gasolina-aluguel-pesos-nova-cesta-ipca/",
+   "publicado": "2026-12-01T08:20-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlZjSEtrb3FEZXEzUHFBMFRwNERoVnllN2ZlOUVDQy1TcGVPWTdVZFhiamxPdTRZdVJMR3lmZWE5SHBqUG0tQjZJbUxuUnI5eDVVN3dGZVo5MHdNYUtLSUlCRHlZYnpYR1dpQ1pqTFU5amFhTWFRS1hMaUNsNmVYUDFtaGdFXzJuTkZVTTNDcDQzSy1tdVJwenZvMGNnWDBpX09sTGVVOHBXQXg4NkJhTjFtUVJpa1diX3duM0V3Wlc?oc=5",
+   "publicado": "2026-12-01T08:12-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "B3SA3"
+   ]
   },
   {
    "titulo": "Cemig elege Otto Reis como novo presidente da companhia",
@@ -208,18 +256,6 @@
    "tickers": []
   },
   {
-   "titulo": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-   "publicado": "2026-12-01T07:15-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)",
    "fonte": "Money Times",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd2p0Y0IxVW0xa2JJQ3p0Umcyb2pXZlFmblNFODhsal9rdVJnN0o4Z3pJMjh1emh2LVBZQ3pVNjdyUmVLWjN3MXFoWFZjajluM1N4SE41aGpSMkFsY1RIRHZ3ZWJZQlduWFozV3U4UDJGNEYtTnZKWkcxM3ZNa3JUUmlVVVR1ZjFWZU1fZU85dnVVbGJfSnV2S3J1eXVlcDc3TEtpemdUdVhMUm5fVDZaQkpBaFFUeDZ2WTVnSEpFOXNwRm4zMzVCY2t0Ykg1ekhpOGlVUFlMLTU5YjlwODQwdkZVWWRZTkxjOE94em1RVC1rRjRMdHc?oc=5",
@@ -232,13 +268,13 @@
    "tickers": []
   },
   {
-   "titulo": "Minidólar (WDOF27): após cinco quedas, lateralização pode definir próximo movimento",
+   "titulo": "Day Trade hoje (1): Ibovespa mira média de 200 dias e Bitcoin testa suporte decisivo",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV2dHcV9IY2NhdnphbFlQQjlVSHBSbVFjVzYxZ250b2xueG1qaVpCWGF3bWlwS3NTWGJGekpZaGozYWVWNDdfVS1aNmJiRkVoRWp5WWNrM1psVmx0R3RYSXNhaUY1S21sR2F5SFJkZXdvYWprVXo3eHlPUTRiYU02WUdkVHd1SVE1dDY4RmZn0gGTAUFVX3lxTE9SaXFPUTVFZllIaGtLZlpoU2QteEZNcHBMY2E3ZGMyS1FVQVo3VXdrUnFqMzlyVjluRWVwcndtamRZdVE5c09IbEwtYW9fdTRnQmFCOTBIc1VPNzRxM3Q5aFRWX2lYSEhENjYyRF96RllIbUV4N3pWem5SUWZHZ0p0SDBlR1VkVEpiVlNINnotTVRsYw?oc=5",
-   "publicado": "2026-12-01T07:07-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3o4TGhkRGVCMjFwbEc1MkVPQ2YtUWp3OV9ma1JGcHZEUnVDalNxMWItaHFLZXZaeDNnd0dCek9WU3BRVFliZndxNHdSejZ5ZkNXXzB3M3ZVcWg5c3M1ekFuaDJfbW1lSzRRUlhZRWtxMUY2bnJQeExWTE9uWW5pR3RjdW5ZZXZZ0gGOAUFVX3lxTE5pVmNQS3ZLNW5xM2N5SVY4eFlubUV4MzE2NzhJYms2aDlkMDVXQUltV3VwdWd3WUoya0xmQlVvZG92TDhra2dXdlhLLWJWLXZxVEhaMExORm5JT2w3d1pvNnVSNmQ4V0xRZEtlcldjSzAxNllVeUZLeWQzOGZkU2Z5OWx3eDg2eHp4SmF4MkE?oc=5",
+   "publicado": "2026-12-01T07:03-03:00",
    "impacto": "medio",
    "ativos": [
-    "WDO"
+    "WIN"
    ],
    "tickers": []
   },
@@ -290,17 +326,6 @@
    "tickers": []
   },
   {
-   "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta terça-feira (1º)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTk5NLVRvTExlalN3LWlqQVRXTXFsbFE0Qmxfc3p3d0tSUzJpYW43Nlg2ZENneUhtVnF3UkEtQUpkeW45NGF0ZEt2djZFek5ldEhNMGpwZ1k3RG5yMUVITUhIaS1UWG9ldVMyQ1U3cGNDQ04wakdiOVZOSEk5dDBrMm9jbWhNRkZNakJHcTdtWjB2cllsa0RtSFdBWDNZb0tYa2N1bU95cC1WRWVMbTdTNQ?oc=5",
-   "publicado": "2026-12-01T06:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "A melhor política social é o equilíbrio fiscal",
    "fonte": "Folha",
    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-melhor-politica-social-e-o-equilibrio-fiscal.shtml",
@@ -323,29 +348,6 @@
    "tickers": [
     "EQTL3"
    ]
-  },
-  {
-   "titulo": "Dólar em LatAm em 2027 dependerá do Fed, da situação fiscal e do risco global, diz UBS",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/mercados/dolar-em-latam-em-2027-dependera-do-fed-da-situacao-fiscal-e-do-risco-global-diz-ubs/",
-   "publicado": "2026-12-01T05:39-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Reforma tributária pode pressionar inflação em 2027 e colocar novo desafio ao BC no corte dos juros",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/reforma-tributaria-pode-pressionar-inflacao-em-2027-e-colocar-novo-desafio-ao-bc-no-corte-dos-juros/",
-   "publicado": "2026-12-01T05:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
   }
  ]
 }
