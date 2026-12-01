@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T18:54-03:00",
+ "atualizado_em": "2026-12-01T00:46-03:00",
  "fonte": "brapi.dev (atraso de ~30 min)",
  "itens": [
   {
@@ -13,26 +13,26 @@
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 42.14,
-   "var_pct": -2.43,
-   "hora": "2026-11-27T21:31:30.000Z",
-   "mcap": 594732520082.0
+   "preco": 41.83,
+   "var_pct": -0.74,
+   "hora": "2026-11-30T22:55:20.000Z",
+   "mcap": 577694733644.0
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 57.19,
-   "var_pct": -2.62,
-   "hora": "2026-11-27T21:31:30.000Z",
-   "mcap": 234070406915.0
+   "preco": 57.6,
+   "var_pct": 0.72,
+   "hora": "2026-11-30T22:55:20.000Z",
+   "mcap": 227932680987.0
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 42.73,
-   "var_pct": 0.4,
-   "hora": "2026-11-27T21:31:30.000Z",
-   "mcap": 488663961116.0
+   "preco": 43.82,
+   "var_pct": 2.55,
+   "hora": "2026-11-30T22:55:20.000Z",
+   "mcap": 491545603469.0
   },
   {
    "ticker": "BBDC4",
