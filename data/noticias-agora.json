@@ -2,162 +2,77 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "A melhor política social é o equilíbrio fiscal",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-melhor-politica-social-e-o-equilibrio-fiscal.shtml",
-   "publicado": "2026-12-01T06:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Transpetro planeja novo terminal para o agro em MT e estuda apoio à Margem Equatorial",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transpetro-planeja-novo-terminal-para-o-agro-em-mt-e-estuda-apoio-a-margem-equatorial.shtml",
-   "publicado": "2026-12-01T06:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EQTL3"
-   ]
-  },
-  {
-   "titulo": "Tarifa da Sabesp subirá 6,2% em 2027; fundo do Governo de SP injetou R$ 4 bi para amortecer reajuste",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/tarifa-da-sabesp-subira-62-em-2027-fundo-do-governo-de-sp-injetou-r-4-bi-para-amortecer-reajuste.shtml",
-   "publicado": "2026-12-01T06:38-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": [
-    "SBSP3"
-   ]
-  },
-  {
-   "titulo": "Atividade mais fraca favorece queda dos juros futuros e põe à prova rali do real",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMnc0dS1VcTl2Nl9Qb1EyQkUxX2pzNWhKZmMtbGI0N3VhVHlCU0xYeEFjRzhEWEtMTlhLczZWNnZIdVJOUGVkUTlQRVdZSjlhdVE3Z2ItRUkxUVYzbjg5MWxQOXNObGZCVmUzbnZRNUpMbjRjRDlUYlo4cE9tOUpFQzdteXJPYXVLLVVpSnhabGkxS1RSOG5NaFdZalZBX3pta2tKZWZLbldGNE52dTIzd1lVM3I3MWlHZmJyYl92UDBNdEI4eHJtMGhYeDU2ZTRIbTUzRzZMazXSAecBQVVfeXFMT3NNbWVGclBRYm5GX1pYSUlCNmtpUk1fUlVyWm41bWRtUGhDTXItUU03S1dNUEREbThYMVlWeUhUQ3Z5cU9kWHFzLXdHd1RUVUl3ZUlXYUVsb1VrRmhraTh5UWRQa1RyOXZUcnhucGhYNkl3WThoeS1sYWwxNk9pcjZ1M1pEeUowYm9LbHR1VWR3VWw2ZDQ0dTVfS1M4UEt4NXdLUE1ad05qaXp2XzhIRWp2cGlQTWQ4V3F5ZGJ4OGJyVnhCSWFISVdXclJRcEphZHp6SHBzMm4tUEpTRzNJQWNJT0t6Z21F?oc=5",
-   "publicado": "2026-12-01T07:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar e diversificação global: CIO da XP explica por que investir lá fora em 2027",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOW9lenZWQ2NFeFpDR0JxUUx3alh4bGRxYVJDaTUwM0RPUk12Y192WlA0S1JVMW91dVJFUnh1bWV4Mnh1Uk1iWFAwSXYxbkwyenlUMkdIRHZrNFFUMzhUX1drdjQ5T3JQdlBOTDRiV1pWeGtLekQtWi1Qbk1MbkNaSlIzX2pWUWNadE5ybWJqdEpqczdKS3BXbC1BMTdVbWt0UEVjbVRrMUpLcmtUZkJuRUxURXR1QWlnSE9ac0N0ZDFQUdIBxwFBVV95cUxPMDZFeVZSRTBKdUlPYUdnOW5wdjFCYVI5VkNCUjhVSnB0bjNCN25YMTJ3dEI2SmF1T3dSWlpzQjZOSktndV9RbmxyN0tGcmN4dGhaRFBoYW94SEFrMERTaWxjTHBjQUJMUmd2WWJibGhxSi12cndLd2VScVJmZlZYLUNOMjJXZGpGM2V6LXRwVll6UWpycDhWcnhVMlNFUWNrMEZPS3p0UXByZ01JaVFGS19URU1tSmYyOHFtdmVOaHlZTFF3ZUpr?oc=5",
-   "publicado": "2026-12-01T07:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Day Trade hoje (1): Ibovespa mira média de 200 dias e Bitcoin testa suporte decisivo",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3o4TGhkRGVCMjFwbEc1MkVPQ2YtUWp3OV9ma1JGcHZEUnVDalNxMWItaHFLZXZaeDNnd0dCek9WU3BRVFliZndxNHdSejZ5ZkNXXzB3M3ZVcWg5c3M1ekFuaDJfbW1lSzRRUlhZRWtxMUY2bnJQeExWTE9uWW5pR3RjdW5ZZXZZ0gGOAUFVX3lxTE5pVmNQS3ZLNW5xM2N5SVY4eFlubUV4MzE2NzhJYms2aDlkMDVXQUltV3VwdWd3WUoya0xmQlVvZG92TDhra2dXdlhLLWJWLXZxVEhaMExORm5JT2w3d1pvNnVSNmQ4V0xRZEtlcldjSzAxNllVeUZLeWQzOGZkU2Z5OWx3eDg2eHp4SmF4MkE?oc=5",
-   "publicado": "2026-12-01T07:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd2p0Y0IxVW0xa2JJQ3p0Umcyb2pXZlFmblNFODhsal9rdVJnN0o4Z3pJMjh1emh2LVBZQ3pVNjdyUmVLWjN3MXFoWFZjajluM1N4SE41aGpSMkFsY1RIRHZ3ZWJZQlduWFozV3U4UDJGNEYtTnZKWkcxM3ZNa3JUUmlVVVR1ZjFWZU1fZU85dnVVbGJfSnV2S3J1eXVlcDc3TEtpemdUdVhMUm5fVDZaQkpBaFFUeDZ2WTVnSEpFOXNwRm4zMzVCY2t0Ykg1ekhpOGlVUFlMLTU5YjlwODQwdkZVWWRZTkxjOE94em1RVC1rRjRMdHc?oc=5",
-   "publicado": "2026-12-01T07:15-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Cemig elege Otto Reis como novo presidente da companhia",
+   "titulo": "Ibovespa pode voltar aos 200 mil pontos com ajuste fiscal, dizem analistas",
    "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVlVNlk0cDFiZkNQb2RRV2czek9ZX09QYTJ3UGlTT1ZHNzRYQ1pHckNZTGlRSS1lZmRQLTdJRnZPNDZmX3RVVjRlR2dCdDFHMmo3aWw0ejRvLTNwR1p4QU45M2Nydkt0UEh4Mjk5OGlpT0ZVTTJ4VmNCall1OFBYdG83V1VtQWhtTW94dHNKZ0RjM3VaNDlnZzN6SVlOTnBpNHl6WVVJQ2s2UmZSU1E?oc=5",
-   "publicado": "2026-12-01T07:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "CMIG4"
-   ]
-  },
-  {
-   "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlZjSEtrb3FEZXEzUHFBMFRwNERoVnllN2ZlOUVDQy1TcGVPWTdVZFhiamxPdTRZdVJMR3lmZWE5SHBqUG0tQjZJbUxuUnI5eDVVN3dGZVo5MHdNYUtLSUlCRHlZYnpYR1dpQ1pqTFU5amFhTWFRS1hMaUNsNmVYUDFtaGdFXzJuTkZVTTNDcDQzSy1tdVJwenZvMGNnWDBpX09sTGVVOHBXQXg4NkJhTjFtUVJpa1diX3duM0V3Wlc?oc=5",
-   "publicado": "2026-12-01T08:12-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "B3SA3"
-   ]
-  },
-  {
-   "titulo": "Plano de saúde, gasolina e aluguel lideram pesos em nova cesta do IPCA",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/plano-saude-gasolina-aluguel-pesos-nova-cesta-ipca/",
-   "publicado": "2026-12-01T08:20-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "publicado": "2026-12-01T08:23-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "XP vê espaço para alta de curto prazo da Bolsa e projeta Ibovespa a 205 mil para 2027",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYXM4ZFlsTzZiNWNBVE12SWdYa0JXdGZPNHBkUW5SdU5ibmFsbW56TGdQemMwTzRHeHBXSXNKS2JxVEROSzZHbzZ0TVFVbzVyTkJkTUNGWkl1MjFGT1lNd29YY014THlFOGd5emtEQWhLRENyc05BSXZmNGJxLUpJRGxmZ0c0cGVBWHBnNUVkN2FaX0tiSkpFVEFINE4zTENPMy1qT1dsYzN0N3FTNFYxUlJLcWFQcVBFUVpCV3p3UHVCblpMMjZIYlRmRdIB0AFBVV95cUxORE5KQ196SUJhREJwanFtODJJOWRxQ2duNUdYTENjQmpSUExtck9tQmFyWXh5T1JvZ1RCdGNaYXNFRHVFZEJwUTFUWXlMeG9yRV9EbFhzY1JxYkNYY2d6U2p4TU1qYkY4aVRuR242a04tSlhLOWFoU2NmQnM1SFlGemZDU082MEhoeWx0cEVNa1k3NGhUYV9mZTVqSDlieWtUUlhUbGpUbWFWTGwxblRNTkRjX3pPS0JlZTAxOEoycTBkdVZBVHRURVhycjlBb21Y?oc=5",
-   "publicado": "2026-12-01T08:53-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-   "publicado": "2026-12-01T08:53-03:00",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUE5LWVM1RXA5RV9yTXFuNW9MOW5hcXVzTTNIb0g0Z2Z0dHUzMlA5TW5jQWhKTUhrX2FOV3hzQU9iQV9vYU44dWJZRUtiMDR0TDFuY2Z3WXN1QkV1RDR6LWwxVlRKMHEyb00xa2puV1dzYU5hTEtVUlIwLXNhWm1uNlJWc1IzV3NjeWd5VmM3WV9zYkw2dFZzUEdDNTNVbzlsZVV1eHlkMDVmbkIySkpBYmxDMTdrVGVDWTUteEhLYU50ekdi?oc=5",
+   "publicado": "2026-12-02T04:15-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
     "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa hoje enfrenta novo teste após frustração com Trabuco e sob expectativa de queda do PIB",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaEY3dWI2ekEza0pMOG9PVFNaTVhydFl5cVNvMlQ3bVlmWkNveVBObEZOUE93VDc3OXVDLWxWUEpYRXNLNFRuYTBpeGpjdlc2U3NaV2hoSExMQ3diZzcxUnJ0ZE5lQ0FyT05ZVFNiV011MWtHcU9zZHZJT3EyNF82N3BMWU9YcklfVDEtRFd6Y3FXM2pOZmN1ZjdfSWtjZ3VlOFJYZjV6NWMzOTRqbGpzNGF6WHJmazRWM3c1T3NDTGxHZkJxa0RXbm5LNVdKWkZzekN0elNla3FvV3dQQjN4U01IUXhrVkQwajNuM1lCUW1QcWsw?oc=5",
+   "publicado": "2026-12-02T04:34-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Em correção pós-rali, Ibovespa tem baixa de 2,1%",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaW9RQmVGM2F4TDVrX3l0TlItUHNyTzVYX1paQWJMV1F1R04yUUFWX3ZuLUVTTzdmaWdKX0RMcjZPOHZaYlFYSTVzVGpodmh4aXJ1WEtFNHI2bFJHNG0yci1RdlRBQ1NpMUpyaWVxSlRMMk5ZOEpiM01zSFpKSnU3eTNNTGpld1l0ZGxMS2RIV3NIcUtnZHJHQm03YTllbVRZN1g1dDNR0gG0AUFVX3lxTE5jM3ZvRzE0dDVhajA4QVJLZ203VzdqekxCOUhSd19uRWxhUGtLelA3ekdYcXIxYk9QZ3h5UXdSRzU5dmhmanFfdFZIZDRTemxVUGY4bHBjYng2WThHQTIySkQzQXN2SmNXREV4T2pqeHE5SnBPVnVBM2Z5WGxFeUlvczRxTS1nS3FtM0twckpjcEE0OUJrM3huWW9XMWpjbjRlVnp0UElOX2JJU3RVQXRvSWRnZg?oc=5",
+   "publicado": "2026-12-02T05:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Efeito Trabuco “esgotou”? Mercado olha para próxima fase após rali de Bolsa e real",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmgtQUxUX1I5RGxOSzliTFBiblA1WjRyazVBS1lBOGxOOXNGdWU4WTN4VU1XS2lmbzN4Tk5MV0FUb3IxemtrNDVQZFROQWVlTUQ0MEpxMUsycGxNYW1KOV9PckZBNzg3MnNZZl9LUFlxMjFtckh1UHBjdWxQbW45U2JGNUdIbmItb1QzTWtMUmFFbVhPSkM1SGdfLU5mVFdLdEtTTDBUWnJzekVFeS1qNDNOMkF0RW15ckHSAb8BQVVfeXFMT2d3TlVaUkJMRHBKb0RId0w5eVdUVDZ3cll2bjZlbk96dHVUNmpyTk42bjNOQTlHdURobW05VnBldWowWXcxREdqLV9nSUdfNkZoZFNtc0RYT0lSTmNhWXBuMGhtM2h1SFJkX0c5c2gzR25iUjZDNERCT0pxZ3lMR3ZjUm1vNkJJcXBiMzN1ZTB4UWJmLVdiaFJmNzQ1Q0ZHMFd3YlZzdDR5cFBSUmZwTktJNjdKWm1iOWkxRUJfOWM?oc=5",
+   "publicado": "2026-12-02T05:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa hoje acompanha PIB do Brasil, emprego nos EUA e repercussão de Trabuco nesta quarta, 2",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PSG00QUF6V2M1d2lzc1dhSC1IWk96WERLczhvSEZqVGVfclJvQmY1bnQwN3U1WHFlSy1OeWctWUlmWllzcTNFSWREWGZVTDk3UjBnUDhJNDBWMzVXR2RSU0tja0llY0xzMVVJ?oc=5",
+   "publicado": "2026-12-02T05:06-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar perto de R$ 5 ou acima de R$ 6? Veja o que pode definir o câmbio na era Trabuco",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcWZaanRxRW1YWmpYWHBVQ2VFSW01SGozZS1sWkl0c0FvUWtPWEdLNWp2NF85SG5zSi1vVjlHaGhWVS03SFRERUxydUJSZ0VaYkZGUDd3eVJVV0c0QTJpOWZ3Smp6Q1drcGxTVm1scDVoZnFhQzYwSHBZMXlpLV9Cb0M4NFBmWWFjaW81QXBzMHQ4TTdzSzI3T0lQVEFpRWRscmxQcnpVQzJEelYyelIwXzF6bFpaWk9QeUc4N055VExyaDNoS0Y3NHgzUmQxV3Zic0RQN1ctMUVrQU1mOGc1b1lMMA?oc=5",
+   "publicado": "2026-12-02T05:39-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-01T08:57-03:00",
+ "atualizado_em": "2026-12-02T06:05-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -165,6 +80,7 @@
   "CNBC",
   "CNN Brasil",
   "Estadão",
+  "Exame",
   "Folha",
   "InfoMoney",
   "Money Times",
@@ -172,82 +88,21 @@
  ],
  "noticias": [
   {
-   "titulo": "XP vê espaço para alta de curto prazo da Bolsa e projeta Ibovespa a 205 mil para 2027",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYXM4ZFlsTzZiNWNBVE12SWdYa0JXdGZPNHBkUW5SdU5ibmFsbW56TGdQemMwTzRHeHBXSXNKS2JxVEROSzZHbzZ0TVFVbzVyTkJkTUNGWkl1MjFGT1lNd29YY014THlFOGd5emtEQWhLRENyc05BSXZmNGJxLUpJRGxmZ0c0cGVBWHBnNUVkN2FaX0tiSkpFVEFINE4zTENPMy1qT1dsYzN0N3FTNFYxUlJLcWFQcVBFUVpCV3p3UHVCblpMMjZIYlRmRdIB0AFBVV95cUxORE5KQ196SUJhREJwanFtODJJOWRxQ2duNUdYTENjQmpSUExtck9tQmFyWXh5T1JvZ1RCdGNaYXNFRHVFZEJwUTFUWXlMeG9yRV9EbFhzY1JxYkNYY2d6U2p4TU1qYkY4aVRuR242a04tSlhLOWFoU2NmQnM1SFlGemZDU082MEhoeWx0cEVNa1k3NGhUYV9mZTVqSDlieWtUUlhUbGpUbWFWTGwxblRNTkRjX3pPS0JlZTAxOEoycTBkdVZBVHRURVhycjlBb21Y?oc=5",
-   "publicado": "2026-12-01T08:53-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-   "publicado": "2026-12-01T08:53-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "publicado": "2026-12-01T08:23-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Plano de saúde, gasolina e aluguel lideram pesos em nova cesta do IPCA",
+   "titulo": "Dólar perto de R$ 5 ou acima de R$ 6? Veja o que pode definir o câmbio na era Trabuco",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/plano-saude-gasolina-aluguel-pesos-nova-cesta-ipca/",
-   "publicado": "2026-12-01T08:20-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcWZaanRxRW1YWmpYWHBVQ2VFSW01SGozZS1sWkl0c0FvUWtPWEdLNWp2NF85SG5zSi1vVjlHaGhWVS03SFRERUxydUJSZ0VaYkZGUDd3eVJVV0c0QTJpOWZ3Smp6Q1drcGxTVm1scDVoZnFhQzYwSHBZMXlpLV9Cb0M4NFBmWWFjaW81QXBzMHQ4TTdzSzI3T0lQVEFpRWRscmxQcnpVQzJEelYyelIwXzF6bFpaWk9QeUc4N055VExyaDNoS0Y3NHgzUmQxV3Zic0RQN1ctMUVrQU1mOGc1b1lMMA?oc=5",
+   "publicado": "2026-12-02T05:39-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
+   "titulo": "Produção de petróleo do Brasil cai em outubro após 4 recordes consecutivos, diz ANP",
    "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlZjSEtrb3FEZXEzUHFBMFRwNERoVnllN2ZlOUVDQy1TcGVPWTdVZFhiamxPdTRZdVJMR3lmZWE5SHBqUG0tQjZJbUxuUnI5eDVVN3dGZVo5MHdNYUtLSUlCRHlZYnpYR1dpQ1pqTFU5amFhTWFRS1hMaUNsNmVYUDFtaGdFXzJuTkZVTTNDcDQzSy1tdVJwenZvMGNnWDBpX09sTGVVOHBXQXg4NkJhTjFtUVJpa1diX3duM0V3Wlc?oc=5",
-   "publicado": "2026-12-01T08:12-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "B3SA3"
-   ]
-  },
-  {
-   "titulo": "Cemig elege Otto Reis como novo presidente da companhia",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVlVNlk0cDFiZkNQb2RRV2czek9ZX09QYTJ3UGlTT1ZHNzRYQ1pHckNZTGlRSS1lZmRQLTdJRnZPNDZmX3RVVjRlR2dCdDFHMmo3aWw0ejRvLTNwR1p4QU45M2Nydkt0UEh4Mjk5OGlpT0ZVTTJ4VmNCall1OFBYdG83V1VtQWhtTW94dHNKZ0RjM3VaNDlnZzN6SVlOTnBpNHl6WVVJQ2s2UmZSU1E?oc=5",
-   "publicado": "2026-12-01T07:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "CMIG4"
-   ]
-  },
-  {
-   "titulo": "Bolsas da China caem, enquanto outros mercados da Ásia têm alta",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/12/01/6570-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468082",
-   "publicado": "2026-12-01T07:47-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDhCUFVRNmJtb3RSMEVmVXFpdFJ2MEJvSUpKeFlRVlBTd0RPWGR6NHlPQ0Q3WDVUajlpLWh0WWM4Qlc3Vmc0MERHTjUzdndmYnBsYmZSSTdQd2I3QlEyZDRhbDRKUFQzUEdtU19udGZjek9sVFFWdW9oOFAtV19KR3hwVjBBVTc3ek96UEFBbDY3V3dXLVgyN0lrRzRjN21xRTNuQ19IYjRHUGlCN2c1Z1pvU1A5ckJSaXc?oc=5",
+   "publicado": "2026-12-02T05:11-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -256,22 +111,22 @@
    "tickers": []
   },
   {
-   "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd2p0Y0IxVW0xa2JJQ3p0Umcyb2pXZlFmblNFODhsal9rdVJnN0o4Z3pJMjh1emh2LVBZQ3pVNjdyUmVLWjN3MXFoWFZjajluM1N4SE41aGpSMkFsY1RIRHZ3ZWJZQlduWFozV3U4UDJGNEYtTnZKWkcxM3ZNa3JUUmlVVVR1ZjFWZU1fZU85dnVVbGJfSnV2S3J1eXVlcDc3TEtpemdUdVhMUm5fVDZaQkpBaFFUeDZ2WTVnSEpFOXNwRm4zMzVCY2t0Ykg1ekhpOGlVUFlMLTU5YjlwODQwdkZVWWRZTkxjOE94em1RVC1rRjRMdHc?oc=5",
-   "publicado": "2026-12-01T07:15-03:00",
+   "titulo": "Ibovespa hoje acompanha PIB do Brasil, emprego nos EUA e repercussão de Trabuco nesta quarta, 2",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PSG00QUF6V2M1d2lzc1dhSC1IWk96WERLczhvSEZqVGVfclJvQmY1bnQwN3U1WHFlSy1OeWctWUlmWllzcTNFSWREWGZVTDk3UjBnUDhJNDBWMzVXR2RSU0tja0llY0xzMVVJ?oc=5",
+   "publicado": "2026-12-02T05:06-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "WDO"
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Day Trade hoje (1): Ibovespa mira média de 200 dias e Bitcoin testa suporte decisivo",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3o4TGhkRGVCMjFwbEc1MkVPQ2YtUWp3OV9ma1JGcHZEUnVDalNxMWItaHFLZXZaeDNnd0dCek9WU3BRVFliZndxNHdSejZ5ZkNXXzB3M3ZVcWg5c3M1ekFuaDJfbW1lSzRRUlhZRWtxMUY2bnJQeExWTE9uWW5pR3RjdW5ZZXZZ0gGOAUFVX3lxTE5pVmNQS3ZLNW5xM2N5SVY4eFlubUV4MzE2NzhJYms2aDlkMDVXQUltV3VwdWd3WUoya0xmQlVvZG92TDhra2dXdlhLLWJWLXZxVEhaMExORm5JT2w3d1pvNnVSNmQ4V0xRZEtlcldjSzAxNllVeUZLeWQzOGZkU2Z5OWx3eDg2eHp4SmF4MkE?oc=5",
-   "publicado": "2026-12-01T07:03-03:00",
+   "titulo": "Em correção pós-rali, Ibovespa tem baixa de 2,1%",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaW9RQmVGM2F4TDVrX3l0TlItUHNyTzVYX1paQWJMV1F1R04yUUFWX3ZuLUVTTzdmaWdKX0RMcjZPOHZaYlFYSTVzVGpodmh4aXJ1WEtFNHI2bFJHNG0yci1RdlRBQ1NpMUpyaWVxSlRMMk5ZOEpiM01zSFpKSnU3eTNNTGpld1l0ZGxMS2RIV3NIcUtnZHJHQm03YTllbVRZN1g1dDNR0gG0AUFVX3lxTE5jM3ZvRzE0dDVhajA4QVJLZ203VzdqekxCOUhSd19uRWxhUGtLelA3ekdYcXIxYk9QZ3h5UXdSRzU5dmhmanFfdFZIZDRTemxVUGY4bHBjYng2WThHQTIySkQzQXN2SmNXREV4T2pqeHE5SnBPVnVBM2Z5WGxFeUlvczRxTS1nS3FtM0twckpjcEE0OUJrM3huWW9XMWpjbjRlVnp0UElOX2JJU3RVQXRvSWRnZg?oc=5",
+   "publicado": "2026-12-02T05:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -279,21 +134,10 @@
    "tickers": []
   },
   {
-   "titulo": "Atividade mais fraca favorece queda dos juros futuros e põe à prova rali do real",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMnc0dS1VcTl2Nl9Qb1EyQkUxX2pzNWhKZmMtbGI0N3VhVHlCU0xYeEFjRzhEWEtMTlhLczZWNnZIdVJOUGVkUTlQRVdZSjlhdVE3Z2ItRUkxUVYzbjg5MWxQOXNObGZCVmUzbnZRNUpMbjRjRDlUYlo4cE9tOUpFQzdteXJPYXVLLVVpSnhabGkxS1RSOG5NaFdZalZBX3pta2tKZWZLbldGNE52dTIzd1lVM3I3MWlHZmJyYl92UDBNdEI4eHJtMGhYeDU2ZTRIbTUzRzZMazXSAecBQVVfeXFMT3NNbWVGclBRYm5GX1pYSUlCNmtpUk1fUlVyWm41bWRtUGhDTXItUU03S1dNUEREbThYMVlWeUhUQ3Z5cU9kWHFzLXdHd1RUVUl3ZUlXYUVsb1VrRmhraTh5UWRQa1RyOXZUcnhucGhYNkl3WThoeS1sYWwxNk9pcjZ1M1pEeUowYm9LbHR1VWR3VWw2ZDQ0dTVfS1M4UEt4NXdLUE1ad05qaXp2XzhIRWp2cGlQTWQ4V3F5ZGJ4OGJyVnhCSWFISVdXclJRcEphZHp6SHBzMm4tUEpTRzNJQWNJT0t6Z21F?oc=5",
-   "publicado": "2026-12-01T07:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar e diversificação global: CIO da XP explica por que investir lá fora em 2027",
+   "titulo": "Efeito Trabuco “esgotou”? Mercado olha para próxima fase após rali de Bolsa e real",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOW9lenZWQ2NFeFpDR0JxUUx3alh4bGRxYVJDaTUwM0RPUk12Y192WlA0S1JVMW91dVJFUnh1bWV4Mnh1Uk1iWFAwSXYxbkwyenlUMkdIRHZrNFFUMzhUX1drdjQ5T3JQdlBOTDRiV1pWeGtLekQtWi1Qbk1MbkNaSlIzX2pWUWNadE5ybWJqdEpqczdKS3BXbC1BMTdVbWt0UEVjbVRrMUpLcmtUZkJuRUxURXR1QWlnSE9ac0N0ZDFQUdIBxwFBVV95cUxPMDZFeVZSRTBKdUlPYUdnOW5wdjFCYVI5VkNCUjhVSnB0bjNCN25YMTJ3dEI2SmF1T3dSWlpzQjZOSktndV9RbmxyN0tGcmN4dGhaRFBoYW94SEFrMERTaWxjTHBjQUJMUmd2WWJibGhxSi12cndLd2VScVJmZlZYLUNOMjJXZGpGM2V6LXRwVll6UWpycDhWcnhVMlNFUWNrMEZPS3p0UXByZ01JaVFGS19URU1tSmYyOHFtdmVOaHlZTFF3ZUpr?oc=5",
-   "publicado": "2026-12-01T07:00-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmgtQUxUX1I5RGxOSzliTFBiblA1WjRyazVBS1lBOGxOOXNGdWU4WTN4VU1XS2lmbzN4Tk5MV0FUb3IxemtrNDVQZFROQWVlTUQ0MEpxMUsycGxNYW1KOV9PckZBNzg3MnNZZl9LUFlxMjFtckh1UHBjdWxQbW45U2JGNUdIbmItb1QzTWtMUmFFbVhPSkM1SGdfLU5mVFdLdEtTTDBUWnJzekVFeS1qNDNOMkF0RW15ckHSAb8BQVVfeXFMT2d3TlVaUkJMRHBKb0RId0w5eVdUVDZ3cll2bjZlbk96dHVUNmpyTk42bjNOQTlHdURobW05VnBldWowWXcxREdqLV9nSUdfNkZoZFNtc0RYT0lSTmNhWXBuMGhtM2h1SFJkX0c5c2gzR25iUjZDNERCT0pxZ3lMR3ZjUm1vNkJJcXBiMzN1ZTB4UWJmLVdiaFJmNzQ1Q0ZHMFd3YlZzdDR5cFBSUmZwTktJNjdKWm1iOWkxRUJfOWM?oc=5",
+   "publicado": "2026-12-02T05:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -301,53 +145,40 @@
    "tickers": []
   },
   {
-   "titulo": "Tarifa da Sabesp subirá 6,2% em 2027; fundo do Governo de SP injetou R$ 4 bi para amortecer reajuste",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/tarifa-da-sabesp-subira-62-em-2027-fundo-do-governo-de-sp-injetou-r-4-bi-para-amortecer-reajuste.shtml",
-   "publicado": "2026-12-01T06:38-03:00",
-   "impacto": "medio",
+   "titulo": "Ibovespa hoje enfrenta novo teste após frustração com Trabuco e sob expectativa de queda do PIB",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaEY3dWI2ekEza0pMOG9PVFNaTVhydFl5cVNvMlQ3bVlmWkNveVBObEZOUE93VDc3OXVDLWxWUEpYRXNLNFRuYTBpeGpjdlc2U3NaV2hoSExMQ3diZzcxUnJ0ZE5lQ0FyT05ZVFNiV011MWtHcU9zZHZJT3EyNF82N3BMWU9YcklfVDEtRFd6Y3FXM2pOZmN1ZjdfSWtjZ3VlOFJYZjV6NWMzOTRqbGpzNGF6WHJmazRWM3c1T3NDTGxHZkJxa0RXbm5LNVdKWkZzekN0elNla3FvV3dQQjN4U01IUXhrVkQwajNuM1lCUW1QcWsw?oc=5",
+   "publicado": "2026-12-02T04:34-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WDO"
+    "WIN",
+    "DI"
    ],
-   "tickers": [
-    "SBSP3"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+   "titulo": "Ibovespa pode voltar aos 200 mil pontos com ajuste fiscal, dizem analistas",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUE5LWVM1RXA5RV9yTXFuNW9MOW5hcXVzTTNIb0g0Z2Z0dHUzMlA5TW5jQWhKTUhrX2FOV3hzQU9iQV9vYU44dWJZRUtiMDR0TDFuY2Z3WXN1QkV1RDR6LWwxVlRKMHEyb00xa2puV1dzYU5hTEtVUlIwLXNhWm1uNlJWc1IzV3NjeWd5VmM3WV9zYkw2dFZzUEdDNTNVbzlsZVV1eHlkMDVmbkIySkpBYmxDMTdrVGVDWTUteEhLYU50ekdi?oc=5",
+   "publicado": "2026-12-02T04:15-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-   "publicado": "2026-12-01T06:32-03:00",
+   "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+   "publicado": "2026-12-02T03:43-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "A melhor política social é o equilíbrio fiscal",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-melhor-politica-social-e-o-equilibrio-fiscal.shtml",
-   "publicado": "2026-12-01T06:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Transpetro planeja novo terminal para o agro em MT e estuda apoio à Margem Equatorial",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transpetro-planeja-novo-terminal-para-o-agro-em-mt-e-estuda-apoio-a-margem-equatorial.shtml",
-   "publicado": "2026-12-01T06:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EQTL3"
-   ]
   }
  ]
 }
