@@ -1,11 +1,643 @@
 {
- "mercado": {},
+ "mercado": {
+  "data": "2026-12-04",
+  "atualizado_em": "2026-12-04T14:09-03:00",
+  "ibov": {
+   "anterior": 170703.08,
+   "pontos": [
+    [
+     "10:00",
+     170584.0
+    ],
+    [
+     "10:05",
+     170660.0
+    ],
+    [
+     "10:10",
+     170839.0
+    ],
+    [
+     "10:15",
+     170759.0
+    ],
+    [
+     "10:20",
+     170653.0
+    ],
+    [
+     "10:25",
+     170645.0
+    ],
+    [
+     "10:30",
+     171317.0
+    ],
+    [
+     "10:35",
+     171135.0
+    ],
+    [
+     "10:40",
+     171264.0
+    ],
+    [
+     "10:45",
+     171236.0
+    ],
+    [
+     "10:50",
+     171207.0
+    ],
+    [
+     "10:55",
+     170969.0
+    ],
+    [
+     "11:00",
+     171284.0
+    ],
+    [
+     "11:05",
+     171293.0
+    ],
+    [
+     "11:10",
+     171307.0
+    ],
+    [
+     "11:15",
+     171386.0
+    ],
+    [
+     "11:20",
+     171428.0
+    ],
+    [
+     "11:25",
+     171590.0
+    ],
+    [
+     "11:30",
+     171538.0
+    ],
+    [
+     "11:35",
+     171618.0
+    ],
+    [
+     "11:40",
+     171452.0
+    ],
+    [
+     "11:45",
+     171121.0
+    ],
+    [
+     "11:50",
+     171137.0
+    ],
+    [
+     "11:55",
+     171256.0
+    ],
+    [
+     "12:00",
+     171334.0
+    ],
+    [
+     "12:05",
+     171010.0
+    ],
+    [
+     "12:10",
+     171072.0
+    ],
+    [
+     "12:15",
+     171210.0
+    ],
+    [
+     "12:20",
+     170972.0
+    ],
+    [
+     "12:25",
+     170788.0
+    ],
+    [
+     "12:30",
+     171036.0
+    ],
+    [
+     "12:35",
+     171025.0
+    ],
+    [
+     "12:40",
+     170985.0
+    ],
+    [
+     "12:45",
+     170944.0
+    ],
+    [
+     "12:50",
+     171401.0
+    ],
+    [
+     "12:55",
+     171406.0
+    ],
+    [
+     "13:00",
+     171423.0
+    ],
+    [
+     "13:05",
+     171525.0
+    ],
+    [
+     "13:10",
+     171608.0
+    ],
+    [
+     "13:15",
+     171520.0
+    ],
+    [
+     "13:20",
+     171368.0
+    ],
+    [
+     "13:25",
+     171443.0
+    ],
+    [
+     "13:30",
+     171342.0
+    ],
+    [
+     "13:35",
+     171398.0
+    ],
+    [
+     "13:40",
+     171468.0
+    ],
+    [
+     "13:45",
+     171518.0
+    ],
+    [
+     "13:50",
+     171533.0
+    ],
+    [
+     "13:54",
+     171544.0
+    ]
+   ]
+  },
+  "dolar": {
+   "anterior": 5.647,
+   "pontos": [
+    [
+     "09:00",
+     5.6943
+    ],
+    [
+     "09:05",
+     5.7028
+    ],
+    [
+     "09:10",
+     5.6943
+    ],
+    [
+     "09:15",
+     5.6938
+    ],
+    [
+     "09:20",
+     5.6931
+    ],
+    [
+     "09:25",
+     5.6898
+    ],
+    [
+     "09:30",
+     5.6965
+    ],
+    [
+     "09:35",
+     5.6868
+    ],
+    [
+     "09:40",
+     5.6903
+    ],
+    [
+     "09:45",
+     5.6995
+    ],
+    [
+     "09:50",
+     5.692
+    ],
+    [
+     "09:55",
+     5.688
+    ],
+    [
+     "10:00",
+     5.6933
+    ],
+    [
+     "10:05",
+     5.6994
+    ],
+    [
+     "10:10",
+     5.6961
+    ],
+    [
+     "10:15",
+     5.702
+    ],
+    [
+     "10:20",
+     5.706
+    ],
+    [
+     "10:25",
+     5.7026
+    ],
+    [
+     "10:30",
+     5.6777
+    ],
+    [
+     "10:35",
+     5.6831
+    ],
+    [
+     "10:40",
+     5.6882
+    ],
+    [
+     "10:45",
+     5.6931
+    ],
+    [
+     "10:50",
+     5.6906
+    ],
+    [
+     "10:55",
+     5.7012
+    ],
+    [
+     "11:00",
+     5.6954
+    ],
+    [
+     "11:05",
+     5.6854
+    ],
+    [
+     "11:10",
+     5.6872
+    ],
+    [
+     "11:15",
+     5.6844
+    ],
+    [
+     "11:20",
+     5.6907
+    ],
+    [
+     "11:25",
+     5.6894
+    ],
+    [
+     "11:30",
+     5.6893
+    ],
+    [
+     "11:35",
+     5.6917
+    ],
+    [
+     "11:40",
+     5.6957
+    ],
+    [
+     "11:45",
+     5.706
+    ],
+    [
+     "11:50",
+     5.697
+    ],
+    [
+     "11:55",
+     5.6939
+    ],
+    [
+     "12:00",
+     5.6989
+    ],
+    [
+     "12:05",
+     5.7059
+    ],
+    [
+     "12:10",
+     5.7044
+    ],
+    [
+     "12:15",
+     5.7045
+    ],
+    [
+     "12:20",
+     5.7095
+    ],
+    [
+     "12:25",
+     5.704
+    ],
+    [
+     "12:30",
+     5.701
+    ],
+    [
+     "12:35",
+     5.6993
+    ],
+    [
+     "12:40",
+     5.693
+    ],
+    [
+     "12:45",
+     5.6915
+    ],
+    [
+     "12:50",
+     5.6839
+    ],
+    [
+     "12:55",
+     5.683
+    ],
+    [
+     "13:00",
+     5.6799
+    ],
+    [
+     "13:05",
+     5.6754
+    ],
+    [
+     "13:10",
+     5.677
+    ],
+    [
+     "13:15",
+     5.6699
+    ],
+    [
+     "13:20",
+     5.6771
+    ],
+    [
+     "13:25",
+     5.6766
+    ],
+    [
+     "13:30",
+     5.6805
+    ],
+    [
+     "13:35",
+     5.6784
+    ],
+    [
+     "13:40",
+     5.6798
+    ],
+    [
+     "13:45",
+     5.6807
+    ],
+    [
+     "13:50",
+     5.6764
+    ],
+    [
+     "13:55",
+     5.675
+    ],
+    [
+     "14:00",
+     5.6781
+    ],
+    [
+     "14:05",
+     5.6781
+    ],
+    [
+     "14:09",
+     5.6766
+    ]
+   ]
+  },
+  "marcadores": [
+   {
+    "hora": "11:47",
+    "titulo": "Ibovespa sobe após payroll, enquanto mercado aguarda pacote fiscal do governo; dólar tem leve alta",
+    "fonte": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": 0.05,
+    "dolar30": -0.03
+   },
+   {
+    "hora": "12:25",
+    "titulo": "Ibovespa sobe com corte de vagas nos EUA, mas temor fiscal no Brasil limita avanço",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVY0QjRaU1FiVWhzbFZHYlg3aTVNVDFvTGlDSVpLVUNYX2w3LU0zc2d2VGUtSHlkeDNXZWxwOWFHTG1UVWZYVHkxMDczTElUQVZJUUZGcF95c2tEcThmaW41c3FKdTJHOE9KX3F6MXV0M3BYeEd0T045RVJDT1VBdzBCRHF4ZEZuV0V3TXd5NjJpREd0dnhtaDFjTDRHSUgxLXdUTFRFSTMzNzJVMmlubmFZOUV5dlNWemNSV9IBwgFBVV95cUxNXzFyNTZTSlN3R096MGVrX0tzOWMtNnNnRnpFVHVyMklLMGwzZDdSTmFnUGhUd3l5YXNaRlh4TFljazh4TndxdlJXRURZMGRWc09yaDk5MkZHLTB6bnhtOWxja1lDRFdpdFphN2RFUkg5TzRXcFpUdm5XU2FDdkJpQUJ0SDJsckV0VXUxWDhmdkFiRHFxNnRoeVdGZWRwck9uVnZKZ2xCbGVtU1J5eHlkZm1xS3o2anl0cG5BRTNLTmVXZw?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": 0.36,
+    "dolar30": -0.35
+   },
+   {
+    "hora": "12:33",
+    "titulo": "Taxas do Tesouro seguem pressionadas mesmo com payroll fraco; Prefixado 2032 vai a 14,51%",
+    "fonte": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVjZXS1RhNndVX01nNVdDWjN1c0dlc2hNM1BvUC14THhDMWdJVkVPUV9Gb0Q1LWVXaGduY09XOU9GUFU2d2txVnNyNVlNSm8tUXJma2NmSGtySHNMNGxFU203ZFg5bWdUNkZxU3lDOE5kSHdjOEpZN3Vadks3azVBUEVDSklmdEpWcTdueTM4eFZVZUxEQWdoWGNkZ2Y1Q1l5SkZCRVlQMjE5WWM3TW9tNVUtTzlvTHpQeHlZRFd4T21VamJNaUd4SXhLUmVKYk5VNV9PMk1nU0RJaGRSa2fSAeMBQVVfeXFMTTdIUHlDdlY4TDJDcVdtZDJMNXFpeUJGemFhQnJuUTVUOWFyTlp0RzBjVlZSVjNscVRpUzNYUWl6Yk1NbW9GZmJ3MkVfVUlXLTdGa05hcmpQUlJmbWZzVEFUX3BKMGlSN2t1R2pXejRNbWVJNjF2OEdfRk52QmRod0hDZnN2akJWSkwxU1pUdDZ2NUZzLVl4ZFRoOVdGZ1duTF9rSzh3cjEtaktHY1hyeEFjVzRKQVFsalNwd1lIVDVCT051SFZYRG1kdjV0dzdPUms5ckVFRVVDS0NEMU83Yjh0WUE?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": 0.23,
+    "dolar30": -0.37
+   },
+   {
+    "hora": "12:52",
+    "titulo": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": -0.02,
+    "dolar30": -0.12
+   },
+   {
+    "hora": "12:55",
+    "titulo": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
+    "fonte": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFhzWk80RVdoUkxENktCV00tUk1XMjdma2JqdmdrVzBJZzBmZ1hwbW5FdWRONEo0VHNudTdBTy1uX3A4V2d6aUo4Vm1TTWtRNEZ5VHpCSS05VEFNOFR2dTVOUWhINWJicnFlaV9vRy1Oal9NXzJ2Y2tfWkEtLVZ4aVdzYURDNncwUkVfRUVoN05iRWZkMi1XVTBCMEN1dFZnX1FDT3JzeFJTMENUZVEwQWhweXY1UFZmdnQwYmlkZHhUcXRXVkNV?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": -0.02,
+    "dolar30": -0.1
+   },
+   {
+    "hora": "13:08",
+    "titulo": "Ajuste fiscal: 2ª etapa deve ser anunciada na segunda-feira, indicam assessores da Câmara",
+    "fonte": "Estadão",
+    "url": "https://www.estadao.com.br/economia/ajuste-fiscal-2-etapa-deve-ser-anunciada-na-segunda-feira-indicam-assessores-da-camara/",
+    "impacto": "medio",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": -0.07,
+    "dolar30": 0.05
+   },
+   {
+    "hora": "13:13",
+    "titulo": "Wall Street abre em baixa com perdas lideradas pela Nvidia",
+    "fonte": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVh4d1owWkwxNks3bFFxUng2Z1hxMmJCRUN3ekRZLTk5TzI5TEFpQ2dSV0lfZUxmUTlkRXU4YV9ZbkptVlZUUVY1MTQ4NVZyZ1U4TWRwb3RzWHNFY3lVa2lTRm5RZjdOTEhaSnJicFlZcDN5Z1NDTWJOaUZLUWRyTjhuX29oczg?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "ibov30": -0.08,
+    "dolar30": 0.05
+   },
+   {
+    "hora": "13:45",
+    "titulo": "Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZG1ocEtkQjJTUUtMbGJXVkxxcEVKSWhZbE1wX2p2ZDJLeGJDRUNNR0g4T1k2MVNzdUtuS3R5Z3NLOHlSRWFZZTg4V1dCYUZHb0ZQZ19ienl6ZVY2WlJzWnY0RDhicjRFOXo1YS1pQTIyaXFxWjBjS2lXSHRDQWZ2XzlrZFB0dmlNU0o0YXJSSHp0VXJ1ZUp1YnNlcGR4M21sRGtJX0lHSGtNVXBhdElpaHFWNjlCQdIBuwFBVV95cUxNd212WkJvcTdmdUoxejNWMllvWGhGT3Z0QWpZYWpkaWZZdTVCMG9qNnNpYWNjdVBrRnlaa1A0ODliWnlmMWJpZVdUdHg2dENmTTBHSTRTeTRSZUg2TlE4UTlIMkU5NFpVWDRBUVpqMnFvLTJ4cW1aZEtkVXAyZ1pMR21SQnZNc3JPZGttU0N5cUJUY1BaN3JOX1NBVENxWElnVnNNaWxQR1RodGZPaUdhSldhT1h5Ymc5SHow?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": null
+   },
+   {
+    "hora": "13:50",
+    "titulo": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJRLVJDMVJXZG8tX0dTV2ZWcXpVUzJtb0tPSXA0dThzVEZiUjg2ZEJodVoyTFpQWDdLWkNRdnFtek95alB2SlptNjk1WVoxV2ZLTGd5NVBLdlZON0JSaHY4amF5WG9GMVo3aF85Tlk3UnZBakxOcWdKYlV2TmxuUTBUb0JjU0UyV2NmTVp2Q2NneUIzYnl4VlNPNFbSAaIBQVVfeXFMTjJlaTFMUVpTSF96aTJxMlRsNXVfVGl2WnZDTmpTbi14YjFvTk5yenJJY29yc3lVTm42RDlhUTdUVjk5NTAwQzZjdjVrWkh3U3hlbWVra2NUOExGYVlFamJzRUsxQU9pSFhXaXJVMGNTVm9LdEtMZVZxdHp4QTJSTWJVd1NnUVNScE9QTDlCTEdhOG5xeVVhczNTZmE0T012YTV3?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": null
+   }
+  ]
+ },
  "hoje": [
   {
-   "titulo": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "titulo": "Ibovespa sobe após payroll, enquanto mercado aguarda pacote fiscal do governo; dólar tem leve alta",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5",
+   "publicado": "2026-12-04T11:47-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa sobe com corte de vagas nos EUA, mas temor fiscal no Brasil limita avanço",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVY0QjRaU1FiVWhzbFZHYlg3aTVNVDFvTGlDSVpLVUNYX2w3LU0zc2d2VGUtSHlkeDNXZWxwOWFHTG1UVWZYVHkxMDczTElUQVZJUUZGcF95c2tEcThmaW41c3FKdTJHOE9KX3F6MXV0M3BYeEd0T045RVJDT1VBdzBCRHF4ZEZuV0V3TXd5NjJpREd0dnhtaDFjTDRHSUgxLXdUTFRFSTMzNzJVMmlubmFZOUV5dlNWemNSV9IBwgFBVV95cUxNXzFyNTZTSlN3R096MGVrX0tzOWMtNnNnRnpFVHVyMklLMGwzZDdSTmFnUGhUd3l5YXNaRlh4TFljazh4TndxdlJXRURZMGRWc09yaDk5MkZHLTB6bnhtOWxja1lDRFdpdFphN2RFUkg5TzRXcFpUdm5XU2FDdkJpQUJ0SDJsckV0VXUxWDhmdkFiRHFxNnRoeVdGZWRwck9uVnZKZ2xCbGVtU1J5eHlkZm1xS3o2anl0cG5BRTNLTmVXZw?oc=5",
+   "publicado": "2026-12-04T12:25-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Taxas do Tesouro seguem pressionadas mesmo com payroll fraco; Prefixado 2032 vai a 14,51%",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVjZXS1RhNndVX01nNVdDWjN1c0dlc2hNM1BvUC14THhDMWdJVkVPUV9Gb0Q1LWVXaGduY09XOU9GUFU2d2txVnNyNVlNSm8tUXJma2NmSGtySHNMNGxFU203ZFg5bWdUNkZxU3lDOE5kSHdjOEpZN3Vadks3azVBUEVDSklmdEpWcTdueTM4eFZVZUxEQWdoWGNkZ2Y1Q1l5SkZCRVlQMjE5WWM3TW9tNVUtTzlvTHpQeHlZRFd4T21VamJNaUd4SXhLUmVKYk5VNV9PMk1nU0RJaGRSa2fSAeMBQVVfeXFMTTdIUHlDdlY4TDJDcVdtZDJMNXFpeUJGemFhQnJuUTVUOWFyTlp0RzBjVlZSVjNscVRpUzNYUWl6Yk1NbW9GZmJ3MkVfVUlXLTdGa05hcmpQUlJmbWZzVEFUX3BKMGlSN2t1R2pXejRNbWVJNjF2OEdfRk52QmRod0hDZnN2akJWSkwxU1pUdDZ2NUZzLVl4ZFRoOVdGZ1duTF9rSzh3cjEtaktHY1hyeEFjVzRKQVFsalNwd1lIVDVCT051SFZYRG1kdjV0dzdPUms5ckVFRVVDS0NEMU83Yjh0WUE?oc=5",
+   "publicado": "2026-12-04T12:33-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "publicado": "2026-12-04T03:03-03:00",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "publicado": "2026-12-04T12:52-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFhzWk80RVdoUkxENktCV00tUk1XMjdma2JqdmdrVzBJZzBmZ1hwbW5FdWRONEo0VHNudTdBTy1uX3A4V2d6aUo4Vm1TTWtRNEZ5VHpCSS05VEFNOFR2dTVOUWhINWJicnFlaV9vRy1Oal9NXzJ2Y2tfWkEtLVZ4aVdzYURDNncwUkVfRUVoN05iRWZkMi1XVTBCMEN1dFZnX1FDT3JzeFJTMENUZVEwQWhweXY1UFZmdnQwYmlkZHhUcXRXVkNV?oc=5",
+   "publicado": "2026-12-04T12:55-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -13,10 +645,10 @@
    "tickers": []
   },
   {
-   "titulo": "Fiscalização resgata 28 vigilantes em situação análoga à escravidão no interior de SP",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fiscalizacao-resgata-28-vigilantes-em-situacao-analoga-a-escravidao-no-interior-de-sp.shtml",
-   "publicado": "2026-12-04T03:26-03:00",
+   "titulo": "Ajuste fiscal: 2ª etapa deve ser anunciada na segunda-feira, indicam assessores da Câmara",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/ajuste-fiscal-2-etapa-deve-ser-anunciada-na-segunda-feira-indicam-assessores-da-camara/",
+   "publicado": "2026-12-04T13:08-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -24,60 +656,94 @@
    "tickers": []
   },
   {
-   "titulo": "Apetite baixo por LFTs dificulta emissões do Tesouro",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2FOZThLbkhqalVXNi1KbTlFbDVBV01PaVhiNDYyV25LN3hJWGVjekJvTXhNZjEwWHBLZklYME5JVWEzcG9UWVVMMndqSlpMblpQN2VOVmY0Sl9PbnExemdSUmFLcUVOTkZObVhmNjNIRTZiUTFwUDZsN3JEWnd1T3hfM3dXdXN1YUNDZm82S2c2LWFCaDh1TWdJbU9ZLTJMSTlsSm9KbjF1eDhqSXdVaVJUMNIBwgFBVV95cUxQWGxNTW1hZkZhaDNZQ1Vhcm5kU3VDcjFsUzI2WG9SZ2llNUlBLUdWeFZsR0JxUFRZclc3Y3hNY3VYS1V1dXFVV1djSXQ2a0lwSUF4OGhyQTNBR3lEREdsWlZKNHJoQjhCZmE1cEI3S0s4VUwwMzlXME9iVUZrYXVmSlRNcUZtSml5M29JVkpzdUVTZVZqRFc5SVJqY1gyeUdXNzRPSi05ZzkyLUg3SnAyamtsdFpZYUJaVlp4cVhDdHBEUQ?oc=5",
-   "publicado": "2026-12-04T03:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Muse, a IA da Meta, terá acesso à Shopee e Magazine Luiza para ajudar em compras",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/muse-a-ia-da-meta-tera-acesso-a-shopee-e-magazine-luiza-para-ajudar-em-compras.shtml",
-   "publicado": "2026-12-04T04:00-03:00",
+   "titulo": "Wall Street abre em baixa com perdas lideradas pela Nvidia",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVh4d1owWkwxNks3bFFxUng2Z1hxMmJCRUN3ekRZLTk5TzI5TEFpQ2dSV0lfZUxmUTlkRXU4YV9ZbkptVlZUUVY1MTQ4NVZyZ1U4TWRwb3RzWHNFY3lVa2lTRm5RZjdOTEhaSnJicFlZcDN5Z1NDTWJOaUZLUWRyTjhuX29oczg?oc=5",
+   "publicado": "2026-12-04T13:13-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
-   "tickers": [
-    "MGLU3"
-   ]
+   "tickers": []
+  },
+  {
+   "titulo": "Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZG1ocEtkQjJTUUtMbGJXVkxxcEVKSWhZbE1wX2p2ZDJLeGJDRUNNR0g4T1k2MVNzdUtuS3R5Z3NLOHlSRWFZZTg4V1dCYUZHb0ZQZ19ienl6ZVY2WlJzWnY0RDhicjRFOXo1YS1pQTIyaXFxWjBjS2lXSHRDQWZ2XzlrZFB0dmlNU0o0YXJSSHp0VXJ1ZUp1YnNlcGR4M21sRGtJX0lHSGtNVXBhdElpaHFWNjlCQdIBuwFBVV95cUxNd212WkJvcTdmdUoxejNWMllvWGhGT3Z0QWpZYWpkaWZZdTVCMG9qNnNpYWNjdVBrRnlaa1A0ODliWnlmMWJpZVdUdHg2dENmTTBHSTRTeTRSZUg2TlE4UTlIMkU5NFpVWDRBUVpqMnFvLTJ4cW1aZEtkVXAyZ1pMR21SQnZNc3JPZGttU0N5cUJUY1BaN3JOX1NBVENxWElnVnNNaWxQR1RodGZPaUdhSldhT1h5Ymc5SHow?oc=5",
+   "publicado": "2026-12-04T13:45-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJRLVJDMVJXZG8tX0dTV2ZWcXpVUzJtb0tPSXA0dThzVEZiUjg2ZEJodVoyTFpQWDdLWkNRdnFtek95alB2SlptNjk1WVoxV2ZLTGd5NVBLdlZON0JSaHY4amF5WG9GMVo3aF85Tlk3UnZBakxOcWdKYlV2TmxuUTBUb0JjU0UyV2NmTVp2Q2NneUIzYnl4VlNPNFbSAaIBQVVfeXFMTjJlaTFMUVpTSF96aTJxMlRsNXVfVGl2WnZDTmpTbi14YjFvTk5yenJJY29yc3lVTm42RDlhUTdUVjk5NTAwQzZjdjVrWkh3U3hlbWVra2NUOExGYVlFamJzRUsxQU9pSFhXaXJVMGNTVm9LdEtMZVZxdHp4QTJSTWJVd1NnUVNScE9QTDlCTEdhOG5xeVVhczNTZmE0T012YTV3?oc=5",
+   "publicado": "2026-12-04T13:50-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-04T04:24-03:00",
+ "atualizado_em": "2026-12-04T14:09-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
   "Folha",
-  "Valor"
+  "InfoMoney"
  ],
  "noticias": [
   {
-   "titulo": "Muse, a IA da Meta, terá acesso à Shopee e Magazine Luiza para ajudar em compras",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/muse-a-ia-da-meta-tera-acesso-a-shopee-e-magazine-luiza-para-ajudar-em-compras.shtml",
-   "publicado": "2026-12-04T04:00-03:00",
+   "titulo": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJRLVJDMVJXZG8tX0dTV2ZWcXpVUzJtb0tPSXA0dThzVEZiUjg2ZEJodVoyTFpQWDdLWkNRdnFtek95alB2SlptNjk1WVoxV2ZLTGd5NVBLdlZON0JSaHY4amF5WG9GMVo3aF85Tlk3UnZBakxOcWdKYlV2TmxuUTBUb0JjU0UyV2NmTVp2Q2NneUIzYnl4VlNPNFbSAaIBQVVfeXFMTjJlaTFMUVpTSF96aTJxMlRsNXVfVGl2WnZDTmpTbi14YjFvTk5yenJJY29yc3lVTm42RDlhUTdUVjk5NTAwQzZjdjVrWkh3U3hlbWVra2NUOExGYVlFamJzRUsxQU9pSFhXaXJVMGNTVm9LdEtMZVZxdHp4QTJSTWJVd1NnUVNScE9QTDlCTEdhOG5xeVVhczNTZmE0T012YTV3?oc=5",
+   "publicado": "2026-12-04T13:50-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZG1ocEtkQjJTUUtMbGJXVkxxcEVKSWhZbE1wX2p2ZDJLeGJDRUNNR0g4T1k2MVNzdUtuS3R5Z3NLOHlSRWFZZTg4V1dCYUZHb0ZQZ19ienl6ZVY2WlJzWnY0RDhicjRFOXo1YS1pQTIyaXFxWjBjS2lXSHRDQWZ2XzlrZFB0dmlNU0o0YXJSSHp0VXJ1ZUp1YnNlcGR4M21sRGtJX0lHSGtNVXBhdElpaHFWNjlCQdIBuwFBVV95cUxNd212WkJvcTdmdUoxejNWMllvWGhGT3Z0QWpZYWpkaWZZdTVCMG9qNnNpYWNjdVBrRnlaa1A0ODliWnlmMWJpZVdUdHg2dENmTTBHSTRTeTRSZUg2TlE4UTlIMkU5NFpVWDRBUVpqMnFvLTJ4cW1aZEtkVXAyZ1pMR21SQnZNc3JPZGttU0N5cUJUY1BaN3JOX1NBVENxWElnVnNNaWxQR1RodGZPaUdhSldhT1h5Ymc5SHow?oc=5",
+   "publicado": "2026-12-04T13:45-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Wall Street abre em baixa com perdas lideradas pela Nvidia",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYVh4d1owWkwxNks3bFFxUng2Z1hxMmJCRUN3ekRZLTk5TzI5TEFpQ2dSV0lfZUxmUTlkRXU4YV9ZbkptVlZUUVY1MTQ4NVZyZ1U4TWRwb3RzWHNFY3lVa2lTRm5RZjdOTEhaSnJicFlZcDN5Z1NDTWJOaUZLUWRyTjhuX29oczg?oc=5",
+   "publicado": "2026-12-04T13:13-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
-   "tickers": [
-    "MGLU3"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Apetite baixo por LFTs dificulta emissões do Tesouro",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2FOZThLbkhqalVXNi1KbTlFbDVBV01PaVhiNDYyV25LN3hJWGVjekJvTXhNZjEwWHBLZklYME5JVWEzcG9UWVVMMndqSlpMblpQN2VOVmY0Sl9PbnExemdSUmFLcUVOTkZObVhmNjNIRTZiUTFwUDZsN3JEWnd1T3hfM3dXdXN1YUNDZm82S2c2LWFCaDh1TWdJbU9ZLTJMSTlsSm9KbjF1eDhqSXdVaVJUMNIBwgFBVV95cUxQWGxNTW1hZkZhaDNZQ1Vhcm5kU3VDcjFsUzI2WG9SZ2llNUlBLUdWeFZsR0JxUFRZclc3Y3hNY3VYS1V1dXFVV1djSXQ2a0lwSUF4OGhyQTNBR3lEREdsWlZKNHJoQjhCZmE1cEI3S0s4VUwwMzlXME9iVUZrYXVmSlRNcUZtSml5M29JVkpzdUVTZVZqRFc5SVJqY1gyeUdXNzRPSi05ZzkyLUg3SnAyamtsdFpZYUJaVlp4cVhDdHBEUQ?oc=5",
-   "publicado": "2026-12-04T03:30-03:00",
+   "titulo": "Ajuste fiscal: 2ª etapa deve ser anunciada na segunda-feira, indicam assessores da Câmara",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/ajuste-fiscal-2-etapa-deve-ser-anunciada-na-segunda-feira-indicam-assessores-da-camara/",
+   "publicado": "2026-12-04T13:08-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -85,10 +751,10 @@
    "tickers": []
   },
   {
-   "titulo": "Fiscalização resgata 28 vigilantes em situação análoga à escravidão no interior de SP",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fiscalizacao-resgata-28-vigilantes-em-situacao-analoga-a-escravidao-no-interior-de-sp.shtml",
-   "publicado": "2026-12-04T03:26-03:00",
+   "titulo": "Taxas dos DIs têm altas firmes em meio a preocupações com a política fiscal",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFhzWk80RVdoUkxENktCV00tUk1XMjdma2JqdmdrVzBJZzBmZ1hwbW5FdWRONEo0VHNudTdBTy1uX3A4V2d6aUo4Vm1TTWtRNEZ5VHpCSS05VEFNOFR2dTVOUWhINWJicnFlaV9vRy1Oal9NXzJ2Y2tfWkEtLVZ4aVdzYURDNncwUkVfRUVoN05iRWZkMi1XVTBCMEN1dFZnX1FDT3JzeFJTMENUZVEwQWhweXY1UFZmdnQwYmlkZHhUcXRXVkNV?oc=5",
+   "publicado": "2026-12-04T12:55-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -96,12 +762,62 @@
    "tickers": []
   },
   {
-   "titulo": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "titulo": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "publicado": "2026-12-04T03:03-03:00",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "publicado": "2026-12-04T12:52-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Taxas do Tesouro seguem pressionadas mesmo com payroll fraco; Prefixado 2032 vai a 14,51%",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVjZXS1RhNndVX01nNVdDWjN1c0dlc2hNM1BvUC14THhDMWdJVkVPUV9Gb0Q1LWVXaGduY09XOU9GUFU2d2txVnNyNVlNSm8tUXJma2NmSGtySHNMNGxFU203ZFg5bWdUNkZxU3lDOE5kSHdjOEpZN3Vadks3azVBUEVDSklmdEpWcTdueTM4eFZVZUxEQWdoWGNkZ2Y1Q1l5SkZCRVlQMjE5WWM3TW9tNVUtTzlvTHpQeHlZRFd4T21VamJNaUd4SXhLUmVKYk5VNV9PMk1nU0RJaGRSa2fSAeMBQVVfeXFMTTdIUHlDdlY4TDJDcVdtZDJMNXFpeUJGemFhQnJuUTVUOWFyTlp0RzBjVlZSVjNscVRpUzNYUWl6Yk1NbW9GZmJ3MkVfVUlXLTdGa05hcmpQUlJmbWZzVEFUX3BKMGlSN2t1R2pXejRNbWVJNjF2OEdfRk52QmRod0hDZnN2akJWSkwxU1pUdDZ2NUZzLVl4ZFRoOVdGZ1duTF9rSzh3cjEtaktHY1hyeEFjVzRKQVFsalNwd1lIVDVCT051SFZYRG1kdjV0dzdPUms5ckVFRVVDS0NEMU83Yjh0WUE?oc=5",
+   "publicado": "2026-12-04T12:33-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa sobe com corte de vagas nos EUA, mas temor fiscal no Brasil limita avanço",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVY0QjRaU1FiVWhzbFZHYlg3aTVNVDFvTGlDSVpLVUNYX2w3LU0zc2d2VGUtSHlkeDNXZWxwOWFHTG1UVWZYVHkxMDczTElUQVZJUUZGcF95c2tEcThmaW41c3FKdTJHOE9KX3F6MXV0M3BYeEd0T045RVJDT1VBdzBCRHF4ZEZuV0V3TXd5NjJpREd0dnhtaDFjTDRHSUgxLXdUTFRFSTMzNzJVMmlubmFZOUV5dlNWemNSV9IBwgFBVV95cUxNXzFyNTZTSlN3R096MGVrX0tzOWMtNnNnRnpFVHVyMklLMGwzZDdSTmFnUGhUd3l5YXNaRlh4TFljazh4TndxdlJXRURZMGRWc09yaDk5MkZHLTB6bnhtOWxja1lDRFdpdFphN2RFUkg5TzRXcFpUdm5XU2FDdkJpQUJ0SDJsckV0VXUxWDhmdkFiRHFxNnRoeVdGZWRwck9uVnZKZ2xCbGVtU1J5eHlkZm1xS3o2anl0cG5BRTNLTmVXZw?oc=5",
+   "publicado": "2026-12-04T12:25-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+   "publicado": "2026-12-04T12:15-03:00",
    "impacto": "medio",
    "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa sobe após payroll, enquanto mercado aguarda pacote fiscal do governo; dólar tem leve alta",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5",
+   "publicado": "2026-12-04T11:47-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
     "DI"
    ],
    "tickers": []
