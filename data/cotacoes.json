@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-04T05:56-03:00",
+ "atualizado_em": "2026-12-04T14:10-03:00",
  "fonte": "brapi.dev (atraso de ~30 min)",
  "itens": [
   {
@@ -13,26 +13,26 @@
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 41.39,
-   "var_pct": -1.0,
-   "hora": "2026-12-03T22:47:36.000Z",
-   "mcap": 572890721917.0
+   "preco": 41.44,
+   "var_pct": 0.12,
+   "hora": "2026-12-04T17:08:30.000Z",
+   "mcap": 566492368544.0
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 57.75,
-   "var_pct": 0.87,
-   "hora": "2026-12-03T22:47:36.000Z",
-   "mcap": 228171818497.0
+   "preco": 58.43,
+   "var_pct": 1.18,
+   "hora": "2026-12-04T17:08:30.000Z",
+   "mcap": 230164585471.0
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 40.65,
-   "var_pct": -1.67,
-   "hora": "2026-12-03T22:47:36.000Z",
-   "mcap": 478274336402.0
+   "preco": 41.0,
+   "var_pct": 0.86,
+   "hora": "2026-12-04T17:08:30.000Z",
+   "mcap": 471974621313.0
   },
   {
    "ticker": "BBDC4",
@@ -91,21 +91,21 @@
    "mcap": 52046933726.0
   }
  ],
- "mapa_em": "2026-11-26T19:15-03:00",
+ "mapa_em": "2026-12-04T14:10-03:00",
  "mapa": [
   {
    "ticker": "PETR4",
    "setor": "Petróleo e gás",
-   "preco": 43.19,
-   "var_pct": 4.42,
-   "mcap": 567151626640.0
+   "preco": 41.44,
+   "var_pct": 0.12,
+   "mcap": 566492368544.0
   },
   {
    "ticker": "PRIO3",
    "setor": "Petróleo e gás",
-   "preco": 62.45,
-   "var_pct": 3.22,
-   "mcap": 50421768646.0
+   "preco": 61.93,
+   "var_pct": -0.83,
+   "mcap": 52046933726.0
   },
   {
    "ticker": "VBBR3",
@@ -131,9 +131,9 @@
   {
    "ticker": "VALE3",
    "setor": "Mineração e siderurgia",
-   "preco": 58.73,
-   "var_pct": 3.22,
-   "mcap": 226776887697.0
+   "preco": 58.43,
+   "var_pct": 1.18,
+   "mcap": 230164585471.0
   },
   {
    "ticker": "GGBR4",
@@ -152,23 +152,23 @@
   {
    "ticker": "ITUB4",
    "setor": "Bancos e financeiro",
-   "preco": 42.56,
-   "var_pct": 6.37,
-   "mcap": 461225220356.0
+   "preco": 41.0,
+   "var_pct": 0.86,
+   "mcap": 471974621313.0
   },
   {
    "ticker": "BBDC4",
    "setor": "Bancos e financeiro",
-   "preco": 15.83,
-   "var_pct": 11.56,
-   "mcap": 151310020737.0
+   "preco": 16.07,
+   "var_pct": 1.52,
+   "mcap": 167388724517.0
   },
   {
    "ticker": "BBAS3",
    "setor": "Bancos e financeiro",
-   "preco": 16.54,
-   "var_pct": 12.59,
-   "mcap": 84009410608.0
+   "preco": 16.9,
+   "var_pct": 2.18,
+   "mcap": 94589228595.0
   },
   {
    "ticker": "ITSA4",
@@ -187,9 +187,9 @@
   {
    "ticker": "B3SA3",
    "setor": "Bancos e financeiro",
-   "preco": 16.16,
-   "var_pct": 10.84,
-   "mcap": 70836829961.0
+   "preco": 17.23,
+   "var_pct": 6.62,
+   "mcap": 78513248790.0
   },
   {
    "ticker": "BBSE3",
@@ -208,9 +208,9 @@
   {
    "ticker": "ELET3",
    "setor": "Energia e saneamento",
-   "preco": 48.77,
-   "var_pct": 5.65,
-   "mcap": 112314154043.0
+   "preco": 50.67,
+   "var_pct": 3.9,
+   "mcap": 118664674224.0
   },
   {
    "ticker": "SBSP3",
@@ -243,9 +243,9 @@
   {
    "ticker": "ABEV3",
    "setor": "Consumo e varejo",
-   "preco": 16.43,
-   "var_pct": 3.92,
-   "mcap": 244744580851.0
+   "preco": 16.26,
+   "var_pct": -1.03,
+   "mcap": 254342405525.0
   },
   {
    "ticker": "LREN3",
@@ -257,9 +257,9 @@
   {
    "ticker": "MGLU3",
    "setor": "Consumo e varejo",
-   "preco": 9.65,
-   "var_pct": 3.88,
-   "mcap": 7206207155.0
+   "preco": 9.84,
+   "var_pct": -0.81,
+   "mcap": 7694895137.0
   },
   {
    "ticker": "ASAI3",
@@ -278,9 +278,9 @@
   {
    "ticker": "WEGE3",
    "setor": "Indústria e serviços",
-   "preco": 51.36,
-   "var_pct": 3.44,
-   "mcap": 208331988239.0
+   "preco": 49.87,
+   "var_pct": -2.9,
+   "mcap": 215507164436.0
   },
   {
    "ticker": "RENT3",
