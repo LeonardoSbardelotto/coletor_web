@@ -1,8 +1,20 @@
 {
  "mercado": {},
- "hoje": [],
+ "hoje": [
+  {
+   "titulo": "Interesse por investimentos no exterior dispara, mas exige atenção a taxas, impostos e dólar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNGpQTGZ3QXYyeVJvSmZOTUdfSVVwdHhPQlE4Mm1ua2JGZGZpVVpHdmhWejJLTkItQ3BPdUx5QkxXWkhydG9yQjBSMzFWZVhjRHZRTFBwb3oyejZUQ2h5N042aHVUNGtkTHBsTUVWbEF4X3Utc0JTVWhmcUNreWM5R09zTmpvZmk0T0k0SWNCUnUzQld6cUp2TUgyb25fYzRkWF9WS2hBV1ByN1poejBzWVpNQmc5Q0trVFJOTWtxaExLcDRDVnlfYmxuSExnVTZ3Unk0d05jYUdQZnFkLVdORklqYXNFNXFnTVlISkVYcm9Vdkto?oc=5",
+   "publicado": "2026-12-05T13:17-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  }
+ ],
  "enviadas": [],
- "atualizado_em": "2026-12-05T13:31-03:00",
+ "atualizado_em": "2026-12-05T14:59-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -13,10 +25,10 @@
  ],
  "noticias": [
   {
-   "titulo": "Golpes, prisão e dados: quem é o marido de Alice Huang, suspeita de espionar a Nvidia para a China",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/golpes-prisao-e-dados-quem-e-o-marido-de-alice-huang-suspeita-de-espionar-a-nvidia-para-a-china/",
-   "publicado": "2026-12-05T12:14-03:00",
+   "titulo": "Warren Buffett buried in 'small ceremony,' according to the AP",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+   "publicado": "2026-12-05T14:47-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -25,10 +37,21 @@
    "tickers": []
   },
   {
-   "titulo": "Warren Buffett buried in 'small ceremony,' according to the AP",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
-   "publicado": "2026-12-05T10:40-03:00",
+   "titulo": "Interesse por investimentos no exterior dispara, mas exige atenção a taxas, impostos e dólar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNGpQTGZ3QXYyeVJvSmZOTUdfSVVwdHhPQlE4Mm1ua2JGZGZpVVpHdmhWejJLTkItQ3BPdUx5QkxXWkhydG9yQjBSMzFWZVhjRHZRTFBwb3oyejZUQ2h5N042aHVUNGtkTHBsTUVWbEF4X3Utc0JTVWhmcUNreWM5R09zTmpvZmk0T0k0SWNCUnUzQld6cUp2TUgyb25fYzRkWF9WS2hBV1ByN1poejBzWVpNQmc5Q0trVFJOTWtxaExLcDRDVnlfYmxuSExnVTZ3Unk0d05jYUdQZnFkLVdORklqYXNFNXFnTVlISkVYcm9Vdkto?oc=5",
+   "publicado": "2026-12-05T13:17-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Golpes, prisão e dados: quem é o marido de Alice Huang, suspeita de espionar a Nvidia para a China",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/golpes-prisao-e-dados-quem-e-o-marido-de-alice-huang-suspeita-de-espionar-a-nvidia-para-a-china/",
+   "publicado": "2026-12-05T12:14-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
