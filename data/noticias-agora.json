@@ -1,81 +1,22 @@
 {
  "mercado": {},
- "hoje": [
-  {
-   "titulo": "B3 e Ministério da Fazenda firmam acordo para estruturar mercado regulado de carbono no Brasil",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/b3-fazenda-acordo-estruturar-mercado-regulado-carbono/",
-   "publicado": "2026-12-04T19:19-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "B3SA3"
-   ]
-  },
-  {
-   "titulo": "Uma nova rota para a dominância fiscal",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/fernando-dantas/uma-nova-rota-para-a-dominancia-fiscal/",
-   "publicado": "2026-12-04T19:34-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-   "publicado": "2026-12-04T19:43-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Responsabilidade fiscal deve estar a serviço da justiça social, Lula em discurso lido por Mauro Vieira",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-lula-em-discurso-lido-por-mauro-vieira.shtml",
-   "publicado": "2026-12-04T21:52-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  }
- ],
+ "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-04T21:57-03:00",
+ "atualizado_em": "2026-12-05T13:31-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
   "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Responsabilidade fiscal deve estar a serviço da justiça social, Lula em discurso lido por Mauro Vieira",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-lula-em-discurso-lido-por-mauro-vieira.shtml",
-   "publicado": "2026-12-04T21:52-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "China é apontada como responsável por invadir, com ajuda de IA, sistemas de várias agências dos EUA",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/china-e-apontada-como-responsavel-por-invadir-com-ajuda-de-ia-sistemas-de-varias-agencias-dos-eua.shtml",
-   "publicado": "2026-12-04T21:37-03:00",
+   "titulo": "Golpes, prisão e dados: quem é o marido de Alice Huang, suspeita de espionar a Nvidia para a China",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/golpes-prisao-e-dados-quem-e-o-marido-de-alice-huang-suspeita-de-espionar-a-nvidia-para-a-china/",
+   "publicado": "2026-12-05T12:14-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -84,39 +25,16 @@
    "tickers": []
   },
   {
-   "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-   "publicado": "2026-12-04T19:43-03:00",
+   "titulo": "Warren Buffett buried in 'small ceremony,' according to the AP",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+   "publicado": "2026-12-05T10:40-03:00",
    "impacto": "medio",
    "ativos": [
+    "WIN",
     "WDO"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "Uma nova rota para a dominância fiscal",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/fernando-dantas/uma-nova-rota-para-a-dominancia-fiscal/",
-   "publicado": "2026-12-04T19:34-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "B3 e Ministério da Fazenda firmam acordo para estruturar mercado regulado de carbono no Brasil",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/b3-fazenda-acordo-estruturar-mercado-regulado-carbono/",
-   "publicado": "2026-12-04T19:19-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "B3SA3"
-   ]
   }
  ]
 }
