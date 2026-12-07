@@ -2,34 +2,79 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Só o ajuste fiscal leva ao grau de investimento",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/henrique-meirelles/so-o-ajuste-fiscal-leva-ao-grau-de-investimento/",
-   "publicado": "2026-12-06T17:00-03:00",
+   "titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
+   "publicado": "2026-12-06T19:22-03:00",
    "impacto": "medio",
    "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Interesse por investimentos no exterior dispara, mas exige atenção a taxas, impostos e dólar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNGpQTGZ3QXYyeVJvSmZOTUdfSVVwdHhPQlE4Mm1ua2JGZGZpVVpHdmhWejJLTkItQ3BPdUx5QkxXWkhydG9yQjBSMzFWZVhjRHZRTFBwb3oyejZUQ2h5N042aHVUNGtkTHBsTUVWbEF4X3Utc0JTVWhmcUNreWM5R09zTmpvZmk0T0k0SWNCUnUzQld6cUp2TUgyb25fYzRkWF9WS2hBV1ByN1poejBzWVpNQmc5Q0trVFJOTWtxaExLcDRDVnlfYmxuSExnVTZ3Unk0d05jYUdQZnFkLVdORklqYXNFNXFnTVlISkVYcm9Vdkto?oc=5",
+   "publicado": "2026-12-06T19:29-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Trump volta a disparar contra o FED e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/trump-volta-a-disparar-contra-o-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
+   "publicado": "2026-12-06T20:15-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
     "DI"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-06T17:56-03:00",
+ "atualizado_em": "2026-12-06T21:13-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha",
-  "InfoMoney"
+  "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Só o ajuste fiscal leva ao grau de investimento",
+   "titulo": "Trump volta a disparar contra o FED e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/henrique-meirelles/so-o-ajuste-fiscal-leva-ao-grau-de-investimento/",
-   "publicado": "2026-12-06T17:00-03:00",
+   "url": "https://www.estadao.com.br/economia/trump-volta-a-disparar-contra-o-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
+   "publicado": "2026-12-06T20:15-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Interesse por investimentos no exterior dispara, mas exige atenção a taxas, impostos e dólar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNGpQTGZ3QXYyeVJvSmZOTUdfSVVwdHhPQlE4Mm1ua2JGZGZpVVpHdmhWejJLTkItQ3BPdUx5QkxXWkhydG9yQjBSMzFWZVhjRHZRTFBwb3oyejZUQ2h5N042aHVUNGtkTHBsTUVWbEF4X3Utc0JTVWhmcUNreWM5R09zTmpvZmk0T0k0SWNCUnUzQld6cUp2TUgyb25fYzRkWF9WS2hBV1ByN1poejBzWVpNQmc5Q0trVFJOTWtxaExLcDRDVnlfYmxuSExnVTZ3Unk0d05jYUdQZnFkLVdORklqYXNFNXFnTVlISkVYcm9Vdkto?oc=5",
+   "publicado": "2026-12-06T19:29-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
+   "publicado": "2026-12-06T19:22-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
