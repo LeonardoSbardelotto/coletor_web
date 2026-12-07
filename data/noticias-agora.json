@@ -2,68 +2,84 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
-   "publicado": "2026-12-06T19:22-03:00",
-   "impacto": "medio",
+   "titulo": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHBVMFUzTDhpc05LOXA1YWJDX0NGT0t3Mjl3SGdFbUs5ZnhqVWF0TXlRS1dRSXg5dUZCVXFOX3UwR2pINzJLWDNZbktJY1JNVktNaW10akJWU1M1aW4wUU9sOU5ON0pZRE4weV9JRDl1QkUxZnhtdGVZdXFSbFJCRUQ4aGd1Njl2bDFTWFZrVDNKa2dDdE10aHF1WVpLRm0zekI4eXRlSElzOGxoVFd4dEw3RHV2M1NBb3NBWDVtMFo?oc=5",
+   "publicado": "2026-12-06T20:45-03:00",
+   "impacto": "alto",
    "ativos": [
-    "DI"
+    "WIN"
    ],
    "tickers": []
   },
   {
-   "titulo": "Interesse por investimentos no exterior dispara, mas exige atenção a taxas, impostos e dólar",
+   "titulo": "Eleven traça três cenários para o Ibovespa e em um deles o índice supera os 240 mil pontos",
    "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNGpQTGZ3QXYyeVJvSmZOTUdfSVVwdHhPQlE4Mm1ua2JGZGZpVVpHdmhWejJLTkItQ3BPdUx5QkxXWkhydG9yQjBSMzFWZVhjRHZRTFBwb3oyejZUQ2h5N042aHVUNGtkTHBsTUVWbEF4X3Utc0JTVWhmcUNreWM5R09zTmpvZmk0T0k0SWNCUnUzQld6cUp2TUgyb25fYzRkWF9WS2hBV1ByN1poejBzWVpNQmc5Q0trVFJOTWtxaExLcDRDVnlfYmxuSExnVTZ3Unk0d05jYUdQZnFkLVdORklqYXNFNXFnTVlISkVYcm9Vdkto?oc=5",
-   "publicado": "2026-12-06T19:29-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkpOckJ6NWdVS0RhdUFGajY3U0ZISkhjUUV6OFlZN0ZnRmYwVFEyVXBxZFZWTzEyUGl1R2RFMjVKU3hzM3NOUzhZMUh0LUgtS2lHRUMtT20zS3pqVkR6OFZBRXhwZG5TUHhuVFRvZHBKT3dMQVFLdVZQMVM4VDl4YTVFalE1azRxMlk1UTF5NmxzQzNFTU56amwwWnZmMlgxNXRFUUx2TnlSTmc3R0QxSzlhQ0drNHpCbGFBRjN1VUtJT190Q3Q2aGVIOGIzNVpzaGRpbFRINzRhWGRaMkgtZFcxT2ZzOUIyX3U2Rl93?oc=5",
+   "publicado": "2026-12-06T22:53-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petrobras-e-vale-lideram-pagamentos-de-dividendos-em-2026-veja-quando-vale-a-pena-investir.shtml",
+   "publicado": "2026-12-06T23:00-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PETR4",
+    "VALE3"
+   ]
+  },
+  {
+   "titulo": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/construtoras-freiam-lancamentos-de-imoveis-para-2027-com-juros-altos-cambio-e-falta-de-mao-de-obra.shtml",
+   "publicado": "2026-12-06T23:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Trump volta a disparar contra o FED e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/trump-volta-a-disparar-contra-o-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
-   "publicado": "2026-12-06T20:15-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-06T21:13-03:00",
+ "atualizado_em": "2026-12-06T23:25-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
   "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Trump volta a disparar contra o FED e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/trump-volta-a-disparar-contra-o-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
-   "publicado": "2026-12-06T20:15-03:00",
+   "titulo": "Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petrobras-e-vale-lideram-pagamentos-de-dividendos-em-2026-veja-quando-vale-a-pena-investir.shtml",
+   "publicado": "2026-12-06T23:00-03:00",
    "impacto": "alto",
    "ativos": [
-    "WDO",
-    "DI"
+    "WIN"
    ],
-   "tickers": []
+   "tickers": [
+    "PETR4",
+    "VALE3"
+   ]
   },
   {
-   "titulo": "Interesse por investimentos no exterior dispara, mas exige atenção a taxas, impostos e dólar",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNGpQTGZ3QXYyeVJvSmZOTUdfSVVwdHhPQlE4Mm1ua2JGZGZpVVpHdmhWejJLTkItQ3BPdUx5QkxXWkhydG9yQjBSMzFWZVhjRHZRTFBwb3oyejZUQ2h5N042aHVUNGtkTHBsTUVWbEF4X3Utc0JTVWhmcUNreWM5R09zTmpvZmk0T0k0SWNCUnUzQld6cUp2TUgyb25fYzRkWF9WS2hBV1ByN1poejBzWVpNQmc5Q0trVFJOTWtxaExLcDRDVnlfYmxuSExnVTZ3Unk0d05jYUdQZnFkLVdORklqYXNFNXFnTVlISkVYcm9Vdkto?oc=5",
-   "publicado": "2026-12-06T19:29-03:00",
+   "titulo": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/construtoras-freiam-lancamentos-de-imoveis-para-2027-com-juros-altos-cambio-e-falta-de-mao-de-obra.shtml",
+   "publicado": "2026-12-06T23:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -71,13 +87,36 @@
    "tickers": []
   },
   {
-   "titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
-   "publicado": "2026-12-06T19:22-03:00",
+   "titulo": "Eleven traça três cenários para o Ibovespa e em um deles o índice supera os 240 mil pontos",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkpOckJ6NWdVS0RhdUFGajY3U0ZISkhjUUV6OFlZN0ZnRmYwVFEyVXBxZFZWTzEyUGl1R2RFMjVKU3hzM3NOUzhZMUh0LUgtS2lHRUMtT20zS3pqVkR6OFZBRXhwZG5TUHhuVFRvZHBKT3dMQVFLdVZQMVM4VDl4YTVFalE1azRxMlk1UTF5NmxzQzNFTU56amwwWnZmMlgxNXRFUUx2TnlSTmc3R0QxSzlhQ0drNHpCbGFBRjN1VUtJT190Q3Q2aGVIOGIzNVpzaGRpbFRINzRhWGRaMkgtZFcxT2ZzOUIyX3U2Rl93?oc=5",
+   "publicado": "2026-12-06T22:53-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "publicado": "2026-12-06T21:52-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHBVMFUzTDhpc05LOXA1YWJDX0NGT0t3Mjl3SGdFbUs5ZnhqVWF0TXlRS1dRSXg5dUZCVXFOX3UwR2pINzJLWDNZbktJY1JNVktNaW10akJWU1M1aW4wUU9sOU5ON0pZRE4weV9JRDl1QkUxZnhtdGVZdXFSbFJCRUQ4aGd1Njl2bDFTWFZrVDNKa2dDdE10aHF1WVpLRm0zekI4eXRlSElzOGxoVFd4dEw3RHV2M1NBb3NBWDVtMFo?oc=5",
+   "publicado": "2026-12-06T20:45-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN"
    ],
    "tickers": []
   }
