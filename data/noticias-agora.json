@@ -2,32 +2,21 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Day Trade hoje (7): Ibovespa tem 4 quedas seguidas e Bitcoin futuro despenca 15%",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFhNbDRaSGphME1sZG5xVlJQZUo2dmNYNWs4MFdIQjJEdkh1eFZZckwxRmRqNnJnTkQteFFhUzhiYW9lY2NwUC1zSzMtYk1pSnlleHJCMV9Ycm5peTJUUXFwZXpJMlNxSUNQYS1GMENWRlJnMlBVajlDOXpId1d1bDlvWVphVm9l0gGOAUFVX3lxTE5MWVFmOUMwekNuQTVmOXBtRHpGeFdQdURJb25ac0FrYWQ4X2RjWG1vOVhKeVpGNUc4V1ZJaWs3d25YQlYzSncyclFUX05ubENVSEhqWk1RcmM1N0RaTXVtS24tVVkyOWlDMHRxQ2d2NExhWWlRaXhxMnJwTmVkYURRYUNmS3kxSWtNWkV5cVE?oc=5",
-   "publicado": "2026-12-07T07:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlhhRUJoMklNdUtfZEo1OHpMeS1OcklCUThvUTNMN05KbEd6WWFWWHhZZDRIbWpKbFNQT0l5blZyaVhNTE1uTjU5R2hYZEN3QlVUeU9Wd202VDVJUWk2bm9hMHBtZG9UWjZQM1JCTXlwR3lUbmRzUU1wRFN2Y3ZibkhtTF91WjUzSFlnbURB0gGTAUFVX3lxTE51amxDWmhMWGYyUXN5ZE1VVTc3cVJhUlQyQUdRUGpQWm0xYnJfamQwT2duanNvMXZHdndKRTRzNG1uMk9pZk1XLUdOdVdSU3NHeGhKcVo2RGlkS1BkM1JiUHRfaUdIZDZfSmZZbVdRVFpRUEQ4LWl2SXQwMlRQSi1pNE4zOHpmRGx2SkEwVVlmWWxwRQ?oc=5",
-   "publicado": "2026-12-07T07:07-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026",
+   "titulo": "Ajuste fiscal: Congresso não deve aceitar corte de 30% em emendas, diz relator do Orçamento",
    "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzdERGowY3hjT1JaT203SkNrcFI2azFfMzUzTldTS2paUmEtbWZLbmpOM1RXNGg0SjN1VWFhc3JPMG5rN1NXNjFyVThzOE5wNlJoYTBJanJhSE5GbWhBM0d2czNhSU1DZ2xWLW5WU2o4VnRDdkJqV1gzNzhKVUQ5Z1hiOWhrYWFRMEUtZWRkVk9Ncjl1emhoUE9BRklyVHJaV1hsYkh1MlBrS1hCc2RtX0VLTms2bWh5TVdVazZNZUNhTzVySUtnM0ZnRVUxajRZRWRoQ09UYl9UNk1kc0lFMlFySlJ0Y3dDb2xOS09jN1phcEZyWldFNQ?oc=5",
-   "publicado": "2026-12-07T07:48-03:00",
+   "url": "https://www.estadao.com.br/economia/ajuste-fiscal-congresso-nao-deve-aceitar-corte-de-30-em-emendas-diz-relator-do-orcamento/",
+   "publicado": "2026-12-07T17:07-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "publicado": "2026-12-07T17:42-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -36,10 +25,33 @@
    "tickers": []
   },
   {
-   "titulo": "Novo pacote fiscal mexe com os mercados às vésperas da última Super Quarta; Ibovespa em dólar sobe nesta segunda-feira (7)",
+   "titulo": "Juros futuros recuam, mas ficam distantes das mínimas com decepção sobre fiscal",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTm1oalZfcURlaDdpRnlVdmNkTGpiUDNnNlJqUlAtSTRjRDNfemJBa3FPNk9SLV9sM0c3MjJ4NEdMRkhSZjAwb05MY2VTM0Y3YTk5cHZsdm16ZnZ4VThBV1ZPQ1p6a0d2YlFfT1JWaVZWdkpSU1RGRzRJUkhRYlVST2JPMW9KX1V6T1F5Z0I5UmwxMENyVGd0eU9abFJCUmphRlg0dVNQelZtTGFueklTcGlJTmRCU1I5RTNUdUpVM1RIelMwZWx3cHRybEc3RzlFU0HSAeABQVVfeXFMUG1yRTg1N2lEUmxVNDRicWtoa2FKSm5EN2tCSDN0TUdvMzJjRHM5empRaEJQNUhfajRDRTE3Q2IxU2hsSlUtSkRjQ3NaZkhJcm4zYUFyRE01X2kyUjJLNlUtRkw4ck1fM1BLUDJmZDVPRWg4aGtONUhmWnRINnp4b2dHT2xRY3R5SHc1eUpFTzZfXzJZbGZxWHJocVpyUGRQRmE4NTBpMVEzaHc4S2JlbFgySktxWXdxVi1HX0pQX2phTFlLRmotLWVMT3g3MmdGbUwzSmJ6STRxRGRvbm5nNkE?oc=5",
+   "publicado": "2026-12-07T17:52-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9Oc3hMQ2VZV19BNldyZGxIQ0JEZlFYek5nTUhTZm9ZdEhTcDdUT2M1Y1NLVm1ySXFOYjROLTZZUjM3VGRKdVlvcXhfdUlMMm5pdDZYVEZBXzNqRUtNZEV5UllGRWJ1X2lIaGJ5NzNkOERUQlBFa3RXUGJJakFfU29KMGN4REhwSVEzZk83ZUhDOHFkZVZEQTBUbG1mUmvSAaQBQVVfeXFMT1gtbk5WczRjbXg0d181c3dRWW9uZ25pWnVmczlBQ1JmLWNJRXd1UVNwbW03ZHowR1NMOHFzSUtHWGVZVmhSdTBpTlJLOXRPQ0gwdFYxZGV3SkpkVkk4M0MxQzlXcUZhTEZfcDYyM3ljeDFVazI2amdlVkVPLW5RNU10R1pLZWE1NTJ0Z2pJNkxVeFZtU3BYZGpPd2dJa19FODVSWUk?oc=5",
+   "publicado": "2026-12-07T18:23-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa completa 5º pregão negativo com tombo de bancos após novo pacote fiscal; dólar cai a R$ 5,69",
    "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0RyRDViMDFOSWZtMFpLQlFDdHpxQzI3dGwxYnkyS2N5dm95UmFoS1NUWUdubDF5UVJONHNnOXJ4V2I1U21JTmw0UjZxendNOVBQVUYyeVAwMHM0M0EzNGRVcDYydVRrWUphb21RMUI0clpBOTU0bnJPcTFuT2EtT3p2Z0gyTXkxWnhRdFZIeGpWblNRbDZyb0pwYXkyOTFvdVFLSTFYbXJ4aVFKSGE1clpjeDRIWi1pMFJsUnZRdlBGdlBpc0JsM1pRMHh2UHBtalNQRW5kRlVlbnIza0hnZmZxTXNlVU44RnFn?oc=5",
-   "publicado": "2026-12-07T07:48-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56dElCYzhnQVA3WWx4cC1tN1k5ZDRWZG45TWNGM2t3QlZXVTB1d2dfUmNHbm1vLVhtWkRockkxaXlGeURlUHBvWGxLME9CWHRyTE5aOVIzZmdBVWlTUzBBNUJR?oc=5",
+   "publicado": "2026-12-07T18:35-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -49,70 +61,83 @@
    "tickers": []
   },
   {
-   "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdTlUU05vUmZOYWlyN2htR0xQTEF5Z3M3SkJoV0NvU0wyWGtpVUFKcW83aG5lMlZRSnNmVFc0TTlmZTMyVXFOdTZOVXBqdTFyWWJwQjI1TXFkalI1eXljX3hGaWlxZEVvMVdsRmtycExBRzFKMG5seHk0OW9yOXJlYUItcFJBT2RJYmFndzZIa05pNFdrbGV0Rm91azhPS1diMllld3prS2VQM2h5aW1kaUVZc0U?oc=5",
-   "publicado": "2026-12-07T08:30-03:00",
+   "titulo": "Como o mercado avalia novo pacote fiscal do governo e por que as medidas fizeram o Ibovespa cair",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOGlfcFNDZFpXeXFuZWVrUlRjcFZhelRGd0g0by1xMldTTkdEcFdrRVNpMTRKbjFENnRiMlJGeHh1dmY4SDVyc2pTUWNvU01xNmd1ZGNuZDZDUUljanRYRGxmcEMwSEhxWmw0b2JkQUdQREYzdnZoVllSMXBkTlU1ZkhDUmxiV0pfRWQ4T0VlTHZKXzkzQVM3b2xWS09YbE9paDNaNktEekh1QUhlRkIwRjdBRDR0QjMwM3ZlRHducUZhU2U3X2FiZU03TGlfTG1EYVBYblBDSHFVTG15QVBvT0hKRDBBRWdZTEVIOGQ4V0dCcGJLemc?oc=5",
+   "publicado": "2026-12-07T19:21-03:00",
    "impacto": "alto",
    "ativos": [
-    "WDO",
+    "WIN",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmlYb1NzQkYtRTFPZVlpUWNReTJZV0MwQzd6dlVBVnBpZU9xRkhVZmVUQmpLOW91M1NJYnhTSlhveTJXZ0JIbUJmTEpveVBSQ2FXVy1IcTV5SWpWdG5jdUdCM0xQdHRiTHNoV2o5bHRtZzVZQk5FMGh4NHVGLU1STUZnWE91Q3F6Si05X1NtYnjSAZYBQVVfeXFMTkZXNXFDQTB4ODhtZXphQnNhYzJtS3p2aXUwUU5WUVJqNW9hVWFlRkhvWVQ4RU1Jb3UtZEwxU2dHdHBGVDdvbFM3RHZEZHFpcjJLeVNKbGZZdkVQeVdfMU1nQnFyY0lxVXpfWUxFU1pzcmt4b1plZUprN0EtZFNUanRDT0dqMTBYcHRlY3ExM19DLUJkUi1R?oc=5",
-   "publicado": "2026-12-07T08:34-03:00",
-   "impacto": "alto",
+   "titulo": "Gustavo Franco: ‘Pacote fiscal de hoje não tem a cara do que espero que será a gestão de Trabuco’",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/gustavo-franco-pacote-fiscal-de-hoje-nao-tem-a-cara-do-que-espero-que-sera-a-gestao-de-trabuco/",
+   "publicado": "2026-12-07T19:25-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-aumentam-previsao-da-inflacao-neste-ano-e-reduzem-a-do-pib-em-2027.shtml",
-   "publicado": "2026-12-07T08:52-03:00",
+   "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+   "publicado": "2026-12-07T19:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Qual é a avaliação de analistas sobre a nova etapa do ajuste fiscal do governo?",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/avaliacao-analistas-ajuste-fiscal/",
+   "publicado": "2026-12-07T19:33-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+   "publicado": "2026-12-07T19:34-03:00",
    "impacto": "alto",
    "ativos": [
+    "WDO",
     "DI"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-07T08:59-03:00",
+ "atualizado_em": "2026-12-07T19:52-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
   "Folha",
   "InfoMoney",
-  "Money Times"
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-aumentam-previsao-da-inflacao-neste-ano-e-reduzem-a-do-pib-em-2027.shtml",
-   "publicado": "2026-12-07T08:52-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmlYb1NzQkYtRTFPZVlpUWNReTJZV0MwQzd6dlVBVnBpZU9xRkhVZmVUQmpLOW91M1NJYnhTSlhveTJXZ0JIbUJmTEpveVBSQ2FXVy1IcTV5SWpWdG5jdUdCM0xQdHRiTHNoV2o5bHRtZzVZQk5FMGh4NHVGLU1STUZnWE91Q3F6Si05X1NtYnjSAZYBQVVfeXFMTkZXNXFDQTB4ODhtZXphQnNhYzJtS3p2aXUwUU5WUVJqNW9hVWFlRkhvWVQ4RU1Jb3UtZEwxU2dHdHBGVDdvbFM3RHZEZHFpcjJLeVNKbGZZdkVQeVdfMU1nQnFyY0lxVXpfWUxFU1pzcmt4b1plZUprN0EtZFNUanRDT0dqMTBYcHRlY3ExM19DLUJkUi1R?oc=5",
-   "publicado": "2026-12-07T08:34-03:00",
+   "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+   "publicado": "2026-12-07T19:34-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -121,46 +146,55 @@
    "tickers": []
   },
   {
-   "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdTlUU05vUmZOYWlyN2htR0xQTEF5Z3M3SkJoV0NvU0wyWGtpVUFKcW83aG5lMlZRSnNmVFc0TTlmZTMyVXFOdTZOVXBqdTFyWWJwQjI1TXFkalI1eXljX3hGaWlxZEVvMVdsRmtycExBRzFKMG5seHk0OW9yOXJlYUItcFJBT2RJYmFndzZIa05pNFdrbGV0Rm91azhPS1diMllld3prS2VQM2h5aW1kaUVZc0U?oc=5",
-   "publicado": "2026-12-07T08:30-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-   "publicado": "2026-12-07T08:08-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026",
+   "titulo": "Qual é a avaliação de analistas sobre a nova etapa do ajuste fiscal do governo?",
    "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzdERGowY3hjT1JaT203SkNrcFI2azFfMzUzTldTS2paUmEtbWZLbmpOM1RXNGg0SjN1VWFhc3JPMG5rN1NXNjFyVThzOE5wNlJoYTBJanJhSE5GbWhBM0d2czNhSU1DZ2xWLW5WU2o4VnRDdkJqV1gzNzhKVUQ5Z1hiOWhrYWFRMEUtZWRkVk9Ncjl1emhoUE9BRklyVHJaV1hsYkh1MlBrS1hCc2RtX0VLTms2bWh5TVdVazZNZUNhTzVySUtnM0ZnRVUxajRZRWRoQ09UYl9UNk1kc0lFMlFySlJ0Y3dDb2xOS09jN1phcEZyWldFNQ?oc=5",
-   "publicado": "2026-12-07T07:48-03:00",
-   "impacto": "alto",
+   "url": "https://www.estadao.com.br/economia/avaliacao-analistas-ajuste-fiscal/",
+   "publicado": "2026-12-07T19:33-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Novo pacote fiscal mexe com os mercados às vésperas da última Super Quarta; Ibovespa em dólar sobe nesta segunda-feira (7)",
+   "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+   "publicado": "2026-12-07T19:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Gustavo Franco: ‘Pacote fiscal de hoje não tem a cara do que espero que será a gestão de Trabuco’",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/gustavo-franco-pacote-fiscal-de-hoje-nao-tem-a-cara-do-que-espero-que-sera-a-gestao-de-trabuco/",
+   "publicado": "2026-12-07T19:25-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Como o mercado avalia novo pacote fiscal do governo e por que as medidas fizeram o Ibovespa cair",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOGlfcFNDZFpXeXFuZWVrUlRjcFZhelRGd0g0by1xMldTTkdEcFdrRVNpMTRKbjFENnRiMlJGeHh1dmY4SDVyc2pTUWNvU01xNmd1ZGNuZDZDUUljanRYRGxmcEMwSEhxWmw0b2JkQUdQREYzdnZoVllSMXBkTlU1ZkhDUmxiV0pfRWQ4T0VlTHZKXzkzQVM3b2xWS09YbE9paDNaNktEekh1QUhlRkIwRjdBRDR0QjMwM3ZlRHducUZhU2U3X2FiZU03TGlfTG1EYVBYblBDSHFVTG15QVBvT0hKRDBBRWdZTEVIOGQ4V0dCcGJLemc?oc=5",
+   "publicado": "2026-12-07T19:21-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa completa 5º pregão negativo com tombo de bancos após novo pacote fiscal; dólar cai a R$ 5,69",
    "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0RyRDViMDFOSWZtMFpLQlFDdHpxQzI3dGwxYnkyS2N5dm95UmFoS1NUWUdubDF5UVJONHNnOXJ4V2I1U21JTmw0UjZxendNOVBQVUYyeVAwMHM0M0EzNGRVcDYydVRrWUphb21RMUI0clpBOTU0bnJPcTFuT2EtT3p2Z0gyTXkxWnhRdFZIeGpWblNRbDZyb0pwYXkyOTFvdVFLSTFYbXJ4aVFKSGE1clpjeDRIWi1pMFJsUnZRdlBGdlBpc0JsM1pRMHh2UHBtalNQRW5kRlVlbnIza0hnZmZxTXNlVU44RnFn?oc=5",
-   "publicado": "2026-12-07T07:48-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56dElCYzhnQVA3WWx4cC1tN1k5ZDRWZG45TWNGM2t3QlZXVTB1d2dfUmNHbm1vLVhtWkRockkxaXlGeURlUHBvWGxLME9CWHRyTE5aOVIzZmdBVWlTUzBBNUJR?oc=5",
+   "publicado": "2026-12-07T18:35-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -170,32 +204,56 @@
    "tickers": []
   },
   {
-   "titulo": "Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise",
+   "titulo": "Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlhhRUJoMklNdUtfZEo1OHpMeS1OcklCUThvUTNMN05KbEd6WWFWWHhZZDRIbWpKbFNQT0l5blZyaVhNTE1uTjU5R2hYZEN3QlVUeU9Wd202VDVJUWk2bm9hMHBtZG9UWjZQM1JCTXlwR3lUbmRzUU1wRFN2Y3ZibkhtTF91WjUzSFlnbURB0gGTAUFVX3lxTE51amxDWmhMWGYyUXN5ZE1VVTc3cVJhUlQyQUdRUGpQWm0xYnJfamQwT2duanNvMXZHdndKRTRzNG1uMk9pZk1XLUdOdVdSU3NHeGhKcVo2RGlkS1BkM1JiUHRfaUdIZDZfSmZZbVdRVFpRUEQ4LWl2SXQwMlRQSi1pNE4zOHpmRGx2SkEwVVlmWWxwRQ?oc=5",
-   "publicado": "2026-12-07T07:07-03:00",
-   "impacto": "medio",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9Oc3hMQ2VZV19BNldyZGxIQ0JEZlFYek5nTUhTZm9ZdEhTcDdUT2M1Y1NLVm1ySXFOYjROLTZZUjM3VGRKdVlvcXhfdUlMMm5pdDZYVEZBXzNqRUtNZEV5UllGRWJ1X2lIaGJ5NzNkOERUQlBFa3RXUGJJakFfU29KMGN4REhwSVEzZk83ZUhDOHFkZVZEQTBUbG1mUmvSAaQBQVVfeXFMT1gtbk5WczRjbXg0d181c3dRWW9uZ25pWnVmczlBQ1JmLWNJRXd1UVNwbW03ZHowR1NMOHFzSUtHWGVZVmhSdTBpTlJLOXRPQ0gwdFYxZGV3SkpkVkk4M0MxQzlXcUZhTEZfcDYyM3ljeDFVazI2amdlVkVPLW5RNU10R1pLZWE1NTJ0Z2pJNkxVeFZtU3BYZGpPd2dJa19FODVSWUk?oc=5",
+   "publicado": "2026-12-07T18:23-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WDO"
+    "WIN",
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Day Trade hoje (7): Ibovespa tem 4 quedas seguidas e Bitcoin futuro despenca 15%",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFhNbDRaSGphME1sZG5xVlJQZUo2dmNYNWs4MFdIQjJEdkh1eFZZckwxRmRqNnJnTkQteFFhUzhiYW9lY2NwUC1zSzMtYk1pSnlleHJCMV9Ycm5peTJUUXFwZXpJMlNxSUNQYS1GMENWRlJnMlBVajlDOXpId1d1bDlvWVphVm9l0gGOAUFVX3lxTE5MWVFmOUMwekNuQTVmOXBtRHpGeFdQdURJb25ac0FrYWQ4X2RjWG1vOVhKeVpGNUc4V1ZJaWs3d25YQlYzSncyclFUX05ubENVSEhqWk1RcmM1N0RaTXVtS24tVVkyOWlDMHRxQ2d2NExhWWlRaXhxMnJwTmVkYURRYUNmS3kxSWtNWkV5cVE?oc=5",
-   "publicado": "2026-12-07T07:03-03:00",
+   "titulo": "Juros futuros recuam, mas ficam distantes das mínimas com decepção sobre fiscal",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTm1oalZfcURlaDdpRnlVdmNkTGpiUDNnNlJqUlAtSTRjRDNfemJBa3FPNk9SLV9sM0c3MjJ4NEdMRkhSZjAwb05MY2VTM0Y3YTk5cHZsdm16ZnZ4VThBV1ZPQ1p6a0d2YlFfT1JWaVZWdkpSU1RGRzRJUkhRYlVST2JPMW9KX1V6T1F5Z0I5UmwxMENyVGd0eU9abFJCUmphRlg0dVNQelZtTGFueklTcGlJTmRCU1I5RTNUdUpVM1RIelMwZWx3cHRybEc3RzlFU0HSAeABQVVfeXFMUG1yRTg1N2lEUmxVNDRicWtoa2FKSm5EN2tCSDN0TUdvMzJjRHM5empRaEJQNUhfajRDRTE3Q2IxU2hsSlUtSkRjQ3NaZkhJcm4zYUFyRE01X2kyUjJLNlUtRkw4ck1fM1BLUDJmZDVPRWg4aGtONUhmWnRINnp4b2dHT2xRY3R5SHc1eUpFTzZfXzJZbGZxWHJocVpyUGRQRmE4NTBpMVEzaHc4S2JlbFgySktxWXdxVi1HX0pQX2phTFlLRmotLWVMT3g3MmdGbUwzSmJ6STRxRGRvbm5nNkE?oc=5",
+   "publicado": "2026-12-07T17:52-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+   "titulo": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-   "publicado": "2026-12-07T06:54-03:00",
+   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "publicado": "2026-12-07T17:42-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ajuste fiscal: Congresso não deve aceitar corte de 30% em emendas, diz relator do Orçamento",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/ajuste-fiscal-congresso-nao-deve-aceitar-corte-de-30-em-emendas-diz-relator-do-orcamento/",
+   "publicado": "2026-12-07T17:07-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bitcoin volatility surpasses FTX collapse turmoil",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+   "publicado": "2026-12-07T16:53-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
