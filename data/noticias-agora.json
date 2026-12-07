@@ -2,21 +2,10 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHBVMFUzTDhpc05LOXA1YWJDX0NGT0t3Mjl3SGdFbUs5ZnhqVWF0TXlRS1dRSXg5dUZCVXFOX3UwR2pINzJLWDNZbktJY1JNVktNaW10akJWU1M1aW4wUU9sOU5ON0pZRE4weV9JRDl1QkUxZnhtdGVZdXFSbFJCRUQ4aGd1Njl2bDFTWFZrVDNKa2dDdE10aHF1WVpLRm0zekI4eXRlSElzOGxoVFd4dEw3RHV2M1NBb3NBWDVtMFo?oc=5",
-   "publicado": "2026-12-06T20:45-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Eleven traça três cenários para o Ibovespa e em um deles o índice supera os 240 mil pontos",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkpOckJ6NWdVS0RhdUFGajY3U0ZISkhjUUV6OFlZN0ZnRmYwVFEyVXBxZFZWTzEyUGl1R2RFMjVKU3hzM3NOUzhZMUh0LUgtS2lHRUMtT20zS3pqVkR6OFZBRXhwZG5TUHhuVFRvZHBKT3dMQVFLdVZQMVM4VDl4YTVFalE1azRxMlk1UTF5NmxzQzNFTU56amwwWnZmMlgxNXRFUUx2TnlSTmc3R0QxSzlhQ0drNHpCbGFBRjN1VUtJT190Q3Q2aGVIOGIzNVpzaGRpbFRINzRhWGRaMkgtZFcxT2ZzOUIyX3U2Rl93?oc=5",
-   "publicado": "2026-12-06T22:53-03:00",
+   "titulo": "Day Trade hoje (7): Ibovespa tem 4 quedas seguidas e Bitcoin futuro despenca 15%",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFhNbDRaSGphME1sZG5xVlJQZUo2dmNYNWs4MFdIQjJEdkh1eFZZckwxRmRqNnJnTkQteFFhUzhiYW9lY2NwUC1zSzMtYk1pSnlleHJCMV9Ycm5peTJUUXFwZXpJMlNxSUNQYS1GMENWRlJnMlBVajlDOXpId1d1bDlvWVphVm9l0gGOAUFVX3lxTE5MWVFmOUMwekNuQTVmOXBtRHpGeFdQdURJb25ac0FrYWQ4X2RjWG1vOVhKeVpGNUc4V1ZJaWs3d25YQlYzSncyclFUX05ubENVSEhqWk1RcmM1N0RaTXVtS24tVVkyOWlDMHRxQ2d2NExhWWlRaXhxMnJwTmVkYURRYUNmS3kxSWtNWkV5cVE?oc=5",
+   "publicado": "2026-12-07T07:03-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -24,84 +13,130 @@
    "tickers": []
   },
   {
-   "titulo": "Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petrobras-e-vale-lideram-pagamentos-de-dividendos-em-2026-veja-quando-vale-a-pena-investir.shtml",
-   "publicado": "2026-12-06T23:00-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4",
-    "VALE3"
-   ]
-  },
-  {
-   "titulo": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/construtoras-freiam-lancamentos-de-imoveis-para-2027-com-juros-altos-cambio-e-falta-de-mao-de-obra.shtml",
-   "publicado": "2026-12-06T23:00-03:00",
+   "titulo": "Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlhhRUJoMklNdUtfZEo1OHpMeS1OcklCUThvUTNMN05KbEd6WWFWWHhZZDRIbWpKbFNQT0l5blZyaVhNTE1uTjU5R2hYZEN3QlVUeU9Wd202VDVJUWk2bm9hMHBtZG9UWjZQM1JCTXlwR3lUbmRzUU1wRFN2Y3ZibkhtTF91WjUzSFlnbURB0gGTAUFVX3lxTE51amxDWmhMWGYyUXN5ZE1VVTc3cVJhUlQyQUdRUGpQWm0xYnJfamQwT2duanNvMXZHdndKRTRzNG1uMk9pZk1XLUdOdVdSU3NHeGhKcVo2RGlkS1BkM1JiUHRfaUdIZDZfSmZZbVdRVFpRUEQ4LWl2SXQwMlRQSi1pNE4zOHpmRGx2SkEwVVlmWWxwRQ?oc=5",
+   "publicado": "2026-12-07T07:07-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzdERGowY3hjT1JaT203SkNrcFI2azFfMzUzTldTS2paUmEtbWZLbmpOM1RXNGg0SjN1VWFhc3JPMG5rN1NXNjFyVThzOE5wNlJoYTBJanJhSE5GbWhBM0d2czNhSU1DZ2xWLW5WU2o4VnRDdkJqV1gzNzhKVUQ5Z1hiOWhrYWFRMEUtZWRkVk9Ncjl1emhoUE9BRklyVHJaV1hsYkh1MlBrS1hCc2RtX0VLTms2bWh5TVdVazZNZUNhTzVySUtnM0ZnRVUxajRZRWRoQ09UYl9UNk1kc0lFMlFySlJ0Y3dDb2xOS09jN1phcEZyWldFNQ?oc=5",
+   "publicado": "2026-12-07T07:48-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Novo pacote fiscal mexe com os mercados às vésperas da última Super Quarta; Ibovespa em dólar sobe nesta segunda-feira (7)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0RyRDViMDFOSWZtMFpLQlFDdHpxQzI3dGwxYnkyS2N5dm95UmFoS1NUWUdubDF5UVJONHNnOXJ4V2I1U21JTmw0UjZxendNOVBQVUYyeVAwMHM0M0EzNGRVcDYydVRrWUphb21RMUI0clpBOTU0bnJPcTFuT2EtT3p2Z0gyTXkxWnhRdFZIeGpWblNRbDZyb0pwYXkyOTFvdVFLSTFYbXJ4aVFKSGE1clpjeDRIWi1pMFJsUnZRdlBGdlBpc0JsM1pRMHh2UHBtalNQRW5kRlVlbnIza0hnZmZxTXNlVU44RnFn?oc=5",
+   "publicado": "2026-12-07T07:48-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdTlUU05vUmZOYWlyN2htR0xQTEF5Z3M3SkJoV0NvU0wyWGtpVUFKcW83aG5lMlZRSnNmVFc0TTlmZTMyVXFOdTZOVXBqdTFyWWJwQjI1TXFkalI1eXljX3hGaWlxZEVvMVdsRmtycExBRzFKMG5seHk0OW9yOXJlYUItcFJBT2RJYmFndzZIa05pNFdrbGV0Rm91azhPS1diMllld3prS2VQM2h5aW1kaUVZc0U?oc=5",
+   "publicado": "2026-12-07T08:30-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmlYb1NzQkYtRTFPZVlpUWNReTJZV0MwQzd6dlVBVnBpZU9xRkhVZmVUQmpLOW91M1NJYnhTSlhveTJXZ0JIbUJmTEpveVBSQ2FXVy1IcTV5SWpWdG5jdUdCM0xQdHRiTHNoV2o5bHRtZzVZQk5FMGh4NHVGLU1STUZnWE91Q3F6Si05X1NtYnjSAZYBQVVfeXFMTkZXNXFDQTB4ODhtZXphQnNhYzJtS3p2aXUwUU5WUVJqNW9hVWFlRkhvWVQ4RU1Jb3UtZEwxU2dHdHBGVDdvbFM3RHZEZHFpcjJLeVNKbGZZdkVQeVdfMU1nQnFyY0lxVXpfWUxFU1pzcmt4b1plZUprN0EtZFNUanRDT0dqMTBYcHRlY3ExM19DLUJkUi1R?oc=5",
+   "publicado": "2026-12-07T08:34-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-aumentam-previsao-da-inflacao-neste-ano-e-reduzem-a-do-pib-em-2027.shtml",
+   "publicado": "2026-12-07T08:52-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "DI"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-06T23:25-03:00",
+ "atualizado_em": "2026-12-07T08:59-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
-  "Folha"
+  "Folha",
+  "InfoMoney",
+  "Money Times"
  ],
  "noticias": [
   {
-   "titulo": "Petrobras e Vale lideram pagamentos de dividendos em 2026; veja quando vale a pena investir",
+   "titulo": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/petrobras-e-vale-lideram-pagamentos-de-dividendos-em-2026-veja-quando-vale-a-pena-investir.shtml",
-   "publicado": "2026-12-06T23:00-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-aumentam-previsao-da-inflacao-neste-ano-e-reduzem-a-do-pib-em-2027.shtml",
+   "publicado": "2026-12-07T08:52-03:00",
    "impacto": "alto",
    "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4",
-    "VALE3"
-   ]
-  },
-  {
-   "titulo": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/construtoras-freiam-lancamentos-de-imoveis-para-2027-com-juros-altos-cambio-e-falta-de-mao-de-obra.shtml",
-   "publicado": "2026-12-06T23:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Eleven traça três cenários para o Ibovespa e em um deles o índice supera os 240 mil pontos",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVkpOckJ6NWdVS0RhdUFGajY3U0ZISkhjUUV6OFlZN0ZnRmYwVFEyVXBxZFZWTzEyUGl1R2RFMjVKU3hzM3NOUzhZMUh0LUgtS2lHRUMtT20zS3pqVkR6OFZBRXhwZG5TUHhuVFRvZHBKT3dMQVFLdVZQMVM4VDl4YTVFalE1azRxMlk1UTF5NmxzQzNFTU56amwwWnZmMlgxNXRFUUx2TnlSTmc3R0QxSzlhQ0drNHpCbGFBRjN1VUtJT190Q3Q2aGVIOGIzNVpzaGRpbFRINzRhWGRaMkgtZFcxT2ZzOUIyX3U2Rl93?oc=5",
-   "publicado": "2026-12-06T22:53-03:00",
-   "impacto": "medio",
+   "titulo": "Focus: mercado mantém Selic em 13,75% e eleva projeções de inflação para 2026",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmlYb1NzQkYtRTFPZVlpUWNReTJZV0MwQzd6dlVBVnBpZU9xRkhVZmVUQmpLOW91M1NJYnhTSlhveTJXZ0JIbUJmTEpveVBSQ2FXVy1IcTV5SWpWdG5jdUdCM0xQdHRiTHNoV2o5bHRtZzVZQk5FMGh4NHVGLU1STUZnWE91Q3F6Si05X1NtYnjSAZYBQVVfeXFMTkZXNXFDQTB4ODhtZXphQnNhYzJtS3p2aXUwUU5WUVJqNW9hVWFlRkhvWVQ4RU1Jb3UtZEwxU2dHdHBGVDdvbFM3RHZEZHFpcjJLeVNKbGZZdkVQeVdfMU1nQnFyY0lxVXpfWUxFU1pzcmt4b1plZUprN0EtZFNUanRDT0dqMTBYcHRlY3ExM19DLUJkUi1R?oc=5",
+   "publicado": "2026-12-07T08:34-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
+    "WDO",
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "titulo": "Trump volta a atacar Fed e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdTlUU05vUmZOYWlyN2htR0xQTEF5Z3M3SkJoV0NvU0wyWGtpVUFKcW83aG5lMlZRSnNmVFc0TTlmZTMyVXFOdTZOVXBqdTFyWWJwQjI1TXFkalI1eXljX3hGaWlxZEVvMVdsRmtycExBRzFKMG5seHk0OW9yOXJlYUItcFJBT2RJYmFndzZIa05pNFdrbGV0Rm91azhPS1diMllld3prS2VQM2h5aW1kaUVZc0U?oc=5",
+   "publicado": "2026-12-07T08:30-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "publicado": "2026-12-06T21:52-03:00",
+   "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+   "publicado": "2026-12-07T08:08-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -110,13 +145,61 @@
    "tickers": []
   },
   {
-   "titulo": "SpaceX estreia em Wall Street nesta sexta (12) com maior IPO da história",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHBVMFUzTDhpc05LOXA1YWJDX0NGT0t3Mjl3SGdFbUs5ZnhqVWF0TXlRS1dRSXg5dUZCVXFOX3UwR2pINzJLWDNZbktJY1JNVktNaW10akJWU1M1aW4wUU9sOU5ON0pZRE4weV9JRDl1QkUxZnhtdGVZdXFSbFJCRUQ4aGd1Njl2bDFTWFZrVDNKa2dDdE10aHF1WVpLRm0zekI4eXRlSElzOGxoVFd4dEw3RHV2M1NBb3NBWDVtMFo?oc=5",
-   "publicado": "2026-12-06T20:45-03:00",
+   "titulo": "Super Quarta é destaque na agenda da semana: Copom e Fed tomam a última decisão sobre juros de 2026",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQzdERGowY3hjT1JaT203SkNrcFI2azFfMzUzTldTS2paUmEtbWZLbmpOM1RXNGg0SjN1VWFhc3JPMG5rN1NXNjFyVThzOE5wNlJoYTBJanJhSE5GbWhBM0d2czNhSU1DZ2xWLW5WU2o4VnRDdkJqV1gzNzhKVUQ5Z1hiOWhrYWFRMEUtZWRkVk9Ncjl1emhoUE9BRklyVHJaV1hsYkh1MlBrS1hCc2RtX0VLTms2bWh5TVdVazZNZUNhTzVySUtnM0ZnRVUxajRZRWRoQ09UYl9UNk1kc0lFMlFySlJ0Y3dDb2xOS09jN1phcEZyWldFNQ?oc=5",
+   "publicado": "2026-12-07T07:48-03:00",
    "impacto": "alto",
    "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Novo pacote fiscal mexe com os mercados às vésperas da última Super Quarta; Ibovespa em dólar sobe nesta segunda-feira (7)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ0RyRDViMDFOSWZtMFpLQlFDdHpxQzI3dGwxYnkyS2N5dm95UmFoS1NUWUdubDF5UVJONHNnOXJ4V2I1U21JTmw0UjZxendNOVBQVUYyeVAwMHM0M0EzNGRVcDYydVRrWUphb21RMUI0clpBOTU0bnJPcTFuT2EtT3p2Z0gyTXkxWnhRdFZIeGpWblNRbDZyb0pwYXkyOTFvdVFLSTFYbXJ4aVFKSGE1clpjeDRIWi1pMFJsUnZRdlBGdlBpc0JsM1pRMHh2UHBtalNQRW5kRlVlbnIza0hnZmZxTXNlVU44RnFn?oc=5",
+   "publicado": "2026-12-07T07:48-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Minidólar (WDOF27): dólar sustenta alta e mira os 5.800 pontos; confira a análise",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlhhRUJoMklNdUtfZEo1OHpMeS1OcklCUThvUTNMN05KbEd6WWFWWHhZZDRIbWpKbFNQT0l5blZyaVhNTE1uTjU5R2hYZEN3QlVUeU9Wd202VDVJUWk2bm9hMHBtZG9UWjZQM1JCTXlwR3lUbmRzUU1wRFN2Y3ZibkhtTF91WjUzSFlnbURB0gGTAUFVX3lxTE51amxDWmhMWGYyUXN5ZE1VVTc3cVJhUlQyQUdRUGpQWm0xYnJfamQwT2duanNvMXZHdndKRTRzNG1uMk9pZk1XLUdOdVdSU3NHeGhKcVo2RGlkS1BkM1JiUHRfaUdIZDZfSmZZbVdRVFpRUEQ4LWl2SXQwMlRQSi1pNE4zOHpmRGx2SkEwVVlmWWxwRQ?oc=5",
+   "publicado": "2026-12-07T07:07-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Day Trade hoje (7): Ibovespa tem 4 quedas seguidas e Bitcoin futuro despenca 15%",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFhNbDRaSGphME1sZG5xVlJQZUo2dmNYNWs4MFdIQjJEdkh1eFZZckwxRmRqNnJnTkQteFFhUzhiYW9lY2NwUC1zSzMtYk1pSnlleHJCMV9Ycm5peTJUUXFwZXpJMlNxSUNQYS1GMENWRlJnMlBVajlDOXpId1d1bDlvWVphVm9l0gGOAUFVX3lxTE5MWVFmOUMwekNuQTVmOXBtRHpGeFdQdURJb25ac0FrYWQ4X2RjWG1vOVhKeVpGNUc4V1ZJaWs3d25YQlYzSncyclFUX05ubENVSEhqWk1RcmM1N0RaTXVtS24tVVkyOWlDMHRxQ2d2NExhWWlRaXhxMnJwTmVkYURRYUNmS3kxSWtNWkV5cVE?oc=5",
+   "publicado": "2026-12-07T07:03-03:00",
+   "impacto": "medio",
+   "ativos": [
     "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+   "publicado": "2026-12-07T06:54-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   }
