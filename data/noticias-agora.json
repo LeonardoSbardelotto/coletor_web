@@ -2,69 +2,60 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Mercado imobiliário projeta perda de empregos e mais dificuldade para financiamento com medida do ajuste fiscal",
+   "titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mercado-imobiliario-projeta-perda-de-empregos-e-mais-dificuldade-para-financiamento-com-medida-do-ajuste-fiscal.shtml",
-   "publicado": "2026-12-08T04:00-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tesouro-do-brasil-vai-emitir-ate-r-42-bi-em-titulos-de-divida-na-china.shtml",
+   "publicado": "2026-12-08T06:36-03:00",
    "impacto": "alto",
    "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Sob 'efeito Trabuco', BC deve encerrar 2026 com Selic parada em 13,75% ao ano",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml",
-   "publicado": "2026-12-08T04:15-03:00",
-   "impacto": "alto",
-   "ativos": [
+    "WIN",
     "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Empresa de dutos comprada pela Petrobras tem prejuízos sucessivos e dívida alta",
+   "titulo": "Investidores repercutem pacote fiscal e na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ3lCN0lreWw0UXp2cEF2bTE3Q0MtbXdvQW1CaWRrZGxVcGdKR1h2aHdJbWJUajVxV200QThYWFZOOHFhYjhRTzNJR2xRWk1JNjN0SUdTeF9zek5tcGNNZHJRM096dkFHZUFLZ25SRUhuenNTdmpvdXd6QmZvLWlBUW1SUDlDX2FRdEZkTDN0VXJtN0pZc0t4OEthY0dVdzNCNmlITk5YbWYwV3NLQ2U4MkRRRWZyb2NFVFdMa0UyUVR0RUZxdWRzZTc1UnlfMWFvckpsY2x3bVE1Vnlmbmc?oc=5",
+   "publicado": "2026-12-08T07:50-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/empresa-de-dutos-comprada-pela-petrobras-tem-prejuizos-sucessivos-e-divida-alta.shtml",
-   "publicado": "2026-12-08T04:15-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/juros-futuros-ainda-refletem-desconfianca-do-mercado-sobre-desafio-fiscal-de-trabuco-entenda.shtml",
+   "publicado": "2026-12-08T08:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Decade chega a R$ 25 bi monitorados e abre execução de ordens com IA via BTG Pactual",
+   "fonte": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com.br/startups/decade-chega-a-r-25-bi-monitorados-e-abre-execucao-de-ordens-com-ia-via-btg-pactual/",
+   "publicado": "2026-12-08T08:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "PETR4"
+    "BPAC11"
    ]
   },
   {
-   "titulo": "Treasury yields little changed ahead of Fed’s December meeting",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-   "publicado": "2026-12-08T04:17-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa chega à véspera da Super Quarta com pacote fiscal longe de convencer o mercado",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb0ZWTk9lb05EUXRBWkNlSGJZWGZWWUNNSFh6T050VHliREF4YXdaRWMtVWdBdE9SWDhmX0NsUlFMUUpXUXNVOWhVemlOMUs2dzJVSnRfU3VtWmsxaFZpb1RBeFQ5eWNoS29aM0RoVzFrb082RDFUYlRoWWluZmVSNzZfNWFtX2k0LUQxN1BUaEhQdDY2OTNOMDk1VnRMREVyNHJoUUhHa05rMlk4Y2p6MTlXdGl0Y1Vvb2FDSkFVM090X2VrckpuSFZtSUdSdy1HNm9ZZXBuR3NTdzVzd3Y0?oc=5",
-   "publicado": "2026-12-08T04:39-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
-   "publicado": "2026-12-08T05:00-03:00",
+   "titulo": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0gxcmxVOFJzOU9SbGJUUmJVS2RaMFhDZjRCeWU2bWl0RU42dHZfbHVYMzk5UFhxRG5ETHJRRFdNeGRteVRvRzR5S0hrd2JuWENiNDhlOXE3bWpjTkZuSW82VE95NmhneTUxUlloeVZHR2R1aXJpU2R3cDBNYWpmdHNYUWFNMDdOODRQYmNEUkt0WVRUVWdKTlJlYjJQSHdYaE8wV3g1bjZBbi1HMWtTd01rd1ZPcnFRRzVBR0pLNW92c3NpcDdRS3lkZFBnU0dVR3haOGVLM244cjZUcFHSAewBQVVfeXFMT2kxekNwd1hDQzNoNFpiSWFyem1kMU9XYno5cDZFaWtRS3ZzeW1iTFU4Vm9wSEZuTldXemF0ajJ1NU5JcFpnYk40anRmd1FsOHhNUEMxMUh4Q0NYWlVqUVI2Y3llQXlKM2ZaUnB3b21GeWVJRlp1eEE5aFlkdHBxWjhaRVdQSGVMVi14VEsweFhGbFhRNW55MmpRbTBSUjdaTkRfZ1pKajlhUk5PSm5Xbnc4WFkzdTA2VjAyaHpyVDh5MHUwQ0d4VXBtaU9PT0pFd2tmeDdESElzdzVKVi1GaFROZ2IxcE5mVF9yTzk?oc=5",
+   "publicado": "2026-12-08T08:17-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -73,24 +64,36 @@
    "tickers": []
   },
   {
-   "titulo": "O que o mercado aprovou e o que rejeitou no novo pacote de ajuste fiscal do governo",
+   "titulo": "Ibovespa Futuro cai com pacote fiscal no radar e expectativa por decisões de juros",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS2RXNWZDMU1kNHllaDZDMC1XSGpRZ05BaE5oZlkwYU9rRG9vdGY4eDBZSXJnWURpcTNGcDRhZ0F6SGhWLUg0NE1wVFh0d3hUcE44bFduSkpuQzJvZjVXSjdKdS1TcXA2eWRqempySEpDWDhRMkc3QzVlN2RDdlpQOXdWVVBPbEVzQVlWdjVicHZ1UndrMTl6R2xLZUR1dld2cjl6Rmp4TnRjbU8tZ2tmOF8zR2hid2IzZ1JZQVhORdIBxAFBVV95cUxNR3AtYnZNaFR2RXVvTmF6WlBhR0VNMHBScmVIVU1sLUF0dEE1SWxfTS1WRURYVnN1THZNMkpxRGtfTENMWHoydnRONm5qemtvY3JFb1lXWGFubzJKSHg1U0Y3WHY0bkxtNk81c2xQYXVmY29GZGNjdXZ5bFNpVjRsdkFlTTU5dER4ZzVOUzZlM2tmNnVPN3F3ZFBLOGFYZ2JTcHZjTXRBREEwdjA4SDF1VnJQZG5UaG8xVEFKenU5cEpwZHBt?oc=5",
-   "publicado": "2026-12-08T05:00-03:00",
-   "impacto": "medio",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmk5clhpQlVSVUVwTWlFM1Zrc1ZiTHBmSHNuLVNTY19ZU1Nad1BFWHM0b2Y0SE1YbExBX0pyZkY2YVpENnRYNDd6YjJCaGNyN2w5Y0h3cnltS1R6cjVMbVphSXFBNXo2Q0lnUy1wTk80Q2dJdGxiVkRnUEN5WllEaVhGMXhWczhsZU8wLXlUYlphc2hudVRmSVBTaDZ5MU4yUGxfOWJlS0gzZ2ZqUTBUVG9RYVc1X1dPU2Z0bUFB0gHDAUFVX3lxTE9xcXFTa2d2OGdmOFlJY2lGcDF6Mm9fLVRMV2pyUnhnUGRNc1M5eFl5UXRxMF9vWE9WZEtrVW92X1FKRHM1MDg0bmEtZHd4SmRnOEp2VkdkcVdzZTY4Q1ktTWpsTC1YN0NCTFk0TW9DNGFmXzNLQmJlTV90Qkc0c1Q5YUdYQ0h1ZmN5bEN4TW5hV2VDZ3lhMHpLaU5RYm5zSDh6Rm9Vak8zSXBzdjhQMU5FZzVXMHhTak5ZZ0pqZEw0WHhhOA?oc=5",
+   "publicado": "2026-12-08T09:05-03:00",
+   "impacto": "alto",
    "ativos": [
+    "WIN",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Ibovespa hoje acompanha repercussão do pacote fiscal, varejo e início do Copom nesta terça, 8",
-   "fonte": "Exame",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
-   "publicado": "2026-12-08T05:07-03:00",
+   "titulo": "Dólar hoje sobe a R$ 5,70 com pacote fiscal e expectativa pela Super Quarta",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcm5yVVktMHNBdDRtd3NCdVk1bGt6QjVyZERYVlJVMzRQRmpNakt5YWg2ejVtZXZKU2hxQThSMmJoekxqWVV3ckR4R1dUcVhWQlgtWmc5WTdYb3BSOUhmanlnbFB5Sm9VUVFOODhiOFhtSm1fWXFCdUJDSmplbDRrU3FZeFVYT0tXRGZzV1RVME5URzlqNENLMnlmaUHSAaIBQVVfeXFMUFZHSzI1VkJmaE13Y1VzVmNud092cXRnMU90UjZUb3lzRzNaV1JaMUpEOEhGbDVsVUtwbWV2aGZ5MGtUX2pxdlYyNlpVNHVaMXFRcEpGaUN4VGJGMjV2QTkyYzdVY0cyY0NJaGZ2X3h2US1raGgzbjJ5MzhhTHN3YWtIQkVleHlFMXg4WS1naVhUa2szY3V5ZWhjcjZxS01yQlZ3?oc=5",
+   "publicado": "2026-12-08T09:12-03:00",
    "impacto": "alto",
    "ativos": [
-    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "publicado": "2026-12-08T09:23-03:00",
+   "impacto": "alto",
+   "ativos": [
     "WDO",
     "DI"
    ],
@@ -98,134 +101,27 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-08T05:12-03:00",
+ "atualizado_em": "2026-12-08T09:25-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Exame",
   "Folha",
   "InfoMoney",
-  "Money Times"
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Ibovespa hoje acompanha repercussão do pacote fiscal, varejo e início do Copom nesta terça, 8",
-   "fonte": "Exame",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
-   "publicado": "2026-12-08T05:07-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petróleo opera em alta mesmo com redução de preocupações de excesso de oferta",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpEcWgxb0pmekt6aUdFZFJvNnpjd0NUUUFNVVFnekthRU1iQ2YwVnlYZ3BfZXY5Wl9QSWpGY2dxZ3lYZzY1X24zTjRKN045dER4QXp0TXdDV2xYSVRIQ0FsRjVSYTkxcXlJd0ZRTlRoWVZwQlNyblpoYS1NZHJvOWtxM3hTUXJXeUNFZHlxazEwX253Wi1UREZNUkdJTHN2dmYyRGc3WXM4eG9NREVRNFRtWQ?oc=5",
-   "publicado": "2026-12-08T05:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
-   "publicado": "2026-12-08T05:00-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "O que o mercado aprovou e o que rejeitou no novo pacote de ajuste fiscal do governo",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS2RXNWZDMU1kNHllaDZDMC1XSGpRZ05BaE5oZlkwYU9rRG9vdGY4eDBZSXJnWURpcTNGcDRhZ0F6SGhWLUg0NE1wVFh0d3hUcE44bFduSkpuQzJvZjVXSjdKdS1TcXA2eWRqempySEpDWDhRMkc3QzVlN2RDdlpQOXdWVVBPbEVzQVlWdjVicHZ1UndrMTl6R2xLZUR1dld2cjl6Rmp4TnRjbU8tZ2tmOF8zR2hid2IzZ1JZQVhORdIBxAFBVV95cUxNR3AtYnZNaFR2RXVvTmF6WlBhR0VNMHBScmVIVU1sLUF0dEE1SWxfTS1WRURYVnN1THZNMkpxRGtfTENMWHoydnRONm5qemtvY3JFb1lXWGFubzJKSHg1U0Y3WHY0bkxtNk81c2xQYXVmY29GZGNjdXZ5bFNpVjRsdkFlTTU5dER4ZzVOUzZlM2tmNnVPN3F3ZFBLOGFYZ2JTcHZjTXRBREEwdjA4SDF1VnJQZG5UaG8xVEFKenU5cEpwZHBt?oc=5",
-   "publicado": "2026-12-08T05:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+   "titulo": "Fed survey: After a December hike, inflation worries point to another one by spring",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-   "publicado": "2026-12-08T04:53-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa chega à véspera da Super Quarta com pacote fiscal longe de convencer o mercado",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb0ZWTk9lb05EUXRBWkNlSGJZWGZWWUNNSFh6T050VHliREF4YXdaRWMtVWdBdE9SWDhmX0NsUlFMUUpXUXNVOWhVemlOMUs2dzJVSnRfU3VtWmsxaFZpb1RBeFQ5eWNoS29aM0RoVzFrb082RDFUYlRoWWluZmVSNzZfNWFtX2k0LUQxN1BUaEhQdDY2OTNOMDk1VnRMREVyNHJoUUhHa05rMlk4Y2p6MTlXdGl0Y1Vvb2FDSkFVM090X2VrckpuSFZtSUdSdy1HNm9ZZXBuR3NTdzVzd3Y0?oc=5",
-   "publicado": "2026-12-08T04:39-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Treasury yields little changed ahead of Fed’s December meeting",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-   "publicado": "2026-12-08T04:17-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Sob 'efeito Trabuco', BC deve encerrar 2026 com Selic parada em 13,75% ao ano",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml",
-   "publicado": "2026-12-08T04:15-03:00",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "publicado": "2026-12-08T09:23-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Empresa de dutos comprada pela Petrobras tem prejuízos sucessivos e dívida alta",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/empresa-de-dutos-comprada-pela-petrobras-tem-prejuizos-sucessivos-e-divida-alta.shtml",
-   "publicado": "2026-12-08T04:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Mercado imobiliário projeta perda de empregos e mais dificuldade para financiamento com medida do ajuste fiscal",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mercado-imobiliario-projeta-perda-de-empregos-e-mais-dificuldade-para-financiamento-com-medida-do-ajuste-fiscal.shtml",
-   "publicado": "2026-12-08T04:00-03:00",
-   "impacto": "alto",
-   "ativos": [
     "DI"
    ],
    "tickers": []
@@ -234,11 +130,133 @@
    "titulo": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "publicado": "2026-12-08T03:31-03:00",
+   "publicado": "2026-12-08T09:21-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "publicado": "2026-12-08T09:19-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar hoje sobe a R$ 5,70 com pacote fiscal e expectativa pela Super Quarta",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcm5yVVktMHNBdDRtd3NCdVk1bGt6QjVyZERYVlJVMzRQRmpNakt5YWg2ejVtZXZKU2hxQThSMmJoekxqWVV3ckR4R1dUcVhWQlgtWmc5WTdYb3BSOUhmanlnbFB5Sm9VUVFOODhiOFhtSm1fWXFCdUJDSmplbDRrU3FZeFVYT0tXRGZzV1RVME5URzlqNENLMnlmaUHSAaIBQVVfeXFMUFZHSzI1VkJmaE13Y1VzVmNud092cXRnMU90UjZUb3lzRzNaV1JaMUpEOEhGbDVsVUtwbWV2aGZ5MGtUX2pxdlYyNlpVNHVaMXFRcEpGaUN4VGJGMjV2QTkyYzdVY0cyY0NJaGZ2X3h2US1raGgzbjJ5MzhhTHN3YWtIQkVleHlFMXg4WS1naVhUa2szY3V5ZWhjcjZxS01yQlZ3?oc=5",
+   "publicado": "2026-12-08T09:12-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa Futuro cai com pacote fiscal no radar e expectativa por decisões de juros",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmk5clhpQlVSVUVwTWlFM1Zrc1ZiTHBmSHNuLVNTY19ZU1Nad1BFWHM0b2Y0SE1YbExBX0pyZkY2YVpENnRYNDd6YjJCaGNyN2w5Y0h3cnltS1R6cjVMbVphSXFBNXo2Q0lnUy1wTk80Q2dJdGxiVkRnUEN5WllEaVhGMXhWczhsZU8wLXlUYlphc2hudVRmSVBTaDZ5MU4yUGxfOWJlS0gzZ2ZqUTBUVG9RYVc1X1dPU2Z0bUFB0gHDAUFVX3lxTE9xcXFTa2d2OGdmOFlJY2lGcDF6Mm9fLVRMV2pyUnhnUGRNc1M5eFl5UXRxMF9vWE9WZEtrVW92X1FKRHM1MDg0bmEtZHd4SmRnOEp2VkdkcVdzZTY4Q1ktTWpsTC1YN0NCTFk0TW9DNGFmXzNLQmJlTV90Qkc0c1Q5YUdYQ0h1ZmN5bEN4TW5hV2VDZ3lhMHpLaU5RYm5zSDh6Rm9Vak8zSXBzdjhQMU5FZzVXMHhTak5ZZ0pqZEw0WHhhOA?oc=5",
+   "publicado": "2026-12-08T09:05-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Exportações da China sobem 30,2% e superávit comercial atinge US$ 1,16 trilhão",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/exportacoes-da-china-sobem-302-e-superavit-comercial-atinge-us-116-trilhao.shtml",
+   "publicado": "2026-12-08T08:58-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0gxcmxVOFJzOU9SbGJUUmJVS2RaMFhDZjRCeWU2bWl0RU42dHZfbHVYMzk5UFhxRG5ETHJRRFdNeGRteVRvRzR5S0hrd2JuWENiNDhlOXE3bWpjTkZuSW82VE95NmhneTUxUlloeVZHR2R1aXJpU2R3cDBNYWpmdHNYUWFNMDdOODRQYmNEUkt0WVRUVWdKTlJlYjJQSHdYaE8wV3g1bjZBbi1HMWtTd01rd1ZPcnFRRzVBR0pLNW92c3NpcDdRS3lkZFBnU0dVR3haOGVLM244cjZUcFHSAewBQVVfeXFMT2kxekNwd1hDQzNoNFpiSWFyem1kMU9XYno5cDZFaWtRS3ZzeW1iTFU4Vm9wSEZuTldXemF0ajJ1NU5JcFpnYk40anRmd1FsOHhNUEMxMUh4Q0NYWlVqUVI2Y3llQXlKM2ZaUnB3b21GeWVJRlp1eEE5aFlkdHBxWjhaRVdQSGVMVi14VEsweFhGbFhRNW55MmpRbTBSUjdaTkRfZ1pKajlhUk5PSm5Xbnc4WFkzdTA2VjAyaHpyVDh5MHUwQ0d4VXBtaU9PT0pFd2tmeDdESElzdzVKVi1GaFROZ2IxcE5mVF9yTzk?oc=5",
+   "publicado": "2026-12-08T08:17-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Brasil anuncia emissão de US$ 750 milhões em 'panda bonds' na China",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ19lN01TZzJ6ckkyWDNsT1ptNEpwZUtycGloVzdOaXJyLW85aE82Yk5NMzFlLVFleUlnbVFtem9zcVFSdUdrbHlxUmxlT1ZCWm1JX3Q4NVFFNDFLUEFHMWdLTTVWMGFYZlVuMTE4TkRrd3Z6WnU5UXVkMFpMTUJHZTY3SFpCcU8tc19LamxvbG8zNzBpZ25iejVReWZ1cTZZTXlvdlNSUkhkMnRxME5nT2JSVjlRYUZVbHZrYUROVjU0NDRFSFNZTm9kTTV2VzUyaE56RDhZNDjSAecBQVVfeXFMT0ZEemlzTTFrY3ZtdXN0Z1M0M0FEc0loY0N4cGtfeTR4STB2dXotMHFwSnVXMHhlZFc1YWt0Ry04UGR2LVhxcXg2c010SGh3cExndHhTVWo1SE94UXFrZlBQLTVnZFg5c2tfMmcwZ0xENVh1OGNQQVpLRnZ4cWszQVZ3OHQ2MFN4b3lJSndfSUx2TjRGakhRX3R6dU5UTVhIbERGRFJTUHN4b2YzUThLRzJMbFdrMkZiV2lKSEFOY3Q5ZWc1YjIyXzBEVGlCNHJEeU1LYXVyQlRVSkczWlcxTThINVVWNFVF?oc=5",
+   "publicado": "2026-12-08T08:09-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/juros-futuros-ainda-refletem-desconfianca-do-mercado-sobre-desafio-fiscal-de-trabuco-entenda.shtml",
+   "publicado": "2026-12-08T08:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Decade chega a R$ 25 bi monitorados e abre execução de ordens com IA via BTG Pactual",
+   "fonte": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com.br/startups/decade-chega-a-r-25-bi-monitorados-e-abre-execucao-de-ordens-com-ia-via-btg-pactual/",
+   "publicado": "2026-12-08T08:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BPAC11"
+   ]
+  },
+  {
+   "titulo": "Investidores repercutem pacote fiscal e na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ3lCN0lreWw0UXp2cEF2bTE3Q0MtbXdvQW1CaWRrZGxVcGdKR1h2aHdJbWJUajVxV200QThYWFZOOHFhYjhRTzNJR2xRWk1JNjN0SUdTeF9zek5tcGNNZHJRM096dkFHZUFLZ25SRUhuenNTdmpvdXd6QmZvLWlBUW1SUDlDX2FRdEZkTDN0VXJtN0pZc0t4OEthY0dVdzNCNmlITk5YbWYwV3NLQ2U4MkRRRWZyb2NFVFdMa0UyUVR0RUZxdWRzZTc1UnlfMWFvckpsY2x3bVE1Vnlmbmc?oc=5",
+   "publicado": "2026-12-08T07:50-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tesouro-do-brasil-vai-emitir-ate-r-42-bi-em-titulos-de-divida-na-china.shtml",
+   "publicado": "2026-12-08T06:36-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
    ],
    "tickers": []
   }
