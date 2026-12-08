@@ -1,61 +1,989 @@
 {
- "mercado": {},
+ "mercado": {
+  "data": "2026-12-08",
+  "atualizado_em": "2026-12-08T18:22-03:00",
+  "ibov": {
+   "anterior": 168866.78,
+   "pontos": [
+    [
+     "10:00",
+     167777.0
+    ],
+    [
+     "10:05",
+     168008.0
+    ],
+    [
+     "10:10",
+     167492.0
+    ],
+    [
+     "10:15",
+     167206.0
+    ],
+    [
+     "10:20",
+     166954.0
+    ],
+    [
+     "10:25",
+     166894.0
+    ],
+    [
+     "10:30",
+     166752.0
+    ],
+    [
+     "10:35",
+     166544.0
+    ],
+    [
+     "10:40",
+     166594.0
+    ],
+    [
+     "10:45",
+     166509.0
+    ],
+    [
+     "10:50",
+     166804.0
+    ],
+    [
+     "10:55",
+     167089.0
+    ],
+    [
+     "11:00",
+     166717.0
+    ],
+    [
+     "11:05",
+     167091.0
+    ],
+    [
+     "11:10",
+     166929.0
+    ],
+    [
+     "11:15",
+     166798.0
+    ],
+    [
+     "11:20",
+     166966.0
+    ],
+    [
+     "11:25",
+     167193.0
+    ],
+    [
+     "11:30",
+     167079.0
+    ],
+    [
+     "11:35",
+     167374.0
+    ],
+    [
+     "11:40",
+     167147.0
+    ],
+    [
+     "11:45",
+     166789.0
+    ],
+    [
+     "11:50",
+     167069.0
+    ],
+    [
+     "11:55",
+     167512.0
+    ],
+    [
+     "12:00",
+     167669.0
+    ],
+    [
+     "12:05",
+     167214.0
+    ],
+    [
+     "12:10",
+     167412.0
+    ],
+    [
+     "12:15",
+     167233.0
+    ],
+    [
+     "12:20",
+     167422.0
+    ],
+    [
+     "12:25",
+     167222.0
+    ],
+    [
+     "12:30",
+     166982.0
+    ],
+    [
+     "12:35",
+     166838.0
+    ],
+    [
+     "12:40",
+     166753.0
+    ],
+    [
+     "12:45",
+     166852.0
+    ],
+    [
+     "12:50",
+     166833.0
+    ],
+    [
+     "12:55",
+     166675.0
+    ],
+    [
+     "13:00",
+     167040.0
+    ],
+    [
+     "13:05",
+     167122.0
+    ],
+    [
+     "13:10",
+     167324.0
+    ],
+    [
+     "13:15",
+     167504.0
+    ],
+    [
+     "13:20",
+     167453.0
+    ],
+    [
+     "13:25",
+     167621.0
+    ],
+    [
+     "13:30",
+     167575.0
+    ],
+    [
+     "13:35",
+     167549.0
+    ],
+    [
+     "13:40",
+     167274.0
+    ],
+    [
+     "13:45",
+     167621.0
+    ],
+    [
+     "13:50",
+     167660.0
+    ],
+    [
+     "13:55",
+     167719.0
+    ],
+    [
+     "14:00",
+     167640.0
+    ],
+    [
+     "14:05",
+     167667.0
+    ],
+    [
+     "14:10",
+     167727.0
+    ],
+    [
+     "14:15",
+     167668.0
+    ],
+    [
+     "14:20",
+     167407.0
+    ],
+    [
+     "14:25",
+     167414.0
+    ],
+    [
+     "14:30",
+     167590.0
+    ],
+    [
+     "14:35",
+     167491.0
+    ],
+    [
+     "14:40",
+     167466.0
+    ],
+    [
+     "14:45",
+     167455.0
+    ],
+    [
+     "14:50",
+     167510.0
+    ],
+    [
+     "14:55",
+     167395.0
+    ],
+    [
+     "15:00",
+     167475.0
+    ],
+    [
+     "15:05",
+     167470.0
+    ],
+    [
+     "15:10",
+     167538.0
+    ],
+    [
+     "15:15",
+     167632.0
+    ],
+    [
+     "15:20",
+     167604.0
+    ],
+    [
+     "15:25",
+     167637.0
+    ],
+    [
+     "15:30",
+     167837.0
+    ],
+    [
+     "15:35",
+     167651.0
+    ],
+    [
+     "15:40",
+     167672.0
+    ],
+    [
+     "15:45",
+     167686.0
+    ],
+    [
+     "15:50",
+     167722.0
+    ],
+    [
+     "15:55",
+     167573.0
+    ],
+    [
+     "16:00",
+     167567.0
+    ],
+    [
+     "16:05",
+     167778.0
+    ],
+    [
+     "16:10",
+     167734.0
+    ],
+    [
+     "16:15",
+     167866.0
+    ],
+    [
+     "16:20",
+     167835.0
+    ],
+    [
+     "16:25",
+     167879.0
+    ],
+    [
+     "16:30",
+     167611.0
+    ],
+    [
+     "16:35",
+     167615.0
+    ],
+    [
+     "16:40",
+     167524.0
+    ],
+    [
+     "16:45",
+     167322.0
+    ],
+    [
+     "16:50",
+     167377.0
+    ],
+    [
+     "16:55",
+     167377.0
+    ],
+    [
+     "17:00",
+     167726.0
+    ]
+   ]
+  },
+  "dolar": {
+   "anterior": 5.6872,
+   "pontos": [
+    [
+     "09:00",
+     5.7008
+    ],
+    [
+     "09:05",
+     5.7148
+    ],
+    [
+     "09:10",
+     5.7272
+    ],
+    [
+     "09:15",
+     5.7293
+    ],
+    [
+     "09:20",
+     5.7354
+    ],
+    [
+     "09:25",
+     5.7364
+    ],
+    [
+     "09:30",
+     5.7379
+    ],
+    [
+     "09:35",
+     5.743
+    ],
+    [
+     "09:40",
+     5.7506
+    ],
+    [
+     "09:45",
+     5.7524
+    ],
+    [
+     "09:50",
+     5.75
+    ],
+    [
+     "09:55",
+     5.759
+    ],
+    [
+     "10:00",
+     5.7613
+    ],
+    [
+     "10:05",
+     5.762
+    ],
+    [
+     "10:10",
+     5.7608
+    ],
+    [
+     "10:15",
+     5.7652
+    ],
+    [
+     "10:20",
+     5.7656
+    ],
+    [
+     "10:25",
+     5.7709
+    ],
+    [
+     "10:30",
+     5.7725
+    ],
+    [
+     "10:35",
+     5.7824
+    ],
+    [
+     "10:40",
+     5.7858
+    ],
+    [
+     "10:45",
+     5.784
+    ],
+    [
+     "10:50",
+     5.7851
+    ],
+    [
+     "10:55",
+     5.7809
+    ],
+    [
+     "11:00",
+     5.7815
+    ],
+    [
+     "11:05",
+     5.7852
+    ],
+    [
+     "11:10",
+     5.7922
+    ],
+    [
+     "11:15",
+     5.7891
+    ],
+    [
+     "11:20",
+     5.7776
+    ],
+    [
+     "11:25",
+     5.7702
+    ],
+    [
+     "11:30",
+     5.7685
+    ],
+    [
+     "11:35",
+     5.7681
+    ],
+    [
+     "11:40",
+     5.7675
+    ],
+    [
+     "11:45",
+     5.7667
+    ],
+    [
+     "11:50",
+     5.7627
+    ],
+    [
+     "11:55",
+     5.7643
+    ],
+    [
+     "12:00",
+     5.7652
+    ],
+    [
+     "12:05",
+     5.7713
+    ],
+    [
+     "12:10",
+     5.7707
+    ],
+    [
+     "12:15",
+     5.7762
+    ],
+    [
+     "12:20",
+     5.7767
+    ],
+    [
+     "12:25",
+     5.779
+    ],
+    [
+     "12:30",
+     5.7707
+    ],
+    [
+     "12:35",
+     5.7775
+    ],
+    [
+     "12:40",
+     5.7765
+    ],
+    [
+     "12:45",
+     5.7712
+    ],
+    [
+     "12:50",
+     5.7733
+    ],
+    [
+     "12:55",
+     5.775
+    ],
+    [
+     "13:00",
+     5.7743
+    ],
+    [
+     "13:05",
+     5.7698
+    ],
+    [
+     "13:10",
+     5.765
+    ],
+    [
+     "13:15",
+     5.7612
+    ],
+    [
+     "13:20",
+     5.7625
+    ],
+    [
+     "13:25",
+     5.7589
+    ],
+    [
+     "13:30",
+     5.7602
+    ],
+    [
+     "13:35",
+     5.7584
+    ],
+    [
+     "13:40",
+     5.7608
+    ],
+    [
+     "13:45",
+     5.7594
+    ],
+    [
+     "13:50",
+     5.7536
+    ],
+    [
+     "13:55",
+     5.7518
+    ],
+    [
+     "14:00",
+     5.7529
+    ],
+    [
+     "14:05",
+     5.7449
+    ],
+    [
+     "14:10",
+     5.7364
+    ],
+    [
+     "14:15",
+     5.7387
+    ],
+    [
+     "14:20",
+     5.7441
+    ],
+    [
+     "14:25",
+     5.7402
+    ],
+    [
+     "14:30",
+     5.7394
+    ],
+    [
+     "14:35",
+     5.7402
+    ],
+    [
+     "14:40",
+     5.7369
+    ],
+    [
+     "14:45",
+     5.7375
+    ],
+    [
+     "14:50",
+     5.7327
+    ],
+    [
+     "14:55",
+     5.7347
+    ],
+    [
+     "15:00",
+     5.7332
+    ],
+    [
+     "15:05",
+     5.7354
+    ],
+    [
+     "15:10",
+     5.7347
+    ],
+    [
+     "15:15",
+     5.7336
+    ],
+    [
+     "15:20",
+     5.7314
+    ],
+    [
+     "15:25",
+     5.7294
+    ],
+    [
+     "15:30",
+     5.7282
+    ],
+    [
+     "15:35",
+     5.7279
+    ],
+    [
+     "15:40",
+     5.7267
+    ],
+    [
+     "15:45",
+     5.7262
+    ],
+    [
+     "15:50",
+     5.7227
+    ],
+    [
+     "15:55",
+     5.7237
+    ],
+    [
+     "16:00",
+     5.7239
+    ],
+    [
+     "16:05",
+     5.7211
+    ],
+    [
+     "16:10",
+     5.7219
+    ],
+    [
+     "16:15",
+     5.7194
+    ],
+    [
+     "16:20",
+     5.7192
+    ],
+    [
+     "16:25",
+     5.7194
+    ],
+    [
+     "16:30",
+     5.7224
+    ],
+    [
+     "16:35",
+     5.7213
+    ],
+    [
+     "16:40",
+     5.7213
+    ],
+    [
+     "16:45",
+     5.7213
+    ],
+    [
+     "16:50",
+     5.7248
+    ],
+    [
+     "16:55",
+     5.7237
+    ],
+    [
+     "17:00",
+     5.7241
+    ],
+    [
+     "17:05",
+     5.7201
+    ],
+    [
+     "17:10",
+     5.7186
+    ],
+    [
+     "17:15",
+     5.7191
+    ],
+    [
+     "17:20",
+     5.7199
+    ],
+    [
+     "17:25",
+     5.7173
+    ],
+    [
+     "17:30",
+     5.7153
+    ],
+    [
+     "17:35",
+     5.7172
+    ],
+    [
+     "17:40",
+     5.7159
+    ],
+    [
+     "17:45",
+     5.7143
+    ],
+    [
+     "17:50",
+     5.7163
+    ],
+    [
+     "17:55",
+     5.7169
+    ],
+    [
+     "18:00",
+     5.7161
+    ],
+    [
+     "18:05",
+     5.7171
+    ],
+    [
+     "18:10",
+     5.7144
+    ],
+    [
+     "18:15",
+     5.7121
+    ],
+    [
+     "18:20",
+     5.7092
+    ],
+    [
+     "18:22",
+     5.7101
+    ]
+   ]
+  },
+  "marcadores": [
+   {
+    "hora": "16:31",
+    "titulo": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "ibov30": 0.07,
+    "dolar30": 0.03
+   },
+   {
+    "hora": "16:52",
+    "titulo": "Ajuste fiscal: Motta anuncia como relatores Cajado para projeto de lei e Mauro Benevides para PEC",
+    "fonte": "Estadão",
+    "url": "https://www.estadao.com.br/economia/ajuste-fiscal-motta-anuncia-como-relatores-cajado-para-projeto-de-lei-e-mauro-benevides-para-pec/",
+    "impacto": "medio",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.09
+   },
+   {
+    "hora": "16:54",
+    "titulo": "Ibovespa pode terminar 2027 abaixo dos 200 mil pontos; BB-BI aposta em 10 ações para o ano",
+    "fonte": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWEtkMDhuckJKcU5NSE5tVWpnMjFYQTZUUGN4NnllMmpobUlxNjFQMDlOeUZjdndLYzFwS1ViZW1pYnBjby11elRSelRCdGUxcGVYN3VXMUNWLUVwdld0M0trQVBLY3QydzlBLXFEYVBRcnhOdnE0QV91ZGVaRzlaNGxFa1FLWVNBNnJDaF9Sb01HYWhlY1BpSGxCZ192UlFQanptUF90ZFlVWUw4Y2ExdkQzZ2NCWURYSGdoUjgwLUNKNHhXUEpzUDNZTWZFOFBIYi1ReFZKQk1udjdrLUd1bEVrUFBNSFhGdFRVSA?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.09
+   },
+   {
+    "hora": "17:00",
+    "titulo": "PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic",
+    "fonte": "Money Times",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS1V3UEJ0SFk1MjNjWlVvSlRmeEJBU3R4ZUt6Qm9ranVBVWxhNWJNU2VVcFI5WEZJdEFXNUdLcG8zSF9LNUZEV3d1bUxUa05Ba0dMbXlsbk54R0Z1eXdWYVFtVHVzaEkzc2VDU1dXbWxEVnl4OFFhbFl6R21XVU5WZWdjb1gwLXEyMzAyVDFBYlZfZ0NFX0dZXzFtRTVNVUJzN21Ic2dOc3FBVnZFUURQM05JM01vS0N1MWNZS3dHckVNdFpWTVViMVBiRWc?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.12
+   },
+   {
+    "hora": "17:09",
+    "titulo": "XP projeta Ibovespa a 205 mil pontos em 2027 e juro real de 7% em 2028",
+    "fonte": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNoZFIzNTFkOGs2OW40QkRDX3BaSUgyZWJrWXc1YkdGa0F1ejFMM0ZZOXZybV9keXB2alAyMFBQUDhJZW5TMGxZbTlqZHpaT1g2eTQ0SDFYQU9JY0s1TUhvNlN0RUpiWFBScE91ZFhua2g5bmhTbW9kTkZZU0FxY1U3WHR0MXlGSy1KanJvVHI0bkxoeXl6OFNqeXlpcmh4WmhaeW96Qkc3UC10Y0ViMW80RkNhTThuZzZNa3ZJTQ?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.05
+   },
+   {
+    "hora": "17:09",
+    "titulo": "Bancada do agro chama pacote de Lula de 'tarifaço fiscal' e tenta mobilizar oposição",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancada-do-agro-chama-pacote-de-lula-de-tarifaco-fiscal-e-tenta-mobilizar-oposicao.shtml",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.05
+   },
+   {
+    "hora": "17:17",
+    "titulo": "Dólar termina sessão em alta, mas se afasta da máxima de R$ 5,80",
+    "fonte": "Valor",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSnZvNHNFQ2pXRjE5STAzS2FROVNqcElqTzU4TWxFc1BYcHV1c1hlVlMzNWVlT1ZRQ185d2huSkI2TG1tRjA1Y2FPbGc4d2Q5Y0VnUDVRREZRQjVLOHVJTkkxd3gzdGt4VjloR0RmWC1CNExrMzlCZGxzempQTkMtYWtCZUxwaUlfLXoycUpaUnI0Umh3ZHFQZ2lsbEZhMXJfcTNCUU81d3dnLW9xZ2pmd1VQV3VhZ1hIVnRj?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.08
+   },
+   {
+    "hora": "17:30",
+    "titulo": "Juros futuros têm alta firme com má recepção a novo pacote fiscal",
+    "fonte": "Valor",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTDZqRXV4czNpaWVKdVF5c3N5Umpoc2s0dlA5QXBWcjViRmUzZG82eFg0WTItdGt6aHFBZmV5UkxCSDRJckhKOS1XQWZVLWxZYWF2UzkyQy1PZzVPd1ZHdGVZNDU2OXhpQW5BbXBWSnJvam5PWm9zb0c1Q1VnWnJFUEVMSVN1cHF5b3B0THZ4VFFpeDRMN0EwcnV1Y3lhLU9rX2UybzhZWUhteWFqLU5DU1NTX3JDWUxMbklrUXYtejV2MWVlQUx3ZDl2SHplaVHSAc8BQVVfeXFMTkw2akV1eHMzaWllSnVReXNzeVJqaHNrNHZQOUFwVnI1YkZlM2RvNnhYNFkyLXRremhxQWZleVJMQkg0SXJISjktV0FmVS1sWWFhdlM5MkMtT2c1T3dWR3RlWTQ1Njl4aUFuQW1wVkpyb2puT1pvc29HNUNVZ1pyRVBFTElTdXBxeW9wdEx2eFRRaXg0TDdBMHJ1dWN5YS1Pa19lMm84WVlIbXlhai1OQ1NTU19yQ1lMTG5Ja1F2LXo1djFlZUFMd2Q5dkh6ZWlR?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": 0.03
+   },
+   {
+    "hora": "17:32",
+    "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
+    "fonte": "Money Times",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXV6T1N0OTBMNzVWdTFqcnJCUG9peGNjNWstQTMwQ1RJNmt6WS1DTXZ0SlZXamwwaC1JelA0V296cm1OUDB5b18yTTZTOV9qbmhyTm9WNmUwZjhpTzM3M0FQV1hWSzJqVkRWVGdZSzZKbmZ3ZWNBbS1UQ3l6N2s1MnFMOVdBeEg1eHktZ05aeXpTa0VGcnlHcENCRQ?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": 0.01
+   },
+   {
+    "hora": "17:35",
+    "titulo": "Líder do governo na Câmara quer votar pacote fiscal esta semana; Alcolumbre fala em cronograma",
+    "fonte": "Estadão",
+    "url": "https://www.estadao.com.br/economia/lider-do-governo-na-camara-quer-votar-pacote-fiscal-esta-semana-alcolumbre-fala-em-cronograma/",
+    "impacto": "medio",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.02
+   }
+  ]
+ },
  "hoje": [
   {
-   "titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tesouro-do-brasil-vai-emitir-ate-r-42-bi-em-titulos-de-divida-na-china.shtml",
-   "publicado": "2026-12-08T06:36-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Investidores repercutem pacote fiscal e na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ3lCN0lreWw0UXp2cEF2bTE3Q0MtbXdvQW1CaWRrZGxVcGdKR1h2aHdJbWJUajVxV200QThYWFZOOHFhYjhRTzNJR2xRWk1JNjN0SUdTeF9zek5tcGNNZHJRM096dkFHZUFLZ25SRUhuenNTdmpvdXd6QmZvLWlBUW1SUDlDX2FRdEZkTDN0VXJtN0pZc0t4OEthY0dVdzNCNmlITk5YbWYwV3NLQ2U4MkRRRWZyb2NFVFdMa0UyUVR0RUZxdWRzZTc1UnlfMWFvckpsY2x3bVE1Vnlmbmc?oc=5",
-   "publicado": "2026-12-08T07:50-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/juros-futuros-ainda-refletem-desconfianca-do-mercado-sobre-desafio-fiscal-de-trabuco-entenda.shtml",
-   "publicado": "2026-12-08T08:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Decade chega a R$ 25 bi monitorados e abre execução de ordens com IA via BTG Pactual",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/startups/decade-chega-a-r-25-bi-monitorados-e-abre-execucao-de-ordens-com-ia-via-btg-pactual/",
-   "publicado": "2026-12-08T08:00-03:00",
+   "titulo": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+   "publicado": "2026-12-08T16:31-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
-   "tickers": [
-    "BPAC11"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0gxcmxVOFJzOU9SbGJUUmJVS2RaMFhDZjRCeWU2bWl0RU42dHZfbHVYMzk5UFhxRG5ETHJRRFdNeGRteVRvRzR5S0hrd2JuWENiNDhlOXE3bWpjTkZuSW82VE95NmhneTUxUlloeVZHR2R1aXJpU2R3cDBNYWpmdHNYUWFNMDdOODRQYmNEUkt0WVRUVWdKTlJlYjJQSHdYaE8wV3g1bjZBbi1HMWtTd01rd1ZPcnFRRzVBR0pLNW92c3NpcDdRS3lkZFBnU0dVR3haOGVLM244cjZUcFHSAewBQVVfeXFMT2kxekNwd1hDQzNoNFpiSWFyem1kMU9XYno5cDZFaWtRS3ZzeW1iTFU4Vm9wSEZuTldXemF0ajJ1NU5JcFpnYk40anRmd1FsOHhNUEMxMUh4Q0NYWlVqUVI2Y3llQXlKM2ZaUnB3b21GeWVJRlp1eEE5aFlkdHBxWjhaRVdQSGVMVi14VEsweFhGbFhRNW55MmpRbTBSUjdaTkRfZ1pKajlhUk5PSm5Xbnc4WFkzdTA2VjAyaHpyVDh5MHUwQ0d4VXBtaU9PT0pFd2tmeDdESElzdzVKVi1GaFROZ2IxcE5mVF9yTzk?oc=5",
-   "publicado": "2026-12-08T08:17-03:00",
+   "titulo": "Ajuste fiscal: Motta anuncia como relatores Cajado para projeto de lei e Mauro Benevides para PEC",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/ajuste-fiscal-motta-anuncia-como-relatores-cajado-para-projeto-de-lei-e-mauro-benevides-para-pec/",
+   "publicado": "2026-12-08T16:52-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa pode terminar 2027 abaixo dos 200 mil pontos; BB-BI aposta em 10 ações para o ano",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWEtkMDhuckJKcU5NSE5tVWpnMjFYQTZUUGN4NnllMmpobUlxNjFQMDlOeUZjdndLYzFwS1ViZW1pYnBjby11elRSelRCdGUxcGVYN3VXMUNWLUVwdld0M0trQVBLY3QydzlBLXFEYVBRcnhOdnE0QV91ZGVaRzlaNGxFa1FLWVNBNnJDaF9Sb01HYWhlY1BpSGxCZ192UlFQanptUF90ZFlVWUw4Y2ExdkQzZ2NCWURYSGdoUjgwLUNKNHhXUEpzUDNZTWZFOFBIYi1ReFZKQk1udjdrLUd1bEVrUFBNSFhGdFRVSA?oc=5",
+   "publicado": "2026-12-08T16:54-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS1V3UEJ0SFk1MjNjWlVvSlRmeEJBU3R4ZUt6Qm9ranVBVWxhNWJNU2VVcFI5WEZJdEFXNUdLcG8zSF9LNUZEV3d1bUxUa05Ba0dMbXlsbk54R0Z1eXdWYVFtVHVzaEkzc2VDU1dXbWxEVnl4OFFhbFl6R21XVU5WZWdjb1gwLXEyMzAyVDFBYlZfZ0NFX0dZXzFtRTVNVUJzN21Ic2dOc3FBVnZFUURQM05JM01vS0N1MWNZS3dHckVNdFpWTVViMVBiRWc?oc=5",
+   "publicado": "2026-12-08T17:00-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -64,22 +992,22 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa Futuro cai com pacote fiscal no radar e expectativa por decisões de juros",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmk5clhpQlVSVUVwTWlFM1Zrc1ZiTHBmSHNuLVNTY19ZU1Nad1BFWHM0b2Y0SE1YbExBX0pyZkY2YVpENnRYNDd6YjJCaGNyN2w5Y0h3cnltS1R6cjVMbVphSXFBNXo2Q0lnUy1wTk80Q2dJdGxiVkRnUEN5WllEaVhGMXhWczhsZU8wLXlUYlphc2hudVRmSVBTaDZ5MU4yUGxfOWJlS0gzZ2ZqUTBUVG9RYVc1X1dPU2Z0bUFB0gHDAUFVX3lxTE9xcXFTa2d2OGdmOFlJY2lGcDF6Mm9fLVRMV2pyUnhnUGRNc1M5eFl5UXRxMF9vWE9WZEtrVW92X1FKRHM1MDg0bmEtZHd4SmRnOEp2VkdkcVdzZTY4Q1ktTWpsTC1YN0NCTFk0TW9DNGFmXzNLQmJlTV90Qkc0c1Q5YUdYQ0h1ZmN5bEN4TW5hV2VDZ3lhMHpLaU5RYm5zSDh6Rm9Vak8zSXBzdjhQMU5FZzVXMHhTak5ZZ0pqZEw0WHhhOA?oc=5",
-   "publicado": "2026-12-08T09:05-03:00",
+   "titulo": "XP projeta Ibovespa a 205 mil pontos em 2027 e juro real de 7% em 2028",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNoZFIzNTFkOGs2OW40QkRDX3BaSUgyZWJrWXc1YkdGa0F1ejFMM0ZZOXZybV9keXB2alAyMFBQUDhJZW5TMGxZbTlqZHpaT1g2eTQ0SDFYQU9JY0s1TUhvNlN0RUpiWFBScE91ZFhua2g5bmhTbW9kTkZZU0FxY1U3WHR0MXlGSy1KanJvVHI0bkxoeXl6OFNqeXlpcmh4WmhaeW96Qkc3UC10Y0ViMW80RkNhTThuZzZNa3ZJTQ?oc=5",
+   "publicado": "2026-12-08T17:09-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "DI"
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Dólar hoje sobe a R$ 5,70 com pacote fiscal e expectativa pela Super Quarta",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcm5yVVktMHNBdDRtd3NCdVk1bGt6QjVyZERYVlJVMzRQRmpNakt5YWg2ejVtZXZKU2hxQThSMmJoekxqWVV3ckR4R1dUcVhWQlgtWmc5WTdYb3BSOUhmanlnbFB5Sm9VUVFOODhiOFhtSm1fWXFCdUJDSmplbDRrU3FZeFVYT0tXRGZzV1RVME5URzlqNENLMnlmaUHSAaIBQVVfeXFMUFZHSzI1VkJmaE13Y1VzVmNud092cXRnMU90UjZUb3lzRzNaV1JaMUpEOEhGbDVsVUtwbWV2aGZ5MGtUX2pxdlYyNlpVNHVaMXFRcEpGaUN4VGJGMjV2QTkyYzdVY0cyY0NJaGZ2X3h2US1raGgzbjJ5MzhhTHN3YWtIQkVleHlFMXg4WS1naVhUa2szY3V5ZWhjcjZxS01yQlZ3?oc=5",
-   "publicado": "2026-12-08T09:12-03:00",
+   "titulo": "Bancada do agro chama pacote de Lula de 'tarifaço fiscal' e tenta mobilizar oposição",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancada-do-agro-chama-pacote-de-lula-de-tarifaco-fiscal-e-tenta-mobilizar-oposicao.shtml",
+   "publicado": "2026-12-08T17:09-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -88,10 +1016,55 @@
    "tickers": []
   },
   {
-   "titulo": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "publicado": "2026-12-08T09:23-03:00",
+   "titulo": "Dólar termina sessão em alta, mas se afasta da máxima de R$ 5,80",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSnZvNHNFQ2pXRjE5STAzS2FROVNqcElqTzU4TWxFc1BYcHV1c1hlVlMzNWVlT1ZRQ185d2huSkI2TG1tRjA1Y2FPbGc4d2Q5Y0VnUDVRREZRQjVLOHVJTkkxd3gzdGt4VjloR0RmWC1CNExrMzlCZGxzempQTkMtYWtCZUxwaUlfLXoycUpaUnI0Umh3ZHFQZ2lsbEZhMXJfcTNCUU81d3dnLW9xZ2pmd1VQV3VhZ1hIVnRj?oc=5",
+   "publicado": "2026-12-08T17:17-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros têm alta firme com má recepção a novo pacote fiscal",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTDZqRXV4czNpaWVKdVF5c3N5Umpoc2s0dlA5QXBWcjViRmUzZG82eFg0WTItdGt6aHFBZmV5UkxCSDRJckhKOS1XQWZVLWxZYWF2UzkyQy1PZzVPd1ZHdGVZNDU2OXhpQW5BbXBWSnJvam5PWm9zb0c1Q1VnWnJFUEVMSVN1cHF5b3B0THZ4VFFpeDRMN0EwcnV1Y3lhLU9rX2UybzhZWUhteWFqLU5DU1NTX3JDWUxMbklrUXYtejV2MWVlQUx3ZDl2SHplaVHSAc8BQVVfeXFMTkw2akV1eHMzaWllSnVReXNzeVJqaHNrNHZQOUFwVnI1YkZlM2RvNnhYNFkyLXRremhxQWZleVJMQkg0SXJISjktV0FmVS1sWWFhdlM5MkMtT2c1T3dWR3RlWTQ1Njl4aUFuQW1wVkpyb2puT1pvc29HNUNVZ1pyRVBFTElTdXBxeW9wdEx2eFRRaXg0TDdBMHJ1dWN5YS1Pa19lMm84WVlIbXlhai1OQ1NTU19yQ1lMTG5Ja1F2LXo1djFlZUFMd2Q5dkh6ZWlR?oc=5",
+   "publicado": "2026-12-08T17:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXV6T1N0OTBMNzVWdTFqcnJCUG9peGNjNWstQTMwQ1RJNmt6WS1DTXZ0SlZXamwwaC1JelA0V296cm1OUDB5b18yTTZTOV9qbmhyTm9WNmUwZjhpTzM3M0FQV1hWSzJqVkRWVGdZSzZKbmZ3ZWNBbS1UQ3l6N2s1MnFMOVdBeEg1eHktZ05aeXpTa0VGcnlHcENCRQ?oc=5",
+   "publicado": "2026-12-08T17:32-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Líder do governo na Câmara quer votar pacote fiscal esta semana; Alcolumbre fala em cronograma",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/lider-do-governo-na-camara-quer-votar-pacote-fiscal-esta-semana-alcolumbre-fala-em-cronograma/",
+   "publicado": "2026-12-08T17:35-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Copom encerra primeiro dia de reuniões em Brasília",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3d3SjVfVW41cU9pQVI2NXNGRXA1dWdlOUdNS1ctY2dTOW9fV3dpSDAyTkJtQTROZEJfcHVTYUVJM3hQT25iaGhURGZ5RFlnUzlpcENmNEhabERqU3JoMWRCdmR2eWpPekw4VmhENGVqR3hUQlA2b1BRbm9iMF9rSUlMOVkzMm5ydnRGNmJFYVFGcVk4TEkwVkVkTHRfbTdVQ0I1MzVJVlo3RS1t0gG7AUFVX3lxTE1ZeXNoVmpRM014bWNhSS1yYkw1V0tsYjEtWWd6RU9iUk10QkNESFB0eDB1ZGU5RUswVEhBMUhPT01DZ1M2dkdkSkRfYUV3TkNmZ09BM2I4VS1ST3YybXEySGVNVkptZ0JzYXByV3FvTWNJak12blNTY2c2Nlo3RzJfSUhQbTg4X3h1X05pVkFXVXAtV2JxSUZ4R01NTWFRTkFLWUhNN2xZcWFFVnhwbFktbFdkY0NnLVdvYUU?oc=5",
+   "publicado": "2026-12-08T18:12-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -101,96 +1074,24 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-08T09:25-03:00",
+ "atualizado_em": "2026-12-08T18:22-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
   "Folha",
-  "InfoMoney",
   "Money Times",
   "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "publicado": "2026-12-08T09:23-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "publicado": "2026-12-08T09:21-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "publicado": "2026-12-08T09:19-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar hoje sobe a R$ 5,70 com pacote fiscal e expectativa pela Super Quarta",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcm5yVVktMHNBdDRtd3NCdVk1bGt6QjVyZERYVlJVMzRQRmpNakt5YWg2ejVtZXZKU2hxQThSMmJoekxqWVV3ckR4R1dUcVhWQlgtWmc5WTdYb3BSOUhmanlnbFB5Sm9VUVFOODhiOFhtSm1fWXFCdUJDSmplbDRrU3FZeFVYT0tXRGZzV1RVME5URzlqNENLMnlmaUHSAaIBQVVfeXFMUFZHSzI1VkJmaE13Y1VzVmNud092cXRnMU90UjZUb3lzRzNaV1JaMUpEOEhGbDVsVUtwbWV2aGZ5MGtUX2pxdlYyNlpVNHVaMXFRcEpGaUN4VGJGMjV2QTkyYzdVY0cyY0NJaGZ2X3h2US1raGgzbjJ5MzhhTHN3YWtIQkVleHlFMXg4WS1naVhUa2szY3V5ZWhjcjZxS01yQlZ3?oc=5",
-   "publicado": "2026-12-08T09:12-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa Futuro cai com pacote fiscal no radar e expectativa por decisões de juros",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmk5clhpQlVSVUVwTWlFM1Zrc1ZiTHBmSHNuLVNTY19ZU1Nad1BFWHM0b2Y0SE1YbExBX0pyZkY2YVpENnRYNDd6YjJCaGNyN2w5Y0h3cnltS1R6cjVMbVphSXFBNXo2Q0lnUy1wTk80Q2dJdGxiVkRnUEN5WllEaVhGMXhWczhsZU8wLXlUYlphc2hudVRmSVBTaDZ5MU4yUGxfOWJlS0gzZ2ZqUTBUVG9RYVc1X1dPU2Z0bUFB0gHDAUFVX3lxTE9xcXFTa2d2OGdmOFlJY2lGcDF6Mm9fLVRMV2pyUnhnUGRNc1M5eFl5UXRxMF9vWE9WZEtrVW92X1FKRHM1MDg0bmEtZHd4SmRnOEp2VkdkcVdzZTY4Q1ktTWpsTC1YN0NCTFk0TW9DNGFmXzNLQmJlTV90Qkc0c1Q5YUdYQ0h1ZmN5bEN4TW5hV2VDZ3lhMHpLaU5RYm5zSDh6Rm9Vak8zSXBzdjhQMU5FZzVXMHhTak5ZZ0pqZEw0WHhhOA?oc=5",
-   "publicado": "2026-12-08T09:05-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Exportações da China sobem 30,2% e superávit comercial atinge US$ 1,16 trilhão",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/exportacoes-da-china-sobem-302-e-superavit-comercial-atinge-us-116-trilhao.shtml",
-   "publicado": "2026-12-08T08:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
+   "titulo": "Copom encerra primeiro dia de reuniões em Brasília",
    "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc0gxcmxVOFJzOU9SbGJUUmJVS2RaMFhDZjRCeWU2bWl0RU42dHZfbHVYMzk5UFhxRG5ETHJRRFdNeGRteVRvRzR5S0hrd2JuWENiNDhlOXE3bWpjTkZuSW82VE95NmhneTUxUlloeVZHR2R1aXJpU2R3cDBNYWpmdHNYUWFNMDdOODRQYmNEUkt0WVRUVWdKTlJlYjJQSHdYaE8wV3g1bjZBbi1HMWtTd01rd1ZPcnFRRzVBR0pLNW92c3NpcDdRS3lkZFBnU0dVR3haOGVLM244cjZUcFHSAewBQVVfeXFMT2kxekNwd1hDQzNoNFpiSWFyem1kMU9XYno5cDZFaWtRS3ZzeW1iTFU4Vm9wSEZuTldXemF0ajJ1NU5JcFpnYk40anRmd1FsOHhNUEMxMUh4Q0NYWlVqUVI2Y3llQXlKM2ZaUnB3b21GeWVJRlp1eEE5aFlkdHBxWjhaRVdQSGVMVi14VEsweFhGbFhRNW55MmpRbTBSUjdaTkRfZ1pKajlhUk5PSm5Xbnc4WFkzdTA2VjAyaHpyVDh5MHUwQ0d4VXBtaU9PT0pFd2tmeDdESElzdzVKVi1GaFROZ2IxcE5mVF9yTzk?oc=5",
-   "publicado": "2026-12-08T08:17-03:00",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3d3SjVfVW41cU9pQVI2NXNGRXA1dWdlOUdNS1ctY2dTOW9fV3dpSDAyTkJtQTROZEJfcHVTYUVJM3hQT25iaGhURGZ5RFlnUzlpcENmNEhabERqU3JoMWRCdmR2eWpPekw4VmhENGVqR3hUQlA2b1BRbm9iMF9rSUlMOVkzMm5ydnRGNmJFYVFGcVk4TEkwVkVkTHRfbTdVQ0I1MzVJVlo3RS1t0gG7AUFVX3lxTE1ZeXNoVmpRM014bWNhSS1yYkw1V0tsYjEtWWd6RU9iUk10QkNESFB0eDB1ZGU5RUswVEhBMUhPT01DZ1M2dkdkSkRfYUV3TkNmZ09BM2I4VS1ST3YybXEySGVNVkptZ0JzYXByV3FvTWNJak12blNTY2c2Nlo3RzJfSUhQbTg4X3h1X05pVkFXVXAtV2JxSUZ4R01NTWFRTkFLWUhNN2xZcWFFVnhwbFktbFdkY0NnLVdvYUU?oc=5",
+   "publicado": "2026-12-08T18:12-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -199,22 +1100,10 @@
    "tickers": []
   },
   {
-   "titulo": "Brasil anuncia emissão de US$ 750 milhões em 'panda bonds' na China",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ19lN01TZzJ6ckkyWDNsT1ptNEpwZUtycGloVzdOaXJyLW85aE82Yk5NMzFlLVFleUlnbVFtem9zcVFSdUdrbHlxUmxlT1ZCWm1JX3Q4NVFFNDFLUEFHMWdLTTVWMGFYZlVuMTE4TkRrd3Z6WnU5UXVkMFpMTUJHZTY3SFpCcU8tc19LamxvbG8zNzBpZ25iejVReWZ1cTZZTXlvdlNSUkhkMnRxME5nT2JSVjlRYUZVbHZrYUROVjU0NDRFSFNZTm9kTTV2VzUyaE56RDhZNDjSAecBQVVfeXFMT0ZEemlzTTFrY3ZtdXN0Z1M0M0FEc0loY0N4cGtfeTR4STB2dXotMHFwSnVXMHhlZFc1YWt0Ry04UGR2LVhxcXg2c010SGh3cExndHhTVWo1SE94UXFrZlBQLTVnZFg5c2tfMmcwZ0xENVh1OGNQQVpLRnZ4cWszQVZ3OHQ2MFN4b3lJSndfSUx2TjRGakhRX3R6dU5UTVhIbERGRFJTUHN4b2YzUThLRzJMbFdrMkZiV2lKSEFOY3Q5ZWc1YjIyXzBEVGlCNHJEeU1LYXVyQlRVSkczWlcxTThINVVWNFVF?oc=5",
-   "publicado": "2026-12-08T08:09-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/juros-futuros-ainda-refletem-desconfianca-do-mercado-sobre-desafio-fiscal-de-trabuco-entenda.shtml",
-   "publicado": "2026-12-08T08:00-03:00",
+   "titulo": "Líder do governo na Câmara quer votar pacote fiscal esta semana; Alcolumbre fala em cronograma",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/lider-do-governo-na-camara-quer-votar-pacote-fiscal-esta-semana-alcolumbre-fala-em-cronograma/",
+   "publicado": "2026-12-08T17:35-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -222,41 +1111,117 @@
    "tickers": []
   },
   {
-   "titulo": "Decade chega a R$ 25 bi monitorados e abre execução de ordens com IA via BTG Pactual",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/startups/decade-chega-a-r-25-bi-monitorados-e-abre-execucao-de-ordens-com-ia-via-btg-pactual/",
-   "publicado": "2026-12-08T08:00-03:00",
+   "titulo": "Dólar fecha em alta de 0,58%, a R$ 5,7246, com novo pacote fiscal",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXV6T1N0OTBMNzVWdTFqcnJCUG9peGNjNWstQTMwQ1RJNmt6WS1DTXZ0SlZXamwwaC1JelA0V296cm1OUDB5b18yTTZTOV9qbmhyTm9WNmUwZjhpTzM3M0FQV1hWSzJqVkRWVGdZSzZKbmZ3ZWNBbS1UQ3l6N2s1MnFMOVdBeEg1eHktZ05aeXpTa0VGcnlHcENCRQ?oc=5",
+   "publicado": "2026-12-08T17:32-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros têm alta firme com má recepção a novo pacote fiscal",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTDZqRXV4czNpaWVKdVF5c3N5Umpoc2s0dlA5QXBWcjViRmUzZG82eFg0WTItdGt6aHFBZmV5UkxCSDRJckhKOS1XQWZVLWxZYWF2UzkyQy1PZzVPd1ZHdGVZNDU2OXhpQW5BbXBWSnJvam5PWm9zb0c1Q1VnWnJFUEVMSVN1cHF5b3B0THZ4VFFpeDRMN0EwcnV1Y3lhLU9rX2UybzhZWUhteWFqLU5DU1NTX3JDWUxMbklrUXYtejV2MWVlQUx3ZDl2SHplaVHSAc8BQVVfeXFMTkw2akV1eHMzaWllSnVReXNzeVJqaHNrNHZQOUFwVnI1YkZlM2RvNnhYNFkyLXRremhxQWZleVJMQkg0SXJISjktV0FmVS1sWWFhdlM5MkMtT2c1T3dWR3RlWTQ1Njl4aUFuQW1wVkpyb2puT1pvc29HNUNVZ1pyRVBFTElTdXBxeW9wdEx2eFRRaXg0TDdBMHJ1dWN5YS1Pa19lMm84WVlIbXlhai1OQ1NTU19yQ1lMTG5Ja1F2LXo1djFlZUFMd2Q5dkh6ZWlR?oc=5",
+   "publicado": "2026-12-08T17:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar termina sessão em alta, mas se afasta da máxima de R$ 5,80",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSnZvNHNFQ2pXRjE5STAzS2FROVNqcElqTzU4TWxFc1BYcHV1c1hlVlMzNWVlT1ZRQ185d2huSkI2TG1tRjA1Y2FPbGc4d2Q5Y0VnUDVRREZRQjVLOHVJTkkxd3gzdGt4VjloR0RmWC1CNExrMzlCZGxzempQTkMtYWtCZUxwaUlfLXoycUpaUnI0Umh3ZHFQZ2lsbEZhMXJfcTNCUU81d3dnLW9xZ2pmd1VQV3VhZ1hIVnRj?oc=5",
+   "publicado": "2026-12-08T17:17-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "XP projeta Ibovespa a 205 mil pontos em 2027 e juro real de 7% em 2028",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNoZFIzNTFkOGs2OW40QkRDX3BaSUgyZWJrWXc1YkdGa0F1ejFMM0ZZOXZybV9keXB2alAyMFBQUDhJZW5TMGxZbTlqZHpaT1g2eTQ0SDFYQU9JY0s1TUhvNlN0RUpiWFBScE91ZFhua2g5bmhTbW9kTkZZU0FxY1U3WHR0MXlGSy1KanJvVHI0bkxoeXl6OFNqeXlpcmh4WmhaeW96Qkc3UC10Y0ViMW80RkNhTThuZzZNa3ZJTQ?oc=5",
+   "publicado": "2026-12-08T17:09-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bancada do agro chama pacote de Lula de 'tarifaço fiscal' e tenta mobilizar oposição",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancada-do-agro-chama-pacote-de-lula-de-tarifaco-fiscal-e-tenta-mobilizar-oposicao.shtml",
+   "publicado": "2026-12-08T17:09-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS1V3UEJ0SFk1MjNjWlVvSlRmeEJBU3R4ZUt6Qm9ranVBVWxhNWJNU2VVcFI5WEZJdEFXNUdLcG8zSF9LNUZEV3d1bUxUa05Ba0dMbXlsbk54R0Z1eXdWYVFtVHVzaEkzc2VDU1dXbWxEVnl4OFFhbFl6R21XVU5WZWdjb1gwLXEyMzAyVDFBYlZfZ0NFX0dZXzFtRTVNVUJzN21Ic2dOc3FBVnZFUURQM05JM01vS0N1MWNZS3dHckVNdFpWTVViMVBiRWc?oc=5",
+   "publicado": "2026-12-08T17:00-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa pode terminar 2027 abaixo dos 200 mil pontos; BB-BI aposta em 10 ações para o ano",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWEtkMDhuckJKcU5NSE5tVWpnMjFYQTZUUGN4NnllMmpobUlxNjFQMDlOeUZjdndLYzFwS1ViZW1pYnBjby11elRSelRCdGUxcGVYN3VXMUNWLUVwdld0M0trQVBLY3QydzlBLXFEYVBRcnhOdnE0QV91ZGVaRzlaNGxFa1FLWVNBNnJDaF9Sb01HYWhlY1BpSGxCZ192UlFQanptUF90ZFlVWUw4Y2ExdkQzZ2NCWURYSGdoUjgwLUNKNHhXUEpzUDNZTWZFOFBIYi1ReFZKQk1udjdrLUd1bEVrUFBNSFhGdFRVSA?oc=5",
+   "publicado": "2026-12-08T16:54-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
-   "tickers": [
-    "BPAC11"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Investidores repercutem pacote fiscal e na véspera da Super Quarta; Ibovespa em dólar cai nesta terça-feira (8)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ3lCN0lreWw0UXp2cEF2bTE3Q0MtbXdvQW1CaWRrZGxVcGdKR1h2aHdJbWJUajVxV200QThYWFZOOHFhYjhRTzNJR2xRWk1JNjN0SUdTeF9zek5tcGNNZHJRM096dkFHZUFLZ25SRUhuenNTdmpvdXd6QmZvLWlBUW1SUDlDX2FRdEZkTDN0VXJtN0pZc0t4OEthY0dVdzNCNmlITk5YbWYwV3NLQ2U4MkRRRWZyb2NFVFdMa0UyUVR0RUZxdWRzZTc1UnlfMWFvckpsY2x3bVE1Vnlmbmc?oc=5",
-   "publicado": "2026-12-08T07:50-03:00",
-   "impacto": "alto",
+   "titulo": "Ajuste fiscal: Motta anuncia como relatores Cajado para projeto de lei e Mauro Benevides para PEC",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/ajuste-fiscal-motta-anuncia-como-relatores-cajado-para-projeto-de-lei-e-mauro-benevides-para-pec/",
+   "publicado": "2026-12-08T16:52-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Tesouro do Brasil vai emitir até R$ 4,2 bi em títulos de dívida na China",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tesouro-do-brasil-vai-emitir-ate-r-42-bi-em-titulos-de-divida-na-china.shtml",
-   "publicado": "2026-12-08T06:36-03:00",
-   "impacto": "alto",
+   "titulo": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "publicado": "2026-12-08T16:42-03:00",
+   "impacto": "medio",
    "ativos": [
     "WIN",
-    "WDO",
-    "DI"
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+   "publicado": "2026-12-08T16:31-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
    ],
    "tickers": []
   }
