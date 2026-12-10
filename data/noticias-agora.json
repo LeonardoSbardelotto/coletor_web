@@ -2,85 +2,22 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Ibovespa fecha em alta apesar de projeções mais duras do Fed para 2027; dólar cai a R$ 5,68",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
-   "publicado": "2026-12-09T18:39-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BC mantém Selic em 13,75% ao ano pela segunda vez e vê inflação mais alta à frente",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-mantem-selic-em-1375-pela-segunda-vez-seguida-no-ultimo-encontro-de-2026.shtml",
-   "publicado": "2026-12-09T18:54-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "publicado": "2026-12-09T19:10-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom mantém Selic em 13,75% em meio a risco fiscal e inflação persistente",
-   "fonte": "Bloomberg Línea",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXkzZXl4Znc4LUVBVTRTTU1HN08yWjZyMEp0NXFNb25TdnZmdThkaUtISzJIVUZJNkh4QnR5LUNDVFJIRnhzN0FHckdfSWlwRjR0NVJyZE5YcmE3Q1NieWVmN09DRlBBYjBrcW8yOFFiNXhlOV9odXI1cFNPZHVodWliRVJGTjJnZU5vUDRzVUFlNDZtNzB1NkdIUkx0QlRwdnhGYTZ3RDNENzNrZnZ3aXRUN0rSAcgBQVVfeXFMTUhYZVVoclBJZGQ0RXNfQ3B5V1hPQ0FKT2lLSmNnNmViYVV2TmxHV1UyLUVETTRtdzFwTTFrYmVURTR1UG9NVnNsSldvQVlUUGJ6bnZHWWZKQ2hJRVZOMUNJTmtiQnZxUmpuS2o2cmk4cjExZHJlQS1KdG1JQ2syOUxDMWgtRXl1VzRQRHN1N3JSY3ZyQVpoYV8zVkR4RG43YXpqOHhjVmthQkFodEd5VXFRUUxfY1hLOUpIMlEybmFZNFpJWVZpS3o?oc=5",
-   "publicado": "2026-12-09T19:22-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
+   "titulo": "Day Trade hoje (10): Ibovespa reage após seis quedas e inflação dos EUA está no radar",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHhXZVJBbzhYQVlPZ3RPSXlKYmxzRXphVjBzM2lOakk5aFc2Uk1LalJfbllWa1gwc1dJMFMzODBSdk1kVEFYSUZNV3VUTUh1SnUxRW9iRVFqZUhxbFk1dXR3OWg0ZkF5amtEc3Z3Q1h5ZVdHZTNHU1hMVGJtTC1HVUxobjRYeHA3QzV4bDlZMExtRDBZYWZIZUs0YjRMVzFab1B1VFhadnhKVXdISlRUaThaV1hnVDBR0gG-AUFVX3lxTFBkZWd2aDc5RDd5bzZlOExlbUlRbVVzNjVpTndDZGJtcFpiVWhORTlGN3FBbFlISXZmSWpzd09jQ3N5bEVWSnIzaEUyN3hsbkhGZzVTVFMzcjh5M0syLUhHZDJxQzBuS3QzeXd1SlhjRXZhejZyS3VVUnlTN0JNSXoxdUFIbGlFOXNheThqUmhRT250dEtCblFJdzhxUThGdWppaEd2V1NrX2sydV9IbjhaSms4SW90aTdjd2dseGc?oc=5",
-   "publicado": "2026-12-09T19:24-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWC1yLS1xZTRyb09VZWtpSXp3eTl2SGtEUW05VF9TeGJKaDZ1NlVld1l0TVBoTW96Q0ZZMENmci1RLVBiZFVqSE1oekFZeVZVeHBDeXlqczZLM2RxT3lIRXdmaDJnWDV3Nnk2Y0JaSDMwanIydmN5dnFyVkdyV21XcWFWWGxEcnVz0gGOAUFVX3lxTFBhQks2TVdnaEtxM0thbWdfc0p5MkEyaTFaaHI4NHBKVUFONzZUdG5iaEszaHVPVTBtM2otTjhEdjlBZmY5Z3BnUGNidnYyeENfYmM1eTUwWUdfT0l1c3VsNUFYVXBCYlBkaXQ5V1ZRUWJ0U0VmbzBlYnJJWWpWQTFJVWFmZ0dyVVVEOXBzb0E?oc=5",
+   "publicado": "2026-12-10T07:01-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Selic fica em 13,75%: veja quanto rendem R$ 10 mil em CDB, Tesouro, LCA e poupança",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUQ1NVFDdWZxNk01MFN4WUNwYU1Xcl9acHUtUGhDZ1ozaXJ3bG9GQ29tdzNuRkhuWjJlZXJhRHo4OWdaU3ozb1dEbHJSckVxZy1yVmZjNzhWTTl0QVg5UXhyd3FWajM2TDBya1lNWnZYYjhfa2hOUHJlajRtZG1LM1Vxb1AycGU4cE9tWDhYWW4xeWszMzlxa0dFa2tYWmp1bVpwejI3azY4M2phUjZkd3hiOHdNQ090NzZEMNIBwgFBVV95cUxPWHJSVmtGZmx3dXozNnNRZTByWDE0RE9Sa0tSZVF5LUtTd2Rzd055ZjdmX1FQWHRyYU4wajJsaDhpUnVyZUc5S3BXU1p6WHdWSm80OXBxc1lNMTlKNnUzMTNIbjB0T2pRRlVJMVdfUkpHVDhnaDREUXVBcm1UOE1uQzFOQTc3YnY5MlpXbmZqUE5aOHliQ1A1bEZWdTFtYzhkOFpFRndhM0JRTkFXZjRWbTdlQnFZMzB3SzlOMFc4T1NhZw?oc=5",
-   "publicado": "2026-12-09T19:25-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% | Finanças",
+   "titulo": "Mais que a Selic, composição futura do Copom concentra atenção do mercado",
    "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcWFLUVQ5bHA3ak80VGZmbUpoVnNUMUtGUlIzTzgzcmFYUEg2QjZxS2xLNHhVWXF3c3dReXR4amRSMnZfWVRpRHZGLUtQZXVlNTVQNnFuaUJ3ZEl2b2FaM0dYcEMzM3VzbURkTTZGRTQ3dDQwdkU3d1N1UGZub0JZYzNHM3c2MlB4X1B4M0xPMjFUYmR4TnMtMXJsTGpGT3FPdVotTDhGazE3U1g2T0tCUUxtZnpscXlmdTNldlpOODUzRU90VFdMdjQ0UEcyNjlabmlHR1dJc1d6Tkdr?oc=5",
-   "publicado": "2026-12-09T19:30-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHdBZ3ZXSW8weDJUNmhjdVB5WjlQWmVxNUFjbTJLeHRwZlJmN2dUanZjLURNbHBsRHdrRVBwM1FtaVdCdjh6OVRHemI3NnFMeGJ6RWllMjBqR25abEpwNEV1QllMRndGS3JOSFVGS0JHX1ZnUFhRbnhKTElBNGVPcURGbjZZamZsRWRnSzRFQ3A5cjhTU0xQMFIybGRkUjJFaDUwQ0hqUjJVdzZFYmxQMlZOSWFYa0xHN2dwTnkwc1dXN1N5ZjNqbNIB1wFBVV95cUxQTkRvNFZ0MEdUTXVhazA5OTVDMlc3RUVBeXhLMmdsMV9wNHdJaVluSzRrY0N6UWhZZldzN0Nqelkwam5PY0pPYmRCQ1VhMkdTWHlqeHgxRUw2N3hIODlLQXlrYjA0Zjc5MG5Kc29ZS0ZPdEZDUi0wd2JXNkNadEl3ZHFuS2ZUbW1KbmZlbnMzRGtCN0w4LVNhRUJvamVFUzdHTVFBUzN4UnZMaGo5YlJLVm5Ca3dYaFdWVWMzS3B4Q0p5X3lDVlRLbXJUYkhJMFQ5blpnNHVTMA?oc=5",
+   "publicado": "2026-12-10T07:16-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -89,23 +26,10 @@
    "tickers": []
   },
   {
-   "titulo": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "publicado": "2026-12-09T19:31-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
+   "titulo": "Tempo real: Ibovespa reage à decisão do Copom",
    "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOellhRGdOeGRfNG9zUXNQMHRycWdWNzNEb1ZuWmRPWFRKeTJMdG8zYVMtT25KdzVKbWRrT0p6VWlmUHFwc2VJS2xmT3E4SHpncEYxdU1JRHZudzdwLWxndmtLSjAwVTFmWGFlVjdjbmFyRlF5dl8tbmFYSzNuOWY1TGlBcjRJYXg3VzNqTUZfTjNPWUVoQlhjTDI0WDN3ckYtU3Yw?oc=5",
-   "publicado": "2026-12-09T19:33-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2YyZC1jbXNyUlhhSnV2YmtVNk05ZUNmeXZSeVRJWEZPZ3R2LWFLRVNYbXBPemNqLW9SUDBtTmtDVzNVSmNwS0FhSG1JcV84bV93N0ZaNmJ0MVBlZ1RhZVhGOVRyRzRFVWRXMjhPQmhwUWpKaUxJSTNsZVhZUnZFRVhyazdOc1pLbFZYX3lzWWduRzAxZ2g4emdveXZfVGd6bWw3TmVucjktMXhGUUQ0Z3dFTDc1NURSQWhrc1luUDdSOXc?oc=5",
+   "publicado": "2026-12-10T07:38-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -115,101 +39,53 @@
    "tickers": []
   },
   {
-   "titulo": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVFXbG40dHkyRF9HNmpzRXhGQ1EwM3dWemtjdGtqRVc5VzcwWnlFX1VybkllaTJVdVZFY3RBemhiU2VadWZISXF6Y0JWclFnNi1IenhCRkdITUhncFl4QVV5Q3lVTUFMa2YwZnl3VU93QVRlZUFHS1ZEakJqVXVEU1JFQzR6RHdoRHZMamFDUzZSdUFneGJ6T3lNRnJoN2h1ck9Ib1puWExlWTVLN2RLUkUyWHE2UQ?oc=5",
-   "publicado": "2026-12-09T19:57-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
-   "publicado": "2026-12-09T19:58-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "publicado": "2026-12-09T19:59-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Selic a 12,50% em 2027: BV prevê retomada dos cortes, mas alerta para risco de recessão",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNi0zSmZyXzh0ZkJPTWRpY21iQUE5NW9TMkd2amx5U0pjaDFvUUNvNGxJTzJkX2pmWFNZdkU4alBJcjh0Ulc0Mm9DNHVkQmh2V0s3WER0bnRIYnZOZlZlUUJrdUpOUlZhUFZfNWdBSHlMNlZ5MGNwcVZDQ042MVlzV0FmQTZHT2pKaTZnQnpWV0JHVWxmYV9NUGJEQmNyZWx1dkdIRkZDdmlyc2d6Y3Z5YVduMTRldkxyR25V?oc=5",
-   "publicado": "2026-12-09T19:59-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+   "titulo": "Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmYxYnpIdnNHWGJPaFQ1eWhQNjFja2tGUFNuWklSVGx3cE1HR2dQMmxjUGVrSnotNGpmbG1WNENTcGVqN2I5MVc0SFY3SlI5djdvV2ljNHhxRmF3bG5TUkFLRUxESHhhTEF2Uk9oUHVma3N3Rjh4SGtpTjFJUlhFR2lmU25hRlR4aVhvX3RGU2g3Z9IBlwFBVV95cUxOb3E2MGJMdVpKZVNPREt1STdnb3dQZUZKc1oxRlp3QlJucFFON0djU09GaDRKZmVXZzZtMDYxWU50LVcxdlJhbkJVMFI5clc0N0lYcHpRbFE2a2ZtUW1mT3pKQk1WWEFUMGttd1NDRVVFZTFvSVdTdGxjNzAwUng3RUoyM2x6cWJVSVdRVWpNaThZbGp2Y1dj?oc=5",
-   "publicado": "2026-12-09T20:29-03:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWlXbXFpUnpuTnRRalFDU3l5T3RrcXZPYWhBOFpVakdmcGdlc21vTGxwRjNKbVRDWGdrVUdvVmkzenFxeVRkRzVIUW5aeEhhejdlY19zdXVfbFU4eTdUTFJPcFZLT0dOb04tVGtPZHZPRjg3YVdNeFh4OEZ5SWN5ckIzY29sVE9yR2hkbUlEX0JYWENtR1ZtV3JvenVFY3hJM2tHWW5lRQ?oc=5",
+   "publicado": "2026-12-10T07:43-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "KLBN11"
+   ]
+  },
+  {
+   "titulo": "Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUkxOVXpHbTBmalMyNGJwWVRSYkdJQVhORzd2QWdpWklGVllXUW5fUVB6ZFc5VjdOSm5nS2FmX2Z0a2dSLWpucm15RENHR01kNDZQX0hhNS1jM2QwQkE5N2J3NHhwS1piSUduNHFGa0dtQjdPTkxNU3VJZm9JZ3JOMWYwRWhqT3RTaUpldVVtYUhScnBCaUNVV3Vnck1Yc1lIX0t6bnBnWmd0X2lzcHo2cTA1M3MtdkNBVmVIQ2JLa2xXTEtjbEF2azJ2R1R5Z3NjSDY4U1VJSGNXdEYxV1NXZg?oc=5",
+   "publicado": "2026-12-10T07:47-03:00",
    "impacto": "alto",
    "ativos": [
+    "WIN",
     "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
-   "publicado": "2026-12-09T20:34-03:00",
-   "impacto": "alto",
+   "titulo": "Hypera (HYPE3) anuncia R$ 185,2 mi em proventos; veja quem tem direito",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZEF3N2tlMlZwRXdnX3djdGNYV0J5T3hOM3l0R0xfcmdrTjk5eTQ5UjhqeTg3UE5lNmlZcWhjSDFWYkFJeEk2bTFZeXdZSWpQVmgzdkRnRU9sZElkQWF1OXJsVzdfMk00OHE3aDJHazhuNllJVWFSaXBLRnEybmdPSG5QS3MwWm9oc04wRFQ0aWtnd1A0YVNqa3ptYnZfdlpzUjRhd2s2NNIBrAFBVV95cUxQbllmdUVsVXBPM3ZQdmdVQ3UzdU5yRFlMVjRwcVBIS05sMUIyZFk2bzE1X2h3bmlJNTh2ZDh1bnBxWDJGX3gtY1pNU0tNWHJSeVZLZWZQU20talF2QURrTnFwcklBY1RmaXllRl9Ud0s3MlAtT3V5cm5iWnoxTWRxNm0tbER5N00tejFRcFhndnpCWC1ockJtQ0R0VWdta21FbFotdWJobERQWi1f?oc=5",
+   "publicado": "2026-12-10T07:53-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WDO",
-    "DI"
+    "WIN"
    ],
-   "tickers": []
-  },
-  {
-   "titulo": "BC não poderia mudar Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária, dizem economistas",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-nao-poderia-mudar-selic-com-incertezas-sobre-cambio-escala-5x2-e-reforma-tributaria-dizem-economistas.shtml",
-   "publicado": "2026-12-09T20:42-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
+   "tickers": [
+    "HYPE3"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-09T21:05-03:00",
+ "atualizado_em": "2026-12-10T08:23-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Exame",
   "Folha",
   "InfoMoney",
   "Money Times",
@@ -217,34 +93,62 @@
  ],
  "noticias": [
   {
-   "titulo": "BC não poderia mudar Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária, dizem economistas",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-nao-poderia-mudar-selic-com-incertezas-sobre-cambio-escala-5x2-e-reforma-tributaria-dizem-economistas.shtml",
-   "publicado": "2026-12-09T20:42-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
-   "publicado": "2026-12-09T20:34-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+   "titulo": "Hypera (HYPE3) anuncia R$ 185,2 mi em proventos; veja quem tem direito",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmYxYnpIdnNHWGJPaFQ1eWhQNjFja2tGUFNuWklSVGx3cE1HR2dQMmxjUGVrSnotNGpmbG1WNENTcGVqN2I5MVc0SFY3SlI5djdvV2ljNHhxRmF3bG5TUkFLRUxESHhhTEF2Uk9oUHVma3N3Rjh4SGtpTjFJUlhFR2lmU25hRlR4aVhvX3RGU2g3Z9IBlwFBVV95cUxOb3E2MGJMdVpKZVNPREt1STdnb3dQZUZKc1oxRlp3QlJucFFON0djU09GaDRKZmVXZzZtMDYxWU50LVcxdlJhbkJVMFI5clc0N0lYcHpRbFE2a2ZtUW1mT3pKQk1WWEFUMGttd1NDRVVFZTFvSVdTdGxjNzAwUng3RUoyM2x6cWJVSVdRVWpNaThZbGp2Y1dj?oc=5",
-   "publicado": "2026-12-09T20:29-03:00",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZEF3N2tlMlZwRXdnX3djdGNYV0J5T3hOM3l0R0xfcmdrTjk5eTQ5UjhqeTg3UE5lNmlZcWhjSDFWYkFJeEk2bTFZeXdZSWpQVmgzdkRnRU9sZElkQWF1OXJsVzdfMk00OHE3aDJHazhuNllJVWFSaXBLRnEybmdPSG5QS3MwWm9oc04wRFQ0aWtnd1A0YVNqa3ptYnZfdlpzUjRhd2s2NNIBrAFBVV95cUxQbllmdUVsVXBPM3ZQdmdVQ3UzdU5yRFlMVjRwcVBIS05sMUIyZFk2bzE1X2h3bmlJNTh2ZDh1bnBxWDJGX3gtY1pNU0tNWHJSeVZLZWZQU20talF2QURrTnFwcklBY1RmaXllRl9Ud0s3MlAtT3V5cm5iWnoxTWRxNm0tbER5N00tejFRcFhndnpCWC1ockJtQ0R0VWdta21FbFotdWJobERQWi1f?oc=5",
+   "publicado": "2026-12-10T07:53-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "HYPE3"
+   ]
+  },
+  {
+   "titulo": "Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUkxOVXpHbTBmalMyNGJwWVRSYkdJQVhORzd2QWdpWklGVllXUW5fUVB6ZFc5VjdOSm5nS2FmX2Z0a2dSLWpucm15RENHR01kNDZQX0hhNS1jM2QwQkE5N2J3NHhwS1piSUduNHFGa0dtQjdPTkxNU3VJZm9JZ3JOMWYwRWhqT3RTaUpldVVtYUhScnBCaUNVV3Vnck1Yc1lIX0t6bnBnWmd0X2lzcHo2cTA1M3MtdkNBVmVIQ2JLa2xXTEtjbEF2azJ2R1R5Z3NjSDY4U1VJSGNXdEYxV1NXZg?oc=5",
+   "publicado": "2026-12-10T07:47-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWlXbXFpUnpuTnRRalFDU3l5T3RrcXZPYWhBOFpVakdmcGdlc21vTGxwRjNKbVRDWGdrVUdvVmkzenFxeVRkRzVIUW5aeEhhejdlY19zdXVfbFU4eTdUTFJPcFZLT0dOb04tVGtPZHZPRjg3YVdNeFh4OEZ5SWN5ckIzY29sVE9yR2hkbUlEX0JYWENtR1ZtV3JvenVFY3hJM2tHWW5lRQ?oc=5",
+   "publicado": "2026-12-10T07:43-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "KLBN11"
+   ]
+  },
+  {
+   "titulo": "Tempo real: Ibovespa reage à decisão do Copom",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2YyZC1jbXNyUlhhSnV2YmtVNk05ZUNmeXZSeVRJWEZPZ3R2LWFLRVNYbXBPemNqLW9SUDBtTmtDVzNVSmNwS0FhSG1JcV84bV93N0ZaNmJ0MVBlZ1RhZVhGOVRyRzRFVWRXMjhPQmhwUWpKaUxJSTNsZVhZUnZFRVhyazdOc1pLbFZYX3lzWWduRzAxZ2g4emdveXZfVGd6bWw3TmVucjktMXhGUUQ0Z3dFTDc1NURSQWhrc1luUDdSOXc?oc=5",
+   "publicado": "2026-12-10T07:38-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Mais que a Selic, composição futura do Copom concentra atenção do mercado",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHdBZ3ZXSW8weDJUNmhjdVB5WjlQWmVxNUFjbTJLeHRwZlJmN2dUanZjLURNbHBsRHdrRVBwM1FtaVdCdjh6OVRHemI3NnFMeGJ6RWllMjBqR25abEpwNEV1QllMRndGS3JOSFVGS0JHX1ZnUFhRbnhKTElBNGVPcURGbjZZamZsRWRnSzRFQ3A5cjhTU0xQMFIybGRkUjJFaDUwQ0hqUjJVdzZFYmxQMlZOSWFYa0xHN2dwTnkwc1dXN1N5ZjNqbNIB1wFBVV95cUxQTkRvNFZ0MEdUTXVhazA5OTVDMlc3RUVBeXhLMmdsMV9wNHdJaVluSzRrY0N6UWhZZldzN0Nqelkwam5PY0pPYmRCQ1VhMkdTWHlqeHgxRUw2N3hIODlLQXlrYjA0Zjc5MG5Kc29ZS0ZPdEZDUi0wd2JXNkNadEl3ZHFuS2ZUbW1KbmZlbnMzRGtCN0w4LVNhRUJvamVFUzdHTVFBUzN4UnZMaGo5YlJLVm5Ca3dYaFdWVWMzS3B4Q0p5X3lDVlRLbXJUYkhJMFQ5blpnNHVTMA?oc=5",
+   "publicado": "2026-12-10T07:16-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -253,165 +157,26 @@
    "tickers": []
   },
   {
-   "titulo": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "publicado": "2026-12-09T19:59-03:00",
+   "titulo": "Day Trade hoje (10): Ibovespa reage após seis quedas e inflação dos EUA está no radar",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWC1yLS1xZTRyb09VZWtpSXp3eTl2SGtEUW05VF9TeGJKaDZ1NlVld1l0TVBoTW96Q0ZZMENmci1RLVBiZFVqSE1oekFZeVZVeHBDeXlqczZLM2RxT3lIRXdmaDJnWDV3Nnk2Y0JaSDMwanIydmN5dnFyVkdyV21XcWFWWGxEcnVz0gGOAUFVX3lxTFBhQks2TVdnaEtxM0thbWdfc0p5MkEyaTFaaHI4NHBKVUFONzZUdG5iaEszaHVPVTBtM2otTjhEdjlBZmY5Z3BnUGNidnYyeENfYmM1eTUwWUdfT0l1c3VsNUFYVXBCYlBkaXQ5V1ZRUWJ0U0VmbzBlYnJJWWpWQTFJVWFmZ0dyVVVEOXBzb0E?oc=5",
+   "publicado": "2026-12-10T07:01-03:00",
    "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+   "publicado": "2026-12-10T06:16-03:00",
+   "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Selic a 12,50% em 2027: BV prevê retomada dos cortes, mas alerta para risco de recessão",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNi0zSmZyXzh0ZkJPTWRpY21iQUE5NW9TMkd2amx5U0pjaDFvUUNvNGxJTzJkX2pmWFNZdkU4alBJcjh0Ulc0Mm9DNHVkQmh2V0s3WER0bnRIYnZOZlZlUUJrdUpOUlZhUFZfNWdBSHlMNlZ5MGNwcVZDQ042MVlzV0FmQTZHT2pKaTZnQnpWV0JHVWxmYV9NUGJEQmNyZWx1dkdIRkZDdmlyc2d6Y3Z5YVduMTRldkxyR25V?oc=5",
-   "publicado": "2026-12-09T19:59-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
-   "publicado": "2026-12-09T19:58-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVFXbG40dHkyRF9HNmpzRXhGQ1EwM3dWemtjdGtqRVc5VzcwWnlFX1VybkllaTJVdVZFY3RBemhiU2VadWZISXF6Y0JWclFnNi1IenhCRkdITUhncFl4QVV5Q3lVTUFMa2YwZnl3VU93QVRlZUFHS1ZEakJqVXVEU1JFQzR6RHdoRHZMamFDUzZSdUFneGJ6T3lNRnJoN2h1ck9Ib1puWExlWTVLN2RLUkUyWHE2UQ?oc=5",
-   "publicado": "2026-12-09T19:57-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOellhRGdOeGRfNG9zUXNQMHRycWdWNzNEb1ZuWmRPWFRKeTJMdG8zYVMtT25KdzVKbWRrT0p6VWlmUHFwc2VJS2xmT3E4SHpncEYxdU1JRHZudzdwLWxndmtLSjAwVTFmWGFlVjdjbmFyRlF5dl8tbmFYSzNuOWY1TGlBcjRJYXg3VzNqTUZfTjNPWUVoQlhjTDI0WDN3ckYtU3Yw?oc=5",
-   "publicado": "2026-12-09T19:33-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "publicado": "2026-12-09T19:31-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% | Finanças",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcWFLUVQ5bHA3ak80VGZmbUpoVnNUMUtGUlIzTzgzcmFYUEg2QjZxS2xLNHhVWXF3c3dReXR4amRSMnZfWVRpRHZGLUtQZXVlNTVQNnFuaUJ3ZEl2b2FaM0dYcEMzM3VzbURkTTZGRTQ3dDQwdkU3d1N1UGZub0JZYzNHM3c2MlB4X1B4M0xPMjFUYmR4TnMtMXJsTGpGT3FPdVotTDhGazE3U1g2T0tCUUxtZnpscXlmdTNldlpOODUzRU90VFdMdjQ0UEcyNjlabmlHR1dJc1d6Tkdr?oc=5",
-   "publicado": "2026-12-09T19:30-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Selic fica em 13,75%: veja quanto rendem R$ 10 mil em CDB, Tesouro, LCA e poupança",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUQ1NVFDdWZxNk01MFN4WUNwYU1Xcl9acHUtUGhDZ1ozaXJ3bG9GQ29tdzNuRkhuWjJlZXJhRHo4OWdaU3ozb1dEbHJSckVxZy1yVmZjNzhWTTl0QVg5UXhyd3FWajM2TDBya1lNWnZYYjhfa2hOUHJlajRtZG1LM1Vxb1AycGU4cE9tWDhYWW4xeWszMzlxa0dFa2tYWmp1bVpwejI3azY4M2phUjZkd3hiOHdNQ090NzZEMNIBwgFBVV95cUxPWHJSVmtGZmx3dXozNnNRZTByWDE0RE9Sa0tSZVF5LUtTd2Rzd055ZjdmX1FQWHRyYU4wajJsaDhpUnVyZUc5S3BXU1p6WHdWSm80OXBxc1lNMTlKNnUzMTNIbjB0T2pRRlVJMVdfUkpHVDhnaDREUXVBcm1UOE1uQzFOQTc3YnY5MlpXbmZqUE5aOHliQ1A1bEZWdTFtYzhkOFpFRndhM0JRTkFXZjRWbTdlQnFZMzB3SzlOMFc4T1NhZw?oc=5",
-   "publicado": "2026-12-09T19:25-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHhXZVJBbzhYQVlPZ3RPSXlKYmxzRXphVjBzM2lOakk5aFc2Uk1LalJfbllWa1gwc1dJMFMzODBSdk1kVEFYSUZNV3VUTUh1SnUxRW9iRVFqZUhxbFk1dXR3OWg0ZkF5amtEc3Z3Q1h5ZVdHZTNHU1hMVGJtTC1HVUxobjRYeHA3QzV4bDlZMExtRDBZYWZIZUs0YjRMVzFab1B1VFhadnhKVXdISlRUaThaV1hnVDBR0gG-AUFVX3lxTFBkZWd2aDc5RDd5bzZlOExlbUlRbVVzNjVpTndDZGJtcFpiVWhORTlGN3FBbFlISXZmSWpzd09jQ3N5bEVWSnIzaEUyN3hsbkhGZzVTVFMzcjh5M0syLUhHZDJxQzBuS3QzeXd1SlhjRXZhejZyS3VVUnlTN0JNSXoxdUFIbGlFOXNheThqUmhRT250dEtCblFJdzhxUThGdWppaEd2V1NrX2sydV9IbjhaSms4SW90aTdjd2dseGc?oc=5",
-   "publicado": "2026-12-09T19:24-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom mantém Selic em 13,75% em meio a risco fiscal e inflação persistente",
-   "fonte": "Bloomberg Línea",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXkzZXl4Znc4LUVBVTRTTU1HN08yWjZyMEp0NXFNb25TdnZmdThkaUtISzJIVUZJNkh4QnR5LUNDVFJIRnhzN0FHckdfSWlwRjR0NVJyZE5YcmE3Q1NieWVmN09DRlBBYjBrcW8yOFFiNXhlOV9odXI1cFNPZHVodWliRVJGTjJnZU5vUDRzVUFlNDZtNzB1NkdIUkx0QlRwdnhGYTZ3RDNENzNrZnZ3aXRUN0rSAcgBQVVfeXFMTUhYZVVoclBJZGQ0RXNfQ3B5V1hPQ0FKT2lLSmNnNmViYVV2TmxHV1UyLUVETTRtdzFwTTFrYmVURTR1UG9NVnNsSldvQVlUUGJ6bnZHWWZKQ2hJRVZOMUNJTmtiQnZxUmpuS2o2cmk4cjExZHJlQS1KdG1JQ2syOUxDMWgtRXl1VzRQRHN1N3JSY3ZyQVpoYV8zVkR4RG43YXpqOHhjVmthQkFodEd5VXFRUUxfY1hLOUpIMlEybmFZNFpJWVZpS3o?oc=5",
-   "publicado": "2026-12-09T19:22-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "publicado": "2026-12-09T19:10-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BC mantém Selic em 13,75% ao ano pela segunda vez e vê inflação mais alta à frente",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-mantem-selic-em-1375-pela-segunda-vez-seguida-no-ultimo-encontro-de-2026.shtml",
-   "publicado": "2026-12-09T18:54-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa fecha em alta apesar de projeções mais duras do Fed para 2027; dólar cai a R$ 5,68",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
-   "publicado": "2026-12-09T18:39-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
    ],
    "tickers": []
   }
