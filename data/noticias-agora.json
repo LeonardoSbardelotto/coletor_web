@@ -2,18 +2,6 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Ibovespa fecha com primeira alta de dezembro, após Fed; dólar cai a R$ 5,68",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
-   "publicado": "2026-12-09T18:27-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Ibovespa fecha em alta apesar de projeções mais duras do Fed para 2027; dólar cai a R$ 5,68",
    "fonte": "Estadão",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
@@ -27,22 +15,10 @@
    "tickers": []
   },
   {
-   "titulo": "Banco Central mantém juros em 13,75% ao ano em decisão unânime, como esperado pelo mercado",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/copom-dezembro-2026-selic-juros/",
-   "publicado": "2026-12-09T18:55-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-   "publicado": "2026-12-09T18:57-03:00",
+   "titulo": "BC mantém Selic em 13,75% ao ano pela segunda vez e vê inflação mais alta à frente",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-mantem-selic-em-1375-pela-segunda-vez-seguida-no-ultimo-encontro-de-2026.shtml",
+   "publicado": "2026-12-09T18:54-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -58,18 +34,6 @@
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Trump: Fed faz de tudo para matar o que seria a maior economia dos EUA da história",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/trump-fed-faz-de-tudo-para-matar-o-que-seria-a-maior-economia-dos-eua-da-historia/",
-   "publicado": "2026-12-09T19:16-03:00",
-   "impacto": "alto",
-   "ativos": [
     "WDO",
     "DI"
    ],
@@ -113,7 +77,7 @@
    "tickers": []
   },
   {
-   "titulo": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6%",
+   "titulo": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% | Finanças",
    "fonte": "Valor",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcWFLUVQ5bHA3ak80VGZmbUpoVnNUMUtGUlIzTzgzcmFYUEg2QjZxS2xLNHhVWXF3c3dReXR4amRSMnZfWVRpRHZGLUtQZXVlNTVQNnFuaUJ3ZEl2b2FaM0dYcEMzM3VzbURkTTZGRTQ3dDQwdkU3d1N1UGZub0JZYzNHM3c2MlB4X1B4M0xPMjFUYmR4TnMtMXJsTGpGT3FPdVotTDhGazE3U1g2T0tCUUxtZnpscXlmdTNldlpOODUzRU90VFdMdjQ0UEcyNjlabmlHR1dJc1d6Tkdr?oc=5",
    "publicado": "2026-12-09T19:30-03:00",
@@ -129,6 +93,19 @@
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
    "publicado": "2026-12-09T19:31-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOellhRGdOeGRfNG9zUXNQMHRycWdWNzNEb1ZuWmRPWFRKeTJMdG8zYVMtT25KdzVKbWRrT0p6VWlmUHFwc2VJS2xmT3E4SHpncEYxdU1JRHZudzdwLWxndmtLSjAwVTFmWGFlVjdjbmFyRlF5dl8tbmFYSzNuOWY1TGlBcjRJYXg3VzNqTUZfTjNPWUVoQlhjTDI0WDN3ckYtU3Yw?oc=5",
+   "publicado": "2026-12-09T19:33-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -188,10 +165,34 @@
    "tickers": []
   },
   {
-   "titulo": "Banco Central mantém taxa básica de juros da economia em 13,75% ao ano",
-   "fonte": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZXZzU2hVWksxSVlsbkFwNXlKVXdTUGhPa0RrOU9TUjVfYVZhSDdwOFdZdHBNODJUMURSdjZtSnl3VU9vb3pZYUZObUpVX0libVV2YlJiZ2xjZGlxbEI3R1ppNDRLTDBLRW0ySTl1NGlnY3lkcGcxdWNjM1c3X25KWTRqOUVzV3pfNEppZmZYOEE1TWtVc1pJOHg5M21FZEZIWGlBX0lRWlVFbFk3VndIZHROTWNLcWpZNjFncS0xUzgzbDNza2swblFSc2hibzJUNGZHcWpXeUFfZHU1SC0w?oc=5",
-   "publicado": "2026-12-09T20:01-03:00",
+   "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmYxYnpIdnNHWGJPaFQ1eWhQNjFja2tGUFNuWklSVGx3cE1HR2dQMmxjUGVrSnotNGpmbG1WNENTcGVqN2I5MVc0SFY3SlI5djdvV2ljNHhxRmF3bG5TUkFLRUxESHhhTEF2Uk9oUHVma3N3Rjh4SGtpTjFJUlhFR2lmU25hRlR4aVhvX3RGU2g3Z9IBlwFBVV95cUxOb3E2MGJMdVpKZVNPREt1STdnb3dQZUZKc1oxRlp3QlJucFFON0djU09GaDRKZmVXZzZtMDYxWU50LVcxdlJhbkJVMFI5clc0N0lYcHpRbFE2a2ZtUW1mT3pKQk1WWEFUMGttd1NDRVVFZTFvSVdTdGxjNzAwUng3RUoyM2x6cWJVSVdRVWpNaThZbGp2Y1dj?oc=5",
+   "publicado": "2026-12-09T20:29-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
+   "publicado": "2026-12-09T20:34-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "BC não poderia mudar Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária, dizem economistas",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-nao-poderia-mudar-selic-com-incertezas-sobre-cambio-escala-5x2-e-reforma-tributaria-dizem-economistas.shtml",
+   "publicado": "2026-12-09T20:42-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -201,14 +202,14 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-09T20:22-03:00",
+ "atualizado_em": "2026-12-09T21:05-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
+  "Exame",
   "Folha",
   "InfoMoney",
   "Money Times",
@@ -216,10 +217,34 @@
  ],
  "noticias": [
   {
-   "titulo": "Banco Central mantém taxa básica de juros da economia em 13,75% ao ano",
-   "fonte": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZXZzU2hVWksxSVlsbkFwNXlKVXdTUGhPa0RrOU9TUjVfYVZhSDdwOFdZdHBNODJUMURSdjZtSnl3VU9vb3pZYUZObUpVX0libVV2YlJiZ2xjZGlxbEI3R1ppNDRLTDBLRW0ySTl1NGlnY3lkcGcxdWNjM1c3X25KWTRqOUVzV3pfNEppZmZYOEE1TWtVc1pJOHg5M21FZEZIWGlBX0lRWlVFbFk3VndIZHROTWNLcWpZNjFncS0xUzgzbDNza2swblFSc2hibzJUNGZHcWpXeUFfZHU1SC0w?oc=5",
-   "publicado": "2026-12-09T20:01-03:00",
+   "titulo": "BC não poderia mudar Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária, dizem economistas",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-nao-poderia-mudar-selic-com-incertezas-sobre-cambio-escala-5x2-e-reforma-tributaria-dizem-economistas.shtml",
+   "publicado": "2026-12-09T20:42-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
+   "publicado": "2026-12-09T20:34-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmYxYnpIdnNHWGJPaFQ1eWhQNjFja2tGUFNuWklSVGx3cE1HR2dQMmxjUGVrSnotNGpmbG1WNENTcGVqN2I5MVc0SFY3SlI5djdvV2ljNHhxRmF3bG5TUkFLRUxESHhhTEF2Uk9oUHVma3N3Rjh4SGtpTjFJUlhFR2lmU25hRlR4aVhvX3RGU2g3Z9IBlwFBVV95cUxOb3E2MGJMdVpKZVNPREt1STdnb3dQZUZKc1oxRlp3QlJucFFON0djU09GaDRKZmVXZzZtMDYxWU50LVcxdlJhbkJVMFI5clc0N0lYcHpRbFE2a2ZtUW1mT3pKQk1WWEFUMGttd1NDRVVFZTFvSVdTdGxjNzAwUng3RUoyM2x6cWJVSVdRVWpNaThZbGp2Y1dj?oc=5",
+   "publicado": "2026-12-09T20:29-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -278,6 +303,19 @@
    "tickers": []
   },
   {
+   "titulo": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOellhRGdOeGRfNG9zUXNQMHRycWdWNzNEb1ZuWmRPWFRKeTJMdG8zYVMtT25KdzVKbWRrT0p6VWlmUHFwc2VJS2xmT3E4SHpncEYxdU1JRHZudzdwLWxndmtLSjAwVTFmWGFlVjdjbmFyRlF5dl8tbmFYSzNuOWY1TGlBcjRJYXg3VzNqTUZfTjNPWUVoQlhjTDI0WDN3ckYtU3Yw?oc=5",
+   "publicado": "2026-12-09T19:33-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
    "titulo": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
@@ -291,7 +329,7 @@
    "tickers": []
   },
   {
-   "titulo": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6%",
+   "titulo": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% | Finanças",
    "fonte": "Valor",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcWFLUVQ5bHA3ak80VGZmbUpoVnNUMUtGUlIzTzgzcmFYUEg2QjZxS2xLNHhVWXF3c3dReXR4amRSMnZfWVRpRHZGLUtQZXVlNTVQNnFuaUJ3ZEl2b2FaM0dYcEMzM3VzbURkTTZGRTQ3dDQwdkU3d1N1UGZub0JZYzNHM3c2MlB4X1B4M0xPMjFUYmR4TnMtMXJsTGpGT3FPdVotTDhGazE3U1g2T0tCUUxtZnpscXlmdTNldlpOODUzRU90VFdMdjQ0UEcyNjlabmlHR1dJc1d6Tkdr?oc=5",
    "publicado": "2026-12-09T19:30-03:00",
@@ -340,18 +378,6 @@
    "tickers": []
   },
   {
-   "titulo": "Trump: Fed faz de tudo para matar o que seria a maior economia dos EUA da história",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/trump-fed-faz-de-tudo-para-matar-o-que-seria-a-maior-economia-dos-eua-da-historia/",
-   "publicado": "2026-12-09T19:16-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
@@ -365,22 +391,10 @@
    "tickers": []
   },
   {
-   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-   "publicado": "2026-12-09T18:57-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Banco Central mantém juros em 13,75% ao ano em decisão unânime, como esperado pelo mercado",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/copom-dezembro-2026-selic-juros/",
-   "publicado": "2026-12-09T18:55-03:00",
+   "titulo": "BC mantém Selic em 13,75% ao ano pela segunda vez e vê inflação mais alta à frente",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-mantem-selic-em-1375-pela-segunda-vez-seguida-no-ultimo-encontro-de-2026.shtml",
+   "publicado": "2026-12-09T18:54-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -398,18 +412,6 @@
     "WIN",
     "WDO",
     "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa fecha com primeira alta de dezembro, após Fed; dólar cai a R$ 5,68",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
-   "publicado": "2026-12-09T18:27-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
    ],
    "tickers": []
   }
