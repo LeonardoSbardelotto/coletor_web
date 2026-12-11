@@ -2,34 +2,10 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Day Trade hoje (10): Ibovespa reage após seis quedas e inflação dos EUA está no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWC1yLS1xZTRyb09VZWtpSXp3eTl2SGtEUW05VF9TeGJKaDZ1NlVld1l0TVBoTW96Q0ZZMENmci1RLVBiZFVqSE1oekFZeVZVeHBDeXlqczZLM2RxT3lIRXdmaDJnWDV3Nnk2Y0JaSDMwanIydmN5dnFyVkdyV21XcWFWWGxEcnVz0gGOAUFVX3lxTFBhQks2TVdnaEtxM0thbWdfc0p5MkEyaTFaaHI4NHBKVUFONzZUdG5iaEszaHVPVTBtM2otTjhEdjlBZmY5Z3BnUGNidnYyeENfYmM1eTUwWUdfT0l1c3VsNUFYVXBCYlBkaXQ5V1ZRUWJ0U0VmbzBlYnJJWWpWQTFJVWFmZ0dyVVVEOXBzb0E?oc=5",
-   "publicado": "2026-12-10T07:01-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Mais que a Selic, composição futura do Copom concentra atenção do mercado",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHdBZ3ZXSW8weDJUNmhjdVB5WjlQWmVxNUFjbTJLeHRwZlJmN2dUanZjLURNbHBsRHdrRVBwM1FtaVdCdjh6OVRHemI3NnFMeGJ6RWllMjBqR25abEpwNEV1QllMRndGS3JOSFVGS0JHX1ZnUFhRbnhKTElBNGVPcURGbjZZamZsRWRnSzRFQ3A5cjhTU0xQMFIybGRkUjJFaDUwQ0hqUjJVdzZFYmxQMlZOSWFYa0xHN2dwTnkwc1dXN1N5ZjNqbNIB1wFBVV95cUxQTkRvNFZ0MEdUTXVhazA5OTVDMlc3RUVBeXhLMmdsMV9wNHdJaVluSzRrY0N6UWhZZldzN0Nqelkwam5PY0pPYmRCQ1VhMkdTWHlqeHgxRUw2N3hIODlLQXlrYjA0Zjc5MG5Kc29ZS0ZPdEZDUi0wd2JXNkNadEl3ZHFuS2ZUbW1KbmZlbnMzRGtCN0w4LVNhRUJvamVFUzdHTVFBUzN4UnZMaGo5YlJLVm5Ca3dYaFdWVWMzS3B4Q0p5X3lDVlRLbXJUYkhJMFQ5blpnNHVTMA?oc=5",
-   "publicado": "2026-12-10T07:16-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Tempo real: Ibovespa reage à decisão do Copom",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2YyZC1jbXNyUlhhSnV2YmtVNk05ZUNmeXZSeVRJWEZPZ3R2LWFLRVNYbXBPemNqLW9SUDBtTmtDVzNVSmNwS0FhSG1JcV84bV93N0ZaNmJ0MVBlZ1RhZVhGOVRyRzRFVWRXMjhPQmhwUWpKaUxJSTNsZVhZUnZFRVhyazdOc1pLbFZYX3lzWWduRzAxZ2g4emdveXZfVGd6bWw3TmVucjktMXhGUUQ0Z3dFTDc1NURSQWhrc1luUDdSOXc?oc=5",
-   "publicado": "2026-12-10T07:38-03:00",
+   "titulo": "Ibovespa cai 1,51% com pressão fiscal e temor de juros altos nos EUA; dólar vai a R$ 5,78",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
+   "publicado": "2026-12-10T21:56-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -39,144 +15,72 @@
    "tickers": []
   },
   {
-   "titulo": "Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWlXbXFpUnpuTnRRalFDU3l5T3RrcXZPYWhBOFpVakdmcGdlc21vTGxwRjNKbVRDWGdrVUdvVmkzenFxeVRkRzVIUW5aeEhhejdlY19zdXVfbFU4eTdUTFJPcFZLT0dOb04tVGtPZHZPRjg3YVdNeFh4OEZ5SWN5ckIzY29sVE9yR2hkbUlEX0JYWENtR1ZtV3JvenVFY3hJM2tHWW5lRQ?oc=5",
-   "publicado": "2026-12-10T07:43-03:00",
+   "titulo": "Governo vê perda de R$ 8 bi com mudanças do pacote fiscal; Congresso estima desidratação de R$ 30 bi",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/governo-ve-perda-de-r-8-bi-com-mudancas-do-pacote-fiscal-congresso-estima-desidratacao-de-r-30-bi/",
+   "publicado": "2026-12-10T22:05-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "KLBN11"
-   ]
-  },
-  {
-   "titulo": "Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUkxOVXpHbTBmalMyNGJwWVRSYkdJQVhORzd2QWdpWklGVllXUW5fUVB6ZFc5VjdOSm5nS2FmX2Z0a2dSLWpucm15RENHR01kNDZQX0hhNS1jM2QwQkE5N2J3NHhwS1piSUduNHFGa0dtQjdPTkxNU3VJZm9JZ3JOMWYwRWhqT3RTaUpldVVtYUhScnBCaUNVV3Vnck1Yc1lIX0t6bnBnWmd0X2lzcHo2cTA1M3MtdkNBVmVIQ2JLa2xXTEtjbEF2azJ2R1R5Z3NjSDY4U1VJSGNXdEYxV1NXZg?oc=5",
-   "publicado": "2026-12-10T07:47-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Hypera (HYPE3) anuncia R$ 185,2 mi em proventos; veja quem tem direito",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZEF3N2tlMlZwRXdnX3djdGNYV0J5T3hOM3l0R0xfcmdrTjk5eTQ5UjhqeTg3UE5lNmlZcWhjSDFWYkFJeEk2bTFZeXdZSWpQVmgzdkRnRU9sZElkQWF1OXJsVzdfMk00OHE3aDJHazhuNllJVWFSaXBLRnEybmdPSG5QS3MwWm9oc04wRFQ0aWtnd1A0YVNqa3ptYnZfdlpzUjRhd2s2NNIBrAFBVV95cUxQbllmdUVsVXBPM3ZQdmdVQ3UzdU5yRFlMVjRwcVBIS05sMUIyZFk2bzE1X2h3bmlJNTh2ZDh1bnBxWDJGX3gtY1pNU0tNWHJSeVZLZWZQU20talF2QURrTnFwcklBY1RmaXllRl9Ud0s3MlAtT3V5cm5iWnoxTWRxNm0tbER5N00tejFRcFhndnpCWC1ockJtQ0R0VWdta21FbFotdWJobERQWi1f?oc=5",
-   "publicado": "2026-12-10T07:53-03:00",
+   "titulo": "Transportadoras na Amazônia viram alvo de fiscalização por 'taxa de seca' de até R$ 18 mil por contêiner",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transportadoras-na-amazonia-viram-alvo-de-fiscalizacao-por-taxa-de-seca-de-ate-r-18-mil-por-conteiner.shtml",
+   "publicado": "2026-12-10T23:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "DI"
    ],
-   "tickers": [
-    "HYPE3"
-   ]
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-10T08:23-03:00",
+ "atualizado_em": "2026-12-10T23:38-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha",
-  "InfoMoney",
-  "Money Times",
-  "Valor"
+  "Exame",
+  "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Hypera (HYPE3) anuncia R$ 185,2 mi em proventos; veja quem tem direito",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZEF3N2tlMlZwRXdnX3djdGNYV0J5T3hOM3l0R0xfcmdrTjk5eTQ5UjhqeTg3UE5lNmlZcWhjSDFWYkFJeEk2bTFZeXdZSWpQVmgzdkRnRU9sZElkQWF1OXJsVzdfMk00OHE3aDJHazhuNllJVWFSaXBLRnEybmdPSG5QS3MwWm9oc04wRFQ0aWtnd1A0YVNqa3ptYnZfdlpzUjRhd2s2NNIBrAFBVV95cUxQbllmdUVsVXBPM3ZQdmdVQ3UzdU5yRFlMVjRwcVBIS05sMUIyZFk2bzE1X2h3bmlJNTh2ZDh1bnBxWDJGX3gtY1pNU0tNWHJSeVZLZWZQU20talF2QURrTnFwcklBY1RmaXllRl9Ud0s3MlAtT3V5cm5iWnoxTWRxNm0tbER5N00tejFRcFhndnpCWC1ockJtQ0R0VWdta21FbFotdWJobERQWi1f?oc=5",
-   "publicado": "2026-12-10T07:53-03:00",
+   "titulo": "Transportadoras na Amazônia viram alvo de fiscalização por 'taxa de seca' de até R$ 18 mil por contêiner",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transportadoras-na-amazonia-viram-alvo-de-fiscalizacao-por-taxa-de-seca-de-ate-r-18-mil-por-conteiner.shtml",
+   "publicado": "2026-12-10T23:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "DI"
    ],
-   "tickers": [
-    "HYPE3"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Após Super Quarta, inflação americana e pacote fiscal dominam as atenções; Ibovespa em dólar cai nesta quinta-feira (10)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUkxOVXpHbTBmalMyNGJwWVRSYkdJQVhORzd2QWdpWklGVllXUW5fUVB6ZFc5VjdOSm5nS2FmX2Z0a2dSLWpucm15RENHR01kNDZQX0hhNS1jM2QwQkE5N2J3NHhwS1piSUduNHFGa0dtQjdPTkxNU3VJZm9JZ3JOMWYwRWhqT3RTaUpldVVtYUhScnBCaUNVV3Vnck1Yc1lIX0t6bnBnWmd0X2lzcHo2cTA1M3MtdkNBVmVIQ2JLa2xXTEtjbEF2azJ2R1R5Z3NjSDY4U1VJSGNXdEYxV1NXZg?oc=5",
-   "publicado": "2026-12-10T07:47-03:00",
+   "titulo": "Governo vê perda de R$ 8 bi com mudanças do pacote fiscal; Congresso estima desidratação de R$ 30 bi",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/governo-ve-perda-de-r-8-bi-com-mudancas-do-pacote-fiscal-congresso-estima-desidratacao-de-r-30-bi/",
+   "publicado": "2026-12-10T22:05-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa cai 1,51% com pressão fiscal e temor de juros altos nos EUA; dólar vai a R$ 5,78",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
+   "publicado": "2026-12-10T21:56-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
     "WDO",
     "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Klabin (KLBN11) reduz capex em 2026 e eleva projeção de custo caixa",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWlXbXFpUnpuTnRRalFDU3l5T3RrcXZPYWhBOFpVakdmcGdlc21vTGxwRjNKbVRDWGdrVUdvVmkzenFxeVRkRzVIUW5aeEhhejdlY19zdXVfbFU4eTdUTFJPcFZLT0dOb04tVGtPZHZPRjg3YVdNeFh4OEZ5SWN5ckIzY29sVE9yR2hkbUlEX0JYWENtR1ZtV3JvenVFY3hJM2tHWW5lRQ?oc=5",
-   "publicado": "2026-12-10T07:43-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "KLBN11"
-   ]
-  },
-  {
-   "titulo": "Tempo real: Ibovespa reage à decisão do Copom",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2YyZC1jbXNyUlhhSnV2YmtVNk05ZUNmeXZSeVRJWEZPZ3R2LWFLRVNYbXBPemNqLW9SUDBtTmtDVzNVSmNwS0FhSG1JcV84bV93N0ZaNmJ0MVBlZ1RhZVhGOVRyRzRFVWRXMjhPQmhwUWpKaUxJSTNsZVhZUnZFRVhyazdOc1pLbFZYX3lzWWduRzAxZ2g4emdveXZfVGd6bWw3TmVucjktMXhGUUQ0Z3dFTDc1NURSQWhrc1luUDdSOXc?oc=5",
-   "publicado": "2026-12-10T07:38-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Mais que a Selic, composição futura do Copom concentra atenção do mercado",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONHdBZ3ZXSW8weDJUNmhjdVB5WjlQWmVxNUFjbTJLeHRwZlJmN2dUanZjLURNbHBsRHdrRVBwM1FtaVdCdjh6OVRHemI3NnFMeGJ6RWllMjBqR25abEpwNEV1QllMRndGS3JOSFVGS0JHX1ZnUFhRbnhKTElBNGVPcURGbjZZamZsRWRnSzRFQ3A5cjhTU0xQMFIybGRkUjJFaDUwQ0hqUjJVdzZFYmxQMlZOSWFYa0xHN2dwTnkwc1dXN1N5ZjNqbNIB1wFBVV95cUxQTkRvNFZ0MEdUTXVhazA5OTVDMlc3RUVBeXhLMmdsMV9wNHdJaVluSzRrY0N6UWhZZldzN0Nqelkwam5PY0pPYmRCQ1VhMkdTWHlqeHgxRUw2N3hIODlLQXlrYjA0Zjc5MG5Kc29ZS0ZPdEZDUi0wd2JXNkNadEl3ZHFuS2ZUbW1KbmZlbnMzRGtCN0w4LVNhRUJvamVFUzdHTVFBUzN4UnZMaGo5YlJLVm5Ca3dYaFdWVWMzS3B4Q0p5X3lDVlRLbXJUYkhJMFQ5blpnNHVTMA?oc=5",
-   "publicado": "2026-12-10T07:16-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Day Trade hoje (10): Ibovespa reage após seis quedas e inflação dos EUA está no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWC1yLS1xZTRyb09VZWtpSXp3eTl2SGtEUW05VF9TeGJKaDZ1NlVld1l0TVBoTW96Q0ZZMENmci1RLVBiZFVqSE1oekFZeVZVeHBDeXlqczZLM2RxT3lIRXdmaDJnWDV3Nnk2Y0JaSDMwanIydmN5dnFyVkdyV21XcWFWWGxEcnVz0gGOAUFVX3lxTFBhQks2TVdnaEtxM0thbWdfc0p5MkEyaTFaaHI4NHBKVUFONzZUdG5iaEszaHVPVTBtM2otTjhEdjlBZmY5Z3BnUGNidnYyeENfYmM1eTUwWUdfT0l1c3VsNUFYVXBCYlBkaXQ5V1ZRUWJ0U0VmbzBlYnJJWWpWQTFJVWFmZ0dyVVVEOXBzb0E?oc=5",
-   "publicado": "2026-12-10T07:01-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-   "publicado": "2026-12-10T06:16-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
    ],
    "tickers": []
   }
