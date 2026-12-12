@@ -2,23 +2,23 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Lucro da B3 fica dentro do esperado no 3º tri, a R$ 1,4 bilhão",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUVqVTh3cktCT1FMQlRONzlJcEVwbnZwQ3I3ZUdsWFZsM3NHbEtzTld6bENFRFBzM1E4UjJfLXR6dmk1cF9TaG0yeG5JSk16QXMwb0d2eVVNQS1GS3lObXQ4Wk1oTGpMX1dGZGJqSnlrMmQtUERoZ3VMT19CYUxyYTZiRmU5c193MURUckhmRzBwVGQtOUZUVVVZWFhLMGJEcDVKbDhWeGU3UUNSQ0hpSEhmdw?oc=5",
-   "publicado": "2026-12-11T21:00-03:00",
-   "impacto": "alto",
+   "titulo": "Fundo do BTG assume projetos da You,inc e tenta reduzir exposição à crise da incorporadora",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/btg-assume-projetos-youinc/",
+   "publicado": "2026-12-12T05:30-03:00",
+   "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "B3SA3"
+    "BPAC11"
    ]
   },
   {
-   "titulo": "Copom deve manter Selic em 13,75% e volta dos cortes está condicionada à questão fiscal",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmlHcExVTWFLUUo4N3hMV2hDcW9hbkFGZmMxNnlCci1peDlFTDZZamVYRmJzdlE1c1p6Ylp2Q3BWTjVWRnVmYVlQckk1b1BvYWR1V21kOERmUE4yVmFZb3luV0ZpeURMZ1hzVTNEOXFLNGJUTWNJOXlwcHV3eV8zV1JoNFU5Tk5VNG43ald4aUdtM1A0?oc=5",
-   "publicado": "2026-12-11T22:28-03:00",
+   "titulo": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGkyLTVUOWxFeUg2QXFvZVRzSWY3UDE4dTNhUkx4bHdWMF9JNTktYW4tMEw4MWhMd1RRcGo5dW94QWd3blFFOWI1Q0ZxeENfcENnYktKUnNoR1N5QWtqdmgxcHBYcFlJVXc5dm8ySGZ4RmhNVWR5djdOWUFFT3dIRzI0QURGWmFMQ1R0cFI4X0RLOFNLRTlkckZZeW1BNGdqZjAwSkNSVXpHMk9JQksw0gG0AUFVX3lxTE5taHE5QTI1TlJwTk0xRGhCc1lDcmRLN29GUVVhVFNDTjFaVWtpbG9ZQnBHNGJQTUVhUUUtQy1JUEJUaGV6MTlDNkh5dWNDX1hFQWFwS0dCMmlkYlBwaUh1ZmlfalphRjYzeU9nVHVNZzZiakVidVItaERGYnJZRVQ0X3RlU0lucGFjeWo5aWZSdkZjUkVwNDBtVVpXU0xkX0EtclVPaWptUHBGcU5BRWhDekI3Tw?oc=5",
+   "publicado": "2026-12-12T07:00-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -27,67 +27,61 @@
    "tickers": []
   },
   {
-   "titulo": "Aprovação de pacote fiscal dá fôlego, mas exigirá de Trabuco novas medidas em 2027, dizem especialistas",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aprovacao-de-pacote-fiscal-da-folego-mas-exigira-de-trabuco-novas-medidas-em-2027-dizem-especialistas.shtml",
-   "publicado": "2026-12-11T23:00-03:00",
+   "titulo": "Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHVjb2ZLUWZPWWtUZlNTcmxRX2VyLTBES0VmRl90aVBrSk9aYmxyRmt1dGRFOGRMaFBWdTh0Z3pKZ1JRTUN2WXVnQzk1eld5WDF5NlNzVnB5a0tSUl96RjVtZmkwNnFVSkdkVTRiaVFGZnY1U0poNmZJN3daal9PQ0FaNUFTYmk0ZlpQX3lyeTEtUldZV3VSalNsN0xGZDQ4MXpzUlVfYzlxeGYzYVl0LdIBtgFBVV95cUxPV0xhSElmNGxoU09JcVRkZWVnaUFGM1h1NFRLNWk2dl82dmhjYUkxS3dCWl90YURNV1hSR0ZPdUVBcTVlaWV5N081WnRlcW1JTGlGbHd2ekprZWNFLVdmRTJWdDFiMDJTYjYySmFHeHRycTg5VXFhRVlZYWdjNkN6QWh2eVoyTmhiN09MTnU0TXI2TVg2NXFvWDg0V05ZWmpmSkcxYXEtdlh6Y3g0al9kNmRpbDV4Zw?oc=5",
+   "publicado": "2026-12-12T07:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Comércio diz que alta de repasse do Sistema S em pacote fiscal pode fechar 80 unidades de Sesc e Senac",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/comercio-diz-que-alta-de-repasse-do-sistema-s-em-pacote-fiscal-pode-fechar-80-unidades-de-sesc-e-senac.shtml",
-   "publicado": "2026-12-11T23:00-03:00",
+   "titulo": "Ibovespa tem nova derrocada na semana e só sete ações ficam no azul; confira o que movimentou os mercados",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83SG4xTTZ4RVNsTVFlVS03ZjFtNGZvM2RQOWF3WV92ZmRxZlBqT0EwZzJDMzliX1lZMkpkTUx5RkVKZlBIRFAwaGtqTW1iTkpOdEJlcVpDNW5wVVRHTGkxMDZhSkxMM3NTRndDVkFiUHI4WUIydWRzU19lU2k?oc=5",
+   "publicado": "2026-12-12T08:18-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN"
    ],
-   "tickers": []
+   "tickers": [
+    "AZUL4"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-11T23:28-03:00",
+ "atualizado_em": "2026-12-12T08:25-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
-  "Folha"
+  "Folha",
+  "InfoMoney",
+  "Money Times"
  ],
  "noticias": [
   {
-   "titulo": "Aprovação de pacote fiscal dá fôlego, mas exigirá de Trabuco novas medidas em 2027, dizem especialistas",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aprovacao-de-pacote-fiscal-da-folego-mas-exigira-de-trabuco-novas-medidas-em-2027-dizem-especialistas.shtml",
-   "publicado": "2026-12-11T23:00-03:00",
+   "titulo": "Ibovespa tem nova derrocada na semana e só sete ações ficam no azul; confira o que movimentou os mercados",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83SG4xTTZ4RVNsTVFlVS03ZjFtNGZvM2RQOWF3WV92ZmRxZlBqT0EwZzJDMzliX1lZMkpkTUx5RkVKZlBIRFAwaGtqTW1iTkpOdEJlcVpDNW5wVVRHTGkxMDZhSkxMM3NTRndDVkFiUHI4WUIydWRzU19lU2k?oc=5",
+   "publicado": "2026-12-12T08:18-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN"
    ],
-   "tickers": []
+   "tickers": [
+    "AZUL4"
+   ]
   },
   {
-   "titulo": "Comércio diz que alta de repasse do Sistema S em pacote fiscal pode fechar 80 unidades de Sesc e Senac",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/comercio-diz-que-alta-de-repasse-do-sistema-s-em-pacote-fiscal-pode-fechar-80-unidades-de-sesc-e-senac.shtml",
-   "publicado": "2026-12-11T23:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copom deve manter Selic em 13,75% e volta dos cortes está condicionada à questão fiscal",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmlHcExVTWFLUUo4N3hMV2hDcW9hbkFGZmMxNnlCci1peDlFTDZZamVYRmJzdlE1c1p6Ylp2Q3BWTjVWRnVmYVlQckk1b1BvYWR1V21kOERmUE4yVmFZb3luV0ZpeURMZ1hzVTNEOXFLNGJUTWNJOXlwcHV3eV8zV1JoNFU5Tk5VNG43ald4aUdtM1A0?oc=5",
-   "publicado": "2026-12-11T22:28-03:00",
+   "titulo": "Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGkyLTVUOWxFeUg2QXFvZVRzSWY3UDE4dTNhUkx4bHdWMF9JNTktYW4tMEw4MWhMd1RRcGo5dW94QWd3blFFOWI1Q0ZxeENfcENnYktKUnNoR1N5QWtqdmgxcHBYcFlJVXc5dm8ySGZ4RmhNVWR5djdOWUFFT3dIRzI0QURGWmFMQ1R0cFI4X0RLOFNLRTlkckZZeW1BNGdqZjAwSkNSVXpHMk9JQksw0gG0AUFVX3lxTE5taHE5QTI1TlJwTk0xRGhCc1lDcmRLN29GUVVhVFNDTjFaVWtpbG9ZQnBHNGJQTUVhUUUtQy1JUEJUaGV6MTlDNkh5dWNDX1hFQWFwS0dCMmlkYlBwaUh1ZmlfalphRjYzeU9nVHVNZzZiakVidVItaERGYnJZRVQ0X3RlU0lucGFjeWo5aWZSdkZjUkVwNDBtVVpXU0xkX0EtclVPaWptUHBGcU5BRWhDekI3Tw?oc=5",
+   "publicado": "2026-12-12T07:00-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -96,16 +90,27 @@
    "tickers": []
   },
   {
-   "titulo": "Lucro da B3 fica dentro do esperado no 3º tri, a R$ 1,4 bilhão",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWUVqVTh3cktCT1FMQlRONzlJcEVwbnZwQ3I3ZUdsWFZsM3NHbEtzTld6bENFRFBzM1E4UjJfLXR6dmk1cF9TaG0yeG5JSk16QXMwb0d2eVVNQS1GS3lObXQ4Wk1oTGpMX1dGZGJqSnlrMmQtUERoZ3VMT19CYUxyYTZiRmU5c193MURUckhmRzBwVGQtOUZUVVVZWFhLMGJEcDVKbDhWeGU3UUNSQ0hpSEhmdw?oc=5",
-   "publicado": "2026-12-11T21:00-03:00",
-   "impacto": "alto",
+   "titulo": "Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHVjb2ZLUWZPWWtUZlNTcmxRX2VyLTBES0VmRl90aVBrSk9aYmxyRmt1dGRFOGRMaFBWdTh0Z3pKZ1JRTUN2WXVnQzk1eld5WDF5NlNzVnB5a0tSUl96RjVtZmkwNnFVSkdkVTRiaVFGZnY1U0poNmZJN3daal9PQ0FaNUFTYmk0ZlpQX3lyeTEtUldZV3VSalNsN0xGZDQ4MXpzUlVfYzlxeGYzYVl0LdIBtgFBVV95cUxPV0xhSElmNGxoU09JcVRkZWVnaUFGM1h1NFRLNWk2dl82dmhjYUkxS3dCWl90YURNV1hSR0ZPdUVBcTVlaWV5N081WnRlcW1JTGlGbHd2ekprZWNFLVdmRTJWdDFiMDJTYjYySmFHeHRycTg5VXFhRVlZYWdjNkN6QWh2eVoyTmhiN09MTnU0TXI2TVg2NXFvWDg0V05ZWmpmSkcxYXEtdlh6Y3g0al9kNmRpbDV4Zw?oc=5",
+   "publicado": "2026-12-12T07:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Fundo do BTG assume projetos da You,inc e tenta reduzir exposição à crise da incorporadora",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/btg-assume-projetos-youinc/",
+   "publicado": "2026-12-12T05:30-03:00",
+   "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "B3SA3"
+    "BPAC11"
    ]
   }
  ]
