@@ -2,32 +2,19 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Estados terão de fazer ajuste fiscal e rever prioridades em 2027, diz secretária de Fazenda",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estados-terao-de-fazer-ajuste-fiscal-e-rever-prioridades-em-2027-diz-secretaria-de-fazenda.shtml",
-   "publicado": "2026-12-13T12:00-03:00",
+   "titulo": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "publicado": "2026-12-13T20:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-   "publicado": "2026-12-13T14:35-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
+    "WIN"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-13T14:53-03:00",
+ "atualizado_em": "2026-12-13T21:54-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -38,26 +25,25 @@
  ],
  "noticias": [
   {
-   "titulo": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+   "titulo": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
-   "publicado": "2026-12-13T14:35-03:00",
-   "impacto": "alto",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "publicado": "2026-12-13T20:00-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
+    "WIN"
    ],
    "tickers": []
   },
   {
-   "titulo": "Estados terão de fazer ajuste fiscal e rever prioridades em 2027, diz secretária de Fazenda",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estados-terao-de-fazer-ajuste-fiscal-e-rever-prioridades-em-2027-diz-secretaria-de-fazenda.shtml",
-   "publicado": "2026-12-13T12:00-03:00",
+   "titulo": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "publicado": "2026-12-13T19:47-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   }
