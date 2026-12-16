@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T07:44-03:00",
+ "atualizado_em": "2026-12-16T03:28-03:00",
  "fonte": "brapi.dev (atraso de ~30 min)",
  "itens": [
   {
@@ -13,26 +13,26 @@
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 39.55,
-   "var_pct": -0.6,
-   "hora": "2026-12-14T21:00:00.000Z",
-   "mcap": 569181963083.0
+   "preco": 39.04,
+   "var_pct": -1.29,
+   "hora": "2026-12-15T21:00:00.000Z",
+   "mcap": 541909570871.99994
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 55.48,
-   "var_pct": -4.33,
-   "hora": "2026-12-14T21:00:00.000Z",
-   "mcap": 228490668511.0
+   "preco": 55.2,
+   "var_pct": -0.5,
+   "hora": "2026-12-15T21:00:00.000Z",
+   "mcap": 221117421585.0
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 38.34,
-   "var_pct": -1.19,
-   "hora": "2026-12-14T21:00:00.000Z",
-   "mcap": 447626237779.0
+   "preco": 37.61,
+   "var_pct": -1.9,
+   "hora": "2026-12-15T21:00:00.000Z",
+   "mcap": 443918226762.0
   },
   {
    "ticker": "BBDC4",
@@ -91,14 +91,14 @@
    "mcap": 52046933726.0
   }
  ],
- "mapa_em": "2026-12-12T03:29-03:00",
+ "mapa_em": "2026-12-16T03:28-03:00",
  "mapa": [
   {
    "ticker": "PETR4",
    "setor": "Petróleo e gás",
-   "preco": 39.79,
-   "var_pct": -3.94,
-   "mcap": 569181963083.0
+   "preco": 39.04,
+   "var_pct": -1.29,
+   "mcap": 541909570871.99994
   },
   {
    "ticker": "PRIO3",
@@ -131,9 +131,9 @@
   {
    "ticker": "VALE3",
    "setor": "Mineração e siderurgia",
-   "preco": 57.99,
-   "var_pct": 1.15,
-   "mcap": 228490668511.0
+   "preco": 55.2,
+   "var_pct": -0.5,
+   "mcap": 221117421585.0
   },
   {
    "ticker": "GGBR4",
@@ -152,9 +152,9 @@
   {
    "ticker": "ITUB4",
    "setor": "Bancos e financeiro",
-   "preco": 38.8,
-   "var_pct": 0.57,
-   "mcap": 447626237779.0
+   "preco": 37.61,
+   "var_pct": -1.9,
+   "mcap": 443918226762.0
   },
   {
    "ticker": "BBDC4",
@@ -257,9 +257,9 @@
   {
    "ticker": "MGLU3",
    "setor": "Consumo e varejo",
-   "preco": 8.63,
-   "var_pct": 1.53,
-   "mcap": 6593408081.0
+   "preco": 8.81,
+   "var_pct": 3.89,
+   "mcap": 6577893825.0
   },
   {
    "ticker": "ASAI3",
