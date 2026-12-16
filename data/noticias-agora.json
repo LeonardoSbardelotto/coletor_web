@@ -1,8 +1,102 @@
 {
  "mercado": {},
- "hoje": [],
+ "hoje": [
+  {
+   "titulo": "Ibovespa busca fôlego para subir mas pode esbarrar em novo obstáculo nos EUA",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmRPOXBaN21SZlRQb0FVY00wanFob09pVVl5UExKU2NUSEs5anlkQm0zdTNHRy02TmRDWlc2Q2NwR0JzZnZVNHk1eVd2UWRZUm9oMkVxYmJodnRaZ1V5ZEFZYXEwb0FaaEdvcnJPSjNTaFpvOGpRNHBwanl6clhLRzVMQzRqaC01aWpQdjVsbHpNdGJ2cmhGQngwTHNKZWhMVXhYa1MwbGN6MnZBcGZwelR5YTFZb21ZbjdKQ0ZsQnFvU2lzUklUTko3U2V3Yklt0gHWAUFVX3lxTFBaRzNuNmNRTUNxYzFOUEhMWXAwYTBOQ3BfYlhUcThESlA5bDI3TG9sRThLNjRENENXeFVXSEhLRDU3bE9KSGwtVUIzdUpCWGlZQ2ptU1U0dFJNaW1CVnVrdHNLUmd4TGRjSFhlRm9fV3JzNXF5X0l3U1JYcUgxaFE4akxwMXZHRUN3bGNZTEtMcXMzbDYtMU5rVVNucmI2SkFhMVpyTFZEdFpoZnlWd2d3Rko2bkZRNm1pdUE4SHhKenVwMWMzeXFvYjNkRFJTS0NRWGFFTUE?oc=5",
+   "publicado": "2026-12-16T06:09-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Rali de Natal ameaçado? Ibovespa contraria 'tradição' de dezembro e tem cada vez menos tempo para reagir",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ0U1WmV4b2FHaHRwLXVsU2d2YlVUTS1tdWRfR1Q2UWZjR2dlbEdILW1kMXVoWjhjdExvN3gyWmFZRW1wNE5NaTQwWEJ3aDZKVlh2cURWSV9UcFI5QjFmbDdhRklXMURxb1pjekh6bFhzNUIyanpRYndidnUxcnJiM2tMenJ2a3A5cUR5RVhqY1VtNEVMNUNSRUQxRlBHeXBHbzk0eGZxdGgxOU5rb0h6MHB1Yk9Ka1hqdFpFVTgwckxzZkkxZGRsMDFvaHdFV0RQNnhN?oc=5",
+   "publicado": "2026-12-16T07:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Day Trade hoje (16): Ibovespa ameaça alta no ano e mini-índice tem vencimento",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1dfNnJsbnVtbFZaQ0FmM0VJQnRHLVFHcjlsWkNaZ3Rjc0RibWllZjZVeGdJY0hUZ29hMDlweHVvLVBjSHVESTBETWtTU2hDVG5HNHlmYWFldlFyQlpOX2VJR1Raa0tmTkdXRG5SWE5pdDVybWVzSG5sOS0tTmlBQU5JM2NqM2tz0gGOAUFVX3lxTE1oWU5XYmlzQ3VYWGNhbHl0bmNXejk4UFlxbkJwQUhJV1hjcFg4R3UzVzE5cHpZSzFyUlFQb05HdE9NOVlPZTVCNk93am5oOG81WHZJUjVOdWpFZHRYbFdUWTlPR3V4S0hpMUdNVERQU0RrSm1rZDVzOHc1c3ZxM2h5VWUtY1IwbWU1SnlTdXc?oc=5",
+   "publicado": "2026-12-16T07:02-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Minidólar (WDOF27) mantém viés de alta, mas busca definição no curto prazo",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVk1pcmwtTGRWRjEzT1VhWXpvemJ5QkszX3lUcXBSSW0yeVhtbTFyc1ZNOVh1Uk9XU3RRNG5LekVjWjlYdWh1TXVFejFCVkpGOXJiMDMtcnZGWUZaRy0wN0dmekVCbTRDeWhHYzNLeGFZUTVEZmk1eHE4dUdEOXVKcVNQVDI4cFN4RWxJejV30gGTAUFVX3lxTE44RkFEZ0FpMW8xb1EzckhQWGlycy10VUlLamR6NzNxeWwxalhCcEd5ZGoyVWJMUFVwQllnRHNKeWNzWjMxb1YtbU45YlllUThjSjctR0NxQ0ozdkw2cFNad1BIN0hYVmdiLVR5dmVsZ0ZSeFJrTGpGOUYwSWtqNUV0TVJQWFEzMElGWDlzb1lvUW5uYw?oc=5",
+   "publicado": "2026-12-16T07:11-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+   "publicado": "2026-12-16T07:12-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "B3: 2ª prévia do Ibovespa confirma inclusão das ações ON do Itaú e da Movida",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGxiTHFZUHRHLU1MVjk0ZFBtcU4zaGxHN25HM1dFQ1ZqOGkwQlplOFZfRG54WVFFQ19QSG03UndtaEpsTWc3d0UxcEo4VkllcmV0Mng2S0xXb1JBUlhpb0l0NTRYb2tuSXlOYkM2UVl6SU0xVXMzSkt3UG9KOGs2NVNPczIxbUp3S3FfbndILTFnR3RaYlloYlVTVVZrWVVxb19LT01mclV3Z1UyUnRHaWhFMETSAboBQVVfeXFMUG5DWHZ2OUxKeHJGWmhWaEJYUDZja2NQQnVITkRTUklYbmZWUHpQSUxCY1E0NURydDFBc2FHNEV1QzBkcVpoNHhEUFFHVDB3TlZmTjZOcnFfMHNSSExZWHZMdV96blh2OVNTSFBkSlFadXRNdDhnTG1nNkt2RVEyZ2NiUmF3WXZ4VUIwTGltYlNSRmNtbmp3S2xZZHpaSjR6QmRQazdSYm8tSmJLYzZrZmExT19UQlBONXlR?oc=5",
+   "publicado": "2026-12-16T07:41-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "B3SA3",
+    "ITUB4"
+   ]
+  },
+  {
+   "titulo": "Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX1dJLXV0NTBjV3NadHYwQmtZU3JwNl91UFlNeDFORDV6SC11a0xjbHVTU2xYNUFWcmh1TWp5VTBidHQ1VGNIbnNKUThFYTQwM3VHVXhsNThfNzVqQ2ZOS2xtbGU0azA4OWRJOFhfZnV1Z0FieE94QnFnQnQyeU00ek00cXlMelRxY1gyMkRleHJ5MUZhZktpLURyX05TWTdjdV9KMzJvZEZoMGhtUWJ6M2E3REhJWlpzQkt1VHEtTDg5bl9DQUFWWXZzSnVXbTBoQ2RMUWxsTm1BREEzWjRFOHFfalU3NGNBN19Od1Exd2FnX1cx?oc=5",
+   "publicado": "2026-12-16T07:46-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmxTWFpscnBYd2dFcUo2cDZ4cW5zUXU1OFNsRnVYNWRHd1owX0JwLTlxUjE1YVh5Rm9SQ0RiSXQ5cEFPT0VDZGlsd0NYWEdRRnR2QnNwUmpCN2JzMGlCSVBYQ2tDMUV3bzJEdV9xMUo3emdoamptZUlpN0tKaEpLRWszaTYza3dRbW5KVlFfLTRSeVdpRDVQUXp4QzRHUzdrdDhOZGM3VlpNSWR2Nm5Rd083enQtSktiSGZwVE9LN0pvZU9hM3dwSEZETDhfOUdlU2tlN0hOcEtuMG1lQVVRSnB5a9IB8gFBVV95cUxOd3BpWmVVcHJ5WEhpQW00X2d2bUdFV2tfLVJIV09WbW9qTTduOEY2bGZCRnItNHRoWEJyVkh5NF9xb24xSXo1RkRQUVQxUjAzdjJORFFKZkg3dkVYUU9JdXUzS2x4RzRDckRyN0NhRGxwUXlqeHQwUFZzc3ZXV1F5b3FXUHdyT2MzaFAwcVd4Y1AzYVNlTFpib2NEQUw1NWdwcmNBajNGY3otSGxmNk5DQmxETHBscXJNdGhGM1I0bjZmSi05OEV1ekRRdlZTNElnUU9oRHo2ZFVzWDhIUi03NkZORm14ZmZsQm5oWWZ1dm5YZw?oc=5",
+   "publicado": "2026-12-16T08:36-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  }
+ ],
  "enviadas": [],
- "atualizado_em": "2026-12-16T01:19-03:00",
+ "atualizado_em": "2026-12-16T08:49-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -10,21 +104,116 @@
   "CNBC",
   "CNN Brasil",
   "Estadão",
-  "Folha"
+  "Folha",
+  "InfoMoney",
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "B3 [Bolsa de Valores de São Paulo Bovespa BMF] - Tudo Sobre",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeXpEUnctUmw4RENjX2IxR3dxdTZtN3VRZ3FVUXFGZVJMank1MTY4OGtfRFJWbllsclE4Ulp1YTVoWHlFeERIaHk5OGRER09IOWdXUElMcWxGUm5GUlc5cjRLazFJSzdhUU0tTzZ0STlWay11eEZlc0NWZnhRLVd2VWM0bmhSRnFTMzlr?oc=5",
-   "publicado": "2026-12-15T23:42-03:00",
+   "titulo": "Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmxTWFpscnBYd2dFcUo2cDZ4cW5zUXU1OFNsRnVYNWRHd1owX0JwLTlxUjE1YVh5Rm9SQ0RiSXQ5cEFPT0VDZGlsd0NYWEdRRnR2QnNwUmpCN2JzMGlCSVBYQ2tDMUV3bzJEdV9xMUo3emdoamptZUlpN0tKaEpLRWszaTYza3dRbW5KVlFfLTRSeVdpRDVQUXp4QzRHUzdrdDhOZGM3VlpNSWR2Nm5Rd083enQtSktiSGZwVE9LN0pvZU9hM3dwSEZETDhfOUdlU2tlN0hOcEtuMG1lQVVRSnB5a9IB8gFBVV95cUxOd3BpWmVVcHJ5WEhpQW00X2d2bUdFV2tfLVJIV09WbW9qTTduOEY2bGZCRnItNHRoWEJyVkh5NF9xb24xSXo1RkRQUVQxUjAzdjJORFFKZkg3dkVYUU9JdXUzS2x4RzRDckRyN0NhRGxwUXlqeHQwUFZzc3ZXV1F5b3FXUHdyT2MzaFAwcVd4Y1AzYVNlTFpib2NEQUw1NWdwcmNBajNGY3otSGxmNk5DQmxETHBscXJNdGhGM1I0bjZmSi05OEV1ekRRdlZTNElnUU9oRHo2ZFVzWDhIUi03NkZORm14ZmZsQm5oWWZ1dm5YZw?oc=5",
+   "publicado": "2026-12-16T08:36-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX1dJLXV0NTBjV3NadHYwQmtZU3JwNl91UFlNeDFORDV6SC11a0xjbHVTU2xYNUFWcmh1TWp5VTBidHQ1VGNIbnNKUThFYTQwM3VHVXhsNThfNzVqQ2ZOS2xtbGU0azA4OWRJOFhfZnV1Z0FieE94QnFnQnQyeU00ek00cXlMelRxY1gyMkRleHJ5MUZhZktpLURyX05TWTdjdV9KMzJvZEZoMGhtUWJ6M2E3REhJWlpzQkt1VHEtTDg5bl9DQUFWWXZzSnVXbTBoQ2RMUWxsTm1BREEzWjRFOHFfalU3NGNBN19Od1Exd2FnX1cx?oc=5",
+   "publicado": "2026-12-16T07:46-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "B3: 2ª prévia do Ibovespa confirma inclusão das ações ON do Itaú e da Movida",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGxiTHFZUHRHLU1MVjk0ZFBtcU4zaGxHN25HM1dFQ1ZqOGkwQlplOFZfRG54WVFFQ19QSG03UndtaEpsTWc3d0UxcEo4VkllcmV0Mng2S0xXb1JBUlhpb0l0NTRYb2tuSXlOYkM2UVl6SU0xVXMzSkt3UG9KOGs2NVNPczIxbUp3S3FfbndILTFnR3RaYlloYlVTVVZrWVVxb19LT01mclV3Z1UyUnRHaWhFMETSAboBQVVfeXFMUG5DWHZ2OUxKeHJGWmhWaEJYUDZja2NQQnVITkRTUklYbmZWUHpQSUxCY1E0NURydDFBc2FHNEV1QzBkcVpoNHhEUFFHVDB3TlZmTjZOcnFfMHNSSExZWHZMdV96blh2OVNTSFBkSlFadXRNdDhnTG1nNkt2RVEyZ2NiUmF3WXZ4VUIwTGltYlNSRmNtbmp3S2xZZHpaSjR6QmRQazdSYm8tSmJLYzZrZmExT19UQlBONXlR?oc=5",
+   "publicado": "2026-12-16T07:41-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "B3SA3"
+    "B3SA3",
+    "ITUB4"
    ]
+  },
+  {
+   "titulo": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "publicado": "2026-12-16T07:21-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+   "publicado": "2026-12-16T07:12-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Minidólar (WDOF27) mantém viés de alta, mas busca definição no curto prazo",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVk1pcmwtTGRWRjEzT1VhWXpvemJ5QkszX3lUcXBSSW0yeVhtbTFyc1ZNOVh1Uk9XU3RRNG5LekVjWjlYdWh1TXVFejFCVkpGOXJiMDMtcnZGWUZaRy0wN0dmekVCbTRDeWhHYzNLeGFZUTVEZmk1eHE4dUdEOXVKcVNQVDI4cFN4RWxJejV30gGTAUFVX3lxTE44RkFEZ0FpMW8xb1EzckhQWGlycy10VUlLamR6NzNxeWwxalhCcEd5ZGoyVWJMUFVwQllnRHNKeWNzWjMxb1YtbU45YlllUThjSjctR0NxQ0ozdkw2cFNad1BIN0hYVmdiLVR5dmVsZ0ZSeFJrTGpGOUYwSWtqNUV0TVJQWFEzMElGWDlzb1lvUW5uYw?oc=5",
+   "publicado": "2026-12-16T07:11-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Day Trade hoje (16): Ibovespa ameaça alta no ano e mini-índice tem vencimento",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1dfNnJsbnVtbFZaQ0FmM0VJQnRHLVFHcjlsWkNaZ3Rjc0RibWllZjZVeGdJY0hUZ29hMDlweHVvLVBjSHVESTBETWtTU2hDVG5HNHlmYWFldlFyQlpOX2VJR1Raa0tmTkdXRG5SWE5pdDVybWVzSG5sOS0tTmlBQU5JM2NqM2tz0gGOAUFVX3lxTE1oWU5XYmlzQ3VYWGNhbHl0bmNXejk4UFlxbkJwQUhJV1hjcFg4R3UzVzE5cHpZSzFyUlFQb05HdE9NOVlPZTVCNk93am5oOG81WHZJUjVOdWpFZHRYbFdUWTlPR3V4S0hpMUdNVERQU0RrSm1rZDVzOHc1c3ZxM2h5VWUtY1IwbWU1SnlTdXc?oc=5",
+   "publicado": "2026-12-16T07:02-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Rali de Natal ameaçado? Ibovespa contraria 'tradição' de dezembro e tem cada vez menos tempo para reagir",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ0U1WmV4b2FHaHRwLXVsU2d2YlVUTS1tdWRfR1Q2UWZjR2dlbEdILW1kMXVoWjhjdExvN3gyWmFZRW1wNE5NaTQwWEJ3aDZKVlh2cURWSV9UcFI5QjFmbDdhRklXMURxb1pjekh6bFhzNUIyanpRYndidnUxcnJiM2tMenJ2a3A5cUR5RVhqY1VtNEVMNUNSRUQxRlBHeXBHbzk0eGZxdGgxOU5rb0h6MHB1Yk9Ka1hqdFpFVTgwckxzZkkxZGRsMDFvaHdFV0RQNnhN?oc=5",
+   "publicado": "2026-12-16T07:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa busca fôlego para subir mas pode esbarrar em novo obstáculo nos EUA",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmRPOXBaN21SZlRQb0FVY00wanFob09pVVl5UExKU2NUSEs5anlkQm0zdTNHRy02TmRDWlc2Q2NwR0JzZnZVNHk1eVd2UWRZUm9oMkVxYmJodnRaZ1V5ZEFZYXEwb0FaaEdvcnJPSjNTaFpvOGpRNHBwanl6clhLRzVMQzRqaC01aWpQdjVsbHpNdGJ2cmhGQngwTHNKZWhMVXhYa1MwbGN6MnZBcGZwelR5YTFZb21ZbjdKQ0ZsQnFvU2lzUklUTko3U2V3Yklt0gHWAUFVX3lxTFBaRzNuNmNRTUNxYzFOUEhMWXAwYTBOQ3BfYlhUcThESlA5bDI3TG9sRThLNjRENENXeFVXSEhLRDU3bE9KSGwtVUIzdUpCWGlZQ2ptU1U0dFJNaW1CVnVrdHNLUmd4TGRjSFhlRm9fV3JzNXF5X0l3U1JYcUgxaFE4akxwMXZHRUN3bGNZTEtMcXMzbDYtMU5rVVNucmI2SkFhMVpyTFZEdFpoZnlWd2d3Rko2bkZRNm1pdUE4SHhKenVwMWMzeXFvYjNkRFJTS0NRWGFFTUE?oc=5",
+   "publicado": "2026-12-16T06:09-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
   }
  ]
 }
