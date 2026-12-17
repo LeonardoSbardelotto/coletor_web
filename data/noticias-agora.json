@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-17",
-  "atualizado_em": "2026-12-17T12:48-03:00",
+  "atualizado_em": "2026-12-17T16:22-03:00",
   "ibov": {
    "anterior": 163610.0,
    "pontos": [
@@ -127,11 +127,183 @@
     ],
     [
      "12:30",
-     165372.0
+     165405.0
     ],
     [
-     "12:34",
-     165432.0
+     "12:35",
+     165673.0
+    ],
+    [
+     "12:40",
+     165718.0
+    ],
+    [
+     "12:45",
+     165727.0
+    ],
+    [
+     "12:50",
+     165717.0
+    ],
+    [
+     "12:55",
+     165553.0
+    ],
+    [
+     "13:00",
+     165419.0
+    ],
+    [
+     "13:05",
+     165421.0
+    ],
+    [
+     "13:10",
+     165477.0
+    ],
+    [
+     "13:15",
+     165461.0
+    ],
+    [
+     "13:20",
+     165396.0
+    ],
+    [
+     "13:25",
+     165317.0
+    ],
+    [
+     "13:30",
+     165263.0
+    ],
+    [
+     "13:35",
+     165355.0
+    ],
+    [
+     "13:40",
+     165224.0
+    ],
+    [
+     "13:45",
+     165236.0
+    ],
+    [
+     "13:50",
+     165078.0
+    ],
+    [
+     "13:55",
+     165085.0
+    ],
+    [
+     "14:00",
+     165173.0
+    ],
+    [
+     "14:05",
+     165294.0
+    ],
+    [
+     "14:10",
+     165191.0
+    ],
+    [
+     "14:15",
+     165198.0
+    ],
+    [
+     "14:20",
+     165231.0
+    ],
+    [
+     "14:25",
+     165186.0
+    ],
+    [
+     "14:30",
+     165277.0
+    ],
+    [
+     "14:35",
+     165322.0
+    ],
+    [
+     "14:40",
+     165164.0
+    ],
+    [
+     "14:45",
+     165179.0
+    ],
+    [
+     "14:50",
+     165105.0
+    ],
+    [
+     "14:55",
+     165040.0
+    ],
+    [
+     "15:00",
+     164962.0
+    ],
+    [
+     "15:05",
+     165013.0
+    ],
+    [
+     "15:10",
+     165127.0
+    ],
+    [
+     "15:15",
+     165170.0
+    ],
+    [
+     "15:20",
+     165143.0
+    ],
+    [
+     "15:25",
+     165160.0
+    ],
+    [
+     "15:30",
+     165033.0
+    ],
+    [
+     "15:35",
+     165043.0
+    ],
+    [
+     "15:40",
+     164878.0
+    ],
+    [
+     "15:45",
+     165009.0
+    ],
+    [
+     "15:50",
+     165118.0
+    ],
+    [
+     "15:55",
+     165225.0
+    ],
+    [
+     "16:00",
+     165179.0
+    ],
+    [
+     "16:05",
+     165218.0
+    ],
+    [
+     "16:07",
+     165254.0
     ]
    ]
   },
@@ -320,147 +492,189 @@
     ],
     [
      "12:45",
-     5.7101
+     5.7086
     ],
     [
-     "12:49",
+     "12:50",
+     5.7061
+    ],
+    [
+     "12:55",
+     5.7071
+    ],
+    [
+     "13:00",
+     5.7084
+    ],
+    [
+     "13:05",
+     5.714
+    ],
+    [
+     "13:10",
+     5.7128
+    ],
+    [
+     "13:15",
+     5.7121
+    ],
+    [
+     "13:20",
      5.7133
+    ],
+    [
+     "13:25",
+     5.7111
+    ],
+    [
+     "13:30",
+     5.7112
+    ],
+    [
+     "13:35",
+     5.7078
+    ],
+    [
+     "13:40",
+     5.7038
+    ],
+    [
+     "13:45",
+     5.7067
+    ],
+    [
+     "13:50",
+     5.7056
+    ],
+    [
+     "13:55",
+     5.7072
+    ],
+    [
+     "14:00",
+     5.7064
+    ],
+    [
+     "14:05",
+     5.7036
+    ],
+    [
+     "14:10",
+     5.7066
+    ],
+    [
+     "14:15",
+     5.7071
+    ],
+    [
+     "14:20",
+     5.7066
+    ],
+    [
+     "14:25",
+     5.7025
+    ],
+    [
+     "14:30",
+     5.6981
+    ],
+    [
+     "14:35",
+     5.7016
+    ],
+    [
+     "14:40",
+     5.7018
+    ],
+    [
+     "14:45",
+     5.7006
+    ],
+    [
+     "14:50",
+     5.6991
+    ],
+    [
+     "14:55",
+     5.6988
+    ],
+    [
+     "15:00",
+     5.6956
+    ],
+    [
+     "15:05",
+     5.697
+    ],
+    [
+     "15:10",
+     5.6943
+    ],
+    [
+     "15:15",
+     5.6926
+    ],
+    [
+     "15:20",
+     5.6841
+    ],
+    [
+     "15:25",
+     5.6821
+    ],
+    [
+     "15:30",
+     5.6804
+    ],
+    [
+     "15:35",
+     5.6823
+    ],
+    [
+     "15:40",
+     5.6846
+    ],
+    [
+     "15:45",
+     5.6793
+    ],
+    [
+     "15:50",
+     5.6702
+    ],
+    [
+     "15:55",
+     5.6736
+    ],
+    [
+     "16:00",
+     5.6761
+    ],
+    [
+     "16:05",
+     5.6727
+    ],
+    [
+     "16:10",
+     5.6699
+    ],
+    [
+     "16:15",
+     5.6717
+    ],
+    [
+     "16:20",
+     5.6722
+    ],
+    [
+     "16:22",
+     5.6732
     ]
    ]
   },
   "marcadores": [
    {
-    "hora": "09:53",
-    "titulo": "Dólar opera em queda, em linha com exterior; Bolsa avança com ganhos de bancos, Vale e Petrobras",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO"
-    ],
-    "tickers": [
-     "PETR4",
-     "VALE3"
-    ],
-    "ibov30": null,
-    "dolar30": -0.33
-   },
-   {
-    "hora": "10:52",
-    "titulo": "Banco da Inglaterra surpreende mercado e mantém taxa de juros",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1pHRXN2Z2NjeW9HNGRXU0NuMHpTcXhXOFlOR2VsOHhGSW9FTHlVZENQZ2pzZ2poaVZURDctY1lvVkNKTnR4TWs2by1aVnZycFhGRXY3OHh1MGJlN3IteFprZ2hnOEVWbzdJUTZmSUZFQmhueFJveTJXanNYQm9jb2VJaFA3cjhDZERWN0UxSlpaWmdOZmFueTNIWnBiZWN6UUFlcDVycGJVcjB0YkNpTlFNS3ZQUTJzN3hlLQ?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": -0.48,
-    "dolar30": 0.29
-   },
-   {
-    "hora": "11:03",
-    "titulo": "Ibovespa avança em sessão positiva para ativos brasileiros",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0J5aFRuamdkbXlaRC1nOUpjR0FOSERxbV93dWl6TF9PckNGYWc4VHJOTTVyU2pZU1VzVGhsQXZ2SFYxXzIxNXVuUURSSWVKckZEeU1aWHl4blAzYzFBdE5zUEhSWHhvc0x1MzNFb2Q2cjU5bEtCQkxpOHI5TWJEd3prQkJ0enBwZzhjdGEtWi1fbEpPcUpQTFhPR01DWjlROE5SaG9ON0laMXRFdFhrMXVGMlBIbk3SAcYBQVVfeXFMT2V3Vlhva0E0dUE3S1ptMXI1TXA0RHN4ZUVTWFBxaDVvTC1zc3lNVGRuZnN6Nl9xUTFYQmctcEJqVFJqTkxZVEhoQXpVaUZOWlgta3h2aDhQSUlzWWViV0J4Wm5hX05PUDhIQ3NDVF9ZVkYzTTE5Y0U2VnpKU25CUDlITkFjS0ZOQVRQMWlXWmlkbVRQV2pkbVdQV2dqclpUbzVFeXhuQll3TGlLekJFdkRUR0NJX2doakJrOTZ0ZFBybFdJUGJR?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": -0.38,
-    "dolar30": 0.17
-   },
-   {
-    "hora": "11:08",
-    "titulo": "BCE eleva juros novamente em meio a cenário de inflação persistente",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXBLcGZkMFAtNGYycDd2M0k2X3FjVXNJSllEU1hGYmUtRTlGUmY3QkdBMVYzNVVtczFVLUxyR09YVEV3NVhQMDFxcW5BWGk3M3VhaDREd0RHaHlVZGJRS3AwRjFPMlh0bXprX2phV2JCbEc5MEZGdHItLUx0QWZOUl9sZ3otQXRYdGd2ZXVTSEZ5MHJPVk5uTFM0S0dYZjJkaUJKX0pOVUt5WDdUb2pFQW1FQlI2dVEwcHkydGFDWnpaQms4?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": -0.58,
-    "dolar30": 0.01
-   },
-   {
-    "hora": "11:10",
-    "titulo": "Ibovespa sobe pela 2ª sessão seguida e dólar cai: veja o que move os mercados",
-    "fonte": "Exame",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMm1jbFVLUldoNkl2ZGc2TG0zNUU0NVZGN0VEdHVSMWkwc2NMbng0RXk2cUpUc1g4Sm0xQjB5UHdDb1JnaE5KQ3lUdjc4R1ZDWXdaWDN6NklWQWc0bTNuNWF1R3hUaTZlTEpj?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": -0.57,
-    "dolar30": 0.0
-   },
-   {
-    "hora": "11:10",
-    "titulo": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": -0.57,
-    "dolar30": 0.0
-   },
-   {
-    "hora": "11:21",
-    "titulo": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQODJrc2xGVkFkQ3BwYi1IMGU5eTV4M1BCTkN5Qnc4c2lodWd0cEc0ajRhMDB0Z0tRM2NiUU5nNm5sbVc4blZKamlqMWlFUE5ZaklnWUtjc3piRkVpZmhSSmg5RnpqNWpYc3ZCSEJQaXB2Wm5WTlY4UUdyNFVjQTdBSHJwSlA2Q3ZxRURvRHkwUXhxeTYwYXFMaUstVlEzZndHc0VlaDdtVG9jT3BDS1J0TVhnWGluY05MY2c0UTdIV0FzTi13VFhMUHVNbkR4VGpRQjc0Mzl0djNwOUNxRk5neXBuNEU2WkpmY29FWtIB-wFBVV95cUxPckQtNzE1R21xVFRjYjhxTVlwMGo4bG9jV04tTkVNRlhheF9raDd5MTlxSTEyN3NiTHoyTVRtNUVUN1BsU242WmVpMDJ4cVZJQ1VfdGNtdnRHUjZMQ09lMkhRelBsdXBXdFRYQ0I1SVYzcU9ieHl1V2VldEU4aWQ1QjdiSHZndHZjUEZwZWZxdlVwM3IzeFdvb2s3YmVvNlVnbVZKX0hmRkduek1hLUU0X3pCbXluVk1MZV9qZ2hXcFVISW1GYkd0M29hN19CWTczdVI5UG1WYUJ2THluaVlRV3FsNnNLaW5WMUd5b0s5WkpiNno2OUw4TzhNSQ?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.21,
-    "dolar30": -0.17
-   },
-   {
-    "hora": "11:25",
-    "titulo": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
-    "fonte": "Estadão",
-    "url": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.16,
-    "dolar30": -0.11
-   },
-   {
-    "hora": "11:29",
-    "titulo": "Galípolo diz que diretores de fiscalização e política monetária ficam até decisão de Lula sobre nomes do BC",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/galipolo-diz-que-firetores-de-fiscalizacao-e-politica-monetaria-ficam-ate-decisao-de-lula-sobre-nomes-do-bc.shtml",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.37,
-    "dolar30": -0.22
-   },
-   {
-    "hora": "11:32",
+    "hora": "13:27",
     "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "fonte": "CNBC",
     "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
@@ -471,215 +685,75 @@
      "DI"
     ],
     "tickers": [],
-    "ibov30": 0.37,
-    "dolar30": -0.25
+    "ibov30": -0.14,
+    "dolar30": -0.07
    },
    {
-    "hora": "11:34",
-    "titulo": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBzbjlXRzUwT2djc1hJeU1ZaW9xNGVSZHh6R3pUbWpBLVIyQVJ5c1JqeEdQNHZraU9jSC1yWUg1a0IzTFhSVG01dkwxOU0zX1dRaXBkLWxHVUVnd1hHNHNUekxXR0hKV2p2VDJUYThKTmRiQXJaOC1fR0ZGTmpPUmp4T3Q5dlppeG5NaXhUUGhlOHdDQWd1bEJVZWc4MHhfVkVoUlZNbENCajjSAbABQVVfeXFMUFhuS25NTE11UWkxc1l6dEN6NHB2QXJXd3Vmd2ZlY19MM2xiU09IQVpMbjUyY3lXYnNQN0tfaGFPdDJYWTZZSkNQM0RUcU9hck14VlVKelVMSERPXzRBZDNLU0NTQ0FGLXh0TjRraWFjb0s3YjN4UE9Bd0s4SG9DYklLUzNwX0VWdll3T2hXNVJja0ZYejhJV2Q4QW5mTW9SekVHV1dQRnkzMV8zVlcyUTM?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.37,
-    "dolar30": -0.25
-   },
-   {
-    "hora": "11:45",
-    "titulo": "Renda em dólar: Veja como se beneficiar de cenário com juros altos nos EUA",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXZhTWRETTdCNDdWaGhzb244by1HeTM0Y3pzcEZxLTVPaHE2T2Zaa3dqbVJJeS15NUN6UDBFVXltYUpCMnJQN2JGdVg0ZURRN01HNktDLTgwSTZ3WElLV19RMHJMYkdoZ3B0NG9RSlk0T3ZTY09leWd3ZjBlOEx1WDY0aGV5Slp4LVBDLS1TX3NmZ3B2RTVrUTcxM0NEZHo4VnBXZml5WW1hMGV5RF93dkU0QXE?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": 0.56,
-    "dolar30": -0.28
-   },
-   {
-    "hora": "11:52",
-    "titulo": "Uma Selic, duas contas: como planejar negócio e vida financeira, segundo a Requin",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0JVcWJyd29RTXFOaGttbG9OMndzMlhBdDNnUWtqUktlb1o2Mm9QZDRrazJoMTA2Mkd4SGJWcUNGYmNjT19KR2lLNWRZQVFWQ0U0S1oxMkZ3bS1sZFpsZmFjMnBWOHhmRzJvamJLWkVBNS0zc1VGWmt2RFJZZmdzbjJYMWhlbS1mekHSAY8BQVVfeXFMTTVRT3pFdGdrTWM5a1BaWkFITXhDRF9CeTZObWhnZzFuODlqUi05WHpmOFRNSGhRUjVkbjVZbXNZSC1lZTg5RGVSeEgwMWVOSXhtdmZsM3ptVldLaFl0UW1PU1BueTZYdWJVR2RuX0VqdWxqVmNfTUpwTW9EX3RzOHVGREJsYXNDVnhYOHlyeDQ?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.2,
-    "dolar30": -0.21
-   },
-   {
-    "hora": "12:09",
-    "titulo": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.12,
-    "dolar30": -0.22
-   },
-   {
-    "hora": "12:13",
-    "titulo": "Por que o Ibovespa avança mesmo com as perspectivas desanimadoras do Banco Central?",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUZmdERkN2dhcVJxdFIxdEowaUhmeDJ6blN2Zy10Y1dCaHlpMzQzMDhLSHZxcVVHN2Y4cElId2NwMHhzaUV0M3VfSlJwa1BnbnhTTHd6ZmNwWW5HNDZhYkVma0dnT0twNXZYcHBxbkpjV3RGZ245V09vdWpsckR1Mlo4NkVZV2hBcWRCdmdJVnRPdnRGVGQ2eFdCRG0wVk1sVl9YTG5abmd4d2l5UzQ5TmdObE1qZVZkUzg5N3V2ZkV0bjJiZ2FuSzNR0gHPAUFVX3lxTFBCblJicXc4TmVCZ2Z4Z3hvbXEyOHV6enNlUU5lU1dYNEViMW1PNlpKVDR5NU1NYzZnVkpleTNDRy1NRUxOSXBjV1hYZlNIT2RsNWg0SE9ZS2VrUVpLbWZpN1FpM2pYS2k2TXNFb0RkeHZIOXFjbzd1RWpLT3Z1eHRBT2Y0QzBZa1FxT0haWHh2a09OSXN5U3BfbmVZUW10b1RjOVdhaHFkdE1yMFNuWDlqNHduT2lVQ0ZITHdMV0VFNm1JdUJlc2JzS0FSSTRwMA?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": -0.17
-   },
-   {
-    "hora": "12:25",
-    "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
+    "hora": "13:59",
+    "titulo": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
     "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sem-subsidio-a-combustiveis-contas-do-governo-ficariam-no-azul-diz-durigan.shtml",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/aportes-no-vgbl-acima-da-isencao-praticamente-acabaram-diz-bradesco.shtml",
     "impacto": "medio",
     "ativos": [
      "WIN"
     ],
     "tickers": [
-     "AZUL4"
+     "BBDC4"
     ],
-    "ibov30": null,
-    "dolar30": null
+    "ibov30": 0.06,
+    "dolar30": -0.08
+   },
+   {
+    "hora": "15:03",
+    "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": 0.04,
+    "dolar30": -0.27
+   },
+   {
+    "hora": "15:04",
+    "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": 0.04,
+    "dolar30": -0.27
+   },
+   {
+    "hora": "15:07",
+    "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
+    "fonte": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": 0.02,
+    "dolar30": -0.26
    }
   ]
  },
  "hoje": [
   {
-   "titulo": "Dólar opera em queda, em linha com exterior; Bolsa avança com ganhos de bancos, Vale e Petrobras",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml",
-   "publicado": "2026-12-17T09:53-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": [
-    "PETR4",
-    "VALE3"
-   ]
-  },
-  {
-   "titulo": "Banco da Inglaterra surpreende mercado e mantém taxa de juros",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1pHRXN2Z2NjeW9HNGRXU0NuMHpTcXhXOFlOR2VsOHhGSW9FTHlVZENQZ2pzZ2poaVZURDctY1lvVkNKTnR4TWs2by1aVnZycFhGRXY3OHh1MGJlN3IteFprZ2hnOEVWbzdJUTZmSUZFQmhueFJveTJXanNYQm9jb2VJaFA3cjhDZERWN0UxSlpaWmdOZmFueTNIWnBiZWN6UUFlcDVycGJVcjB0YkNpTlFNS3ZQUTJzN3hlLQ?oc=5",
-   "publicado": "2026-12-17T10:52-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa avança em sessão positiva para ativos brasileiros",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0J5aFRuamdkbXlaRC1nOUpjR0FOSERxbV93dWl6TF9PckNGYWc4VHJOTTVyU2pZU1VzVGhsQXZ2SFYxXzIxNXVuUURSSWVKckZEeU1aWHl4blAzYzFBdE5zUEhSWHhvc0x1MzNFb2Q2cjU5bEtCQkxpOHI5TWJEd3prQkJ0enBwZzhjdGEtWi1fbEpPcUpQTFhPR01DWjlROE5SaG9ON0laMXRFdFhrMXVGMlBIbk3SAcYBQVVfeXFMT2V3Vlhva0E0dUE3S1ptMXI1TXA0RHN4ZUVTWFBxaDVvTC1zc3lNVGRuZnN6Nl9xUTFYQmctcEJqVFJqTkxZVEhoQXpVaUZOWlgta3h2aDhQSUlzWWViV0J4Wm5hX05PUDhIQ3NDVF9ZVkYzTTE5Y0U2VnpKU25CUDlITkFjS0ZOQVRQMWlXWmlkbVRQV2pkbVdQV2dqclpUbzVFeXhuQll3TGlLekJFdkRUR0NJX2doakJrOTZ0ZFBybFdJUGJR?oc=5",
-   "publicado": "2026-12-17T11:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BCE eleva juros novamente em meio a cenário de inflação persistente",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXBLcGZkMFAtNGYycDd2M0k2X3FjVXNJSllEU1hGYmUtRTlGUmY3QkdBMVYzNVVtczFVLUxyR09YVEV3NVhQMDFxcW5BWGk3M3VhaDREd0RHaHlVZGJRS3AwRjFPMlh0bXprX2phV2JCbEc5MEZGdHItLUx0QWZOUl9sZ3otQXRYdGd2ZXVTSEZ5MHJPVk5uTFM0S0dYZjJkaUJKX0pOVUt5WDdUb2pFQW1FQlI2dVEwcHkydGFDWnpaQms4?oc=5",
-   "publicado": "2026-12-17T11:08-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa sobe pela 2ª sessão seguida e dólar cai: veja o que move os mercados",
-   "fonte": "Exame",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMm1jbFVLUldoNkl2ZGc2TG0zNUU0NVZGN0VEdHVSMWkwc2NMbng0RXk2cUpUc1g4Sm0xQjB5UHdDb1JnaE5KQ3lUdjc4R1ZDWXdaWDN6NklWQWc0bTNuNWF1R3hUaTZlTEpj?oc=5",
-   "publicado": "2026-12-17T11:10-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml",
-   "publicado": "2026-12-17T11:10-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQODJrc2xGVkFkQ3BwYi1IMGU5eTV4M1BCTkN5Qnc4c2lodWd0cEc0ajRhMDB0Z0tRM2NiUU5nNm5sbVc4blZKamlqMWlFUE5ZaklnWUtjc3piRkVpZmhSSmg5RnpqNWpYc3ZCSEJQaXB2Wm5WTlY4UUdyNFVjQTdBSHJwSlA2Q3ZxRURvRHkwUXhxeTYwYXFMaUstVlEzZndHc0VlaDdtVG9jT3BDS1J0TVhnWGluY05MY2c0UTdIV0FzTi13VFhMUHVNbkR4VGpRQjc0Mzl0djNwOUNxRk5neXBuNEU2WkpmY29FWtIB-wFBVV95cUxPckQtNzE1R21xVFRjYjhxTVlwMGo4bG9jV04tTkVNRlhheF9raDd5MTlxSTEyN3NiTHoyTVRtNUVUN1BsU242WmVpMDJ4cVZJQ1VfdGNtdnRHUjZMQ09lMkhRelBsdXBXdFRYQ0I1SVYzcU9ieHl1V2VldEU4aWQ1QjdiSHZndHZjUEZwZWZxdlVwM3IzeFdvb2s3YmVvNlVnbVZKX0hmRkduek1hLUU0X3pCbXluVk1MZV9qZ2hXcFVISW1GYkd0M29hN19CWTczdVI5UG1WYUJ2THluaVlRV3FsNnNLaW5WMUd5b0s5WkpiNno2OUw4TzhNSQ?oc=5",
-   "publicado": "2026-12-17T11:21-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/",
-   "publicado": "2026-12-17T11:25-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Galípolo diz que diretores de fiscalização e política monetária ficam até decisão de Lula sobre nomes do BC",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/galipolo-diz-que-firetores-de-fiscalizacao-e-politica-monetaria-ficam-ate-decisao-de-lula-sobre-nomes-do-bc.shtml",
-   "publicado": "2026-12-17T11:29-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "publicado": "2026-12-17T11:32-03:00",
+   "publicado": "2026-12-17T13:27-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -689,151 +763,84 @@
    "tickers": []
   },
   {
-   "titulo": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBzbjlXRzUwT2djc1hJeU1ZaW9xNGVSZHh6R3pUbWpBLVIyQVJ5c1JqeEdQNHZraU9jSC1yWUg1a0IzTFhSVG01dkwxOU0zX1dRaXBkLWxHVUVnd1hHNHNUekxXR0hKV2p2VDJUYThKTmRiQXJaOC1fR0ZGTmpPUmp4T3Q5dlppeG5NaXhUUGhlOHdDQWd1bEJVZWc4MHhfVkVoUlZNbENCajjSAbABQVVfeXFMUFhuS25NTE11UWkxc1l6dEN6NHB2QXJXd3Vmd2ZlY19MM2xiU09IQVpMbjUyY3lXYnNQN0tfaGFPdDJYWTZZSkNQM0RUcU9hck14VlVKelVMSERPXzRBZDNLU0NTQ0FGLXh0TjRraWFjb0s3YjN4UE9Bd0s4SG9DYklLUzNwX0VWdll3T2hXNVJja0ZYejhJV2Q4QW5mTW9SekVHV1dQRnkzMV8zVlcyUTM?oc=5",
-   "publicado": "2026-12-17T11:34-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Renda em dólar: Veja como se beneficiar de cenário com juros altos nos EUA",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXZhTWRETTdCNDdWaGhzb244by1HeTM0Y3pzcEZxLTVPaHE2T2Zaa3dqbVJJeS15NUN6UDBFVXltYUpCMnJQN2JGdVg0ZURRN01HNktDLTgwSTZ3WElLV19RMHJMYkdoZ3B0NG9RSlk0T3ZTY09leWd3ZjBlOEx1WDY0aGV5Slp4LVBDLS1TX3NmZ3B2RTVrUTcxM0NEZHo4VnBXZml5WW1hMGV5RF93dkU0QXE?oc=5",
-   "publicado": "2026-12-17T11:45-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Uma Selic, duas contas: como planejar negócio e vida financeira, segundo a Requin",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0JVcWJyd29RTXFOaGttbG9OMndzMlhBdDNnUWtqUktlb1o2Mm9QZDRrazJoMTA2Mkd4SGJWcUNGYmNjT19KR2lLNWRZQVFWQ0U0S1oxMkZ3bS1sZFpsZmFjMnBWOHhmRzJvamJLWkVBNS0zc1VGWmt2RFJZZmdzbjJYMWhlbS1mekHSAY8BQVVfeXFMTTVRT3pFdGdrTWM5a1BaWkFITXhDRF9CeTZObWhnZzFuODlqUi05WHpmOFRNSGhRUjVkbjVZbXNZSC1lZTg5RGVSeEgwMWVOSXhtdmZsM3ptVldLaFl0UW1PU1BueTZYdWJVR2RuX0VqdWxqVmNfTUpwTW9EX3RzOHVGREJsYXNDVnhYOHlyeDQ?oc=5",
-   "publicado": "2026-12-17T11:52-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "publicado": "2026-12-17T12:09-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Por que o Ibovespa avança mesmo com as perspectivas desanimadoras do Banco Central?",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUZmdERkN2dhcVJxdFIxdEowaUhmeDJ6blN2Zy10Y1dCaHlpMzQzMDhLSHZxcVVHN2Y4cElId2NwMHhzaUV0M3VfSlJwa1BnbnhTTHd6ZmNwWW5HNDZhYkVma0dnT0twNXZYcHBxbkpjV3RGZ245V09vdWpsckR1Mlo4NkVZV2hBcWRCdmdJVnRPdnRGVGQ2eFdCRG0wVk1sVl9YTG5abmd4d2l5UzQ5TmdObE1qZVZkUzg5N3V2ZkV0bjJiZ2FuSzNR0gHPAUFVX3lxTFBCblJicXc4TmVCZ2Z4Z3hvbXEyOHV6enNlUU5lU1dYNEViMW1PNlpKVDR5NU1NYzZnVkpleTNDRy1NRUxOSXBjV1hYZlNIT2RsNWg0SE9ZS2VrUVpLbWZpN1FpM2pYS2k2TXNFb0RkeHZIOXFjbzd1RWpLT3Z1eHRBT2Y0QzBZa1FxT0haWHh2a09OSXN5U3BfbmVZUW10b1RjOVdhaHFkdE1yMFNuWDlqNHduT2lVQ0ZITHdMV0VFNm1JdUJlc2JzS0FSSTRwMA?oc=5",
-   "publicado": "2026-12-17T12:13-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
+   "titulo": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sem-subsidio-a-combustiveis-contas-do-governo-ficariam-no-azul-diz-durigan.shtml",
-   "publicado": "2026-12-17T12:25-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/aportes-no-vgbl-acima-da-isencao-praticamente-acabaram-diz-bradesco.shtml",
+   "publicado": "2026-12-17T13:59-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "AZUL4"
+    "BBDC4"
    ]
+  },
+  {
+   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
+   "publicado": "2026-12-17T15:03-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos",
+   "publicado": "2026-12-17T15:04-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
+   "publicado": "2026-12-17T15:07-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-17T12:48-03:00",
+ "atualizado_em": "2026-12-17T16:22-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
-  "Exame",
-  "Folha",
-  "InfoMoney",
-  "Money Times",
-  "Valor"
+  "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sem-subsidio-a-combustiveis-contas-do-governo-ficariam-no-azul-diz-durigan.shtml",
-   "publicado": "2026-12-17T12:25-03:00",
+   "titulo": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+   "publicado": "2026-12-17T16:03-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "AZUL4"
-   ]
-  },
-  {
-   "titulo": "Por que o Ibovespa avança mesmo com as perspectivas desanimadoras do Banco Central?",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUZmdERkN2dhcVJxdFIxdEowaUhmeDJ6blN2Zy10Y1dCaHlpMzQzMDhLSHZxcVVHN2Y4cElId2NwMHhzaUV0M3VfSlJwa1BnbnhTTHd6ZmNwWW5HNDZhYkVma0dnT0twNXZYcHBxbkpjV3RGZ245V09vdWpsckR1Mlo4NkVZV2hBcWRCdmdJVnRPdnRGVGQ2eFdCRG0wVk1sVl9YTG5abmd4d2l5UzQ5TmdObE1qZVZkUzg5N3V2ZkV0bjJiZ2FuSzNR0gHPAUFVX3lxTFBCblJicXc4TmVCZ2Z4Z3hvbXEyOHV6enNlUU5lU1dYNEViMW1PNlpKVDR5NU1NYzZnVkpleTNDRy1NRUxOSXBjV1hYZlNIT2RsNWg0SE9ZS2VrUVpLbWZpN1FpM2pYS2k2TXNFb0RkeHZIOXFjbzd1RWpLT3Z1eHRBT2Y0QzBZa1FxT0haWHh2a09OSXN5U3BfbmVZUW10b1RjOVdhaHFkdE1yMFNuWDlqNHduT2lVQ0ZITHdMV0VFNm1JdUJlc2JzS0FSSTRwMA?oc=5",
-   "publicado": "2026-12-17T12:13-03:00",
-   "impacto": "alto",
-   "ativos": [
     "WIN",
-    "WDO",
-    "DI"
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "publicado": "2026-12-17T12:09-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Uma Selic, duas contas: como planejar negócio e vida financeira, segundo a Requin",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0JVcWJyd29RTXFOaGttbG9OMndzMlhBdDNnUWtqUktlb1o2Mm9QZDRrazJoMTA2Mkd4SGJWcUNGYmNjT19KR2lLNWRZQVFWQ0U0S1oxMkZ3bS1sZFpsZmFjMnBWOHhmRzJvamJLWkVBNS0zc1VGWmt2RFJZZmdzbjJYMWhlbS1mekHSAY8BQVVfeXFMTTVRT3pFdGdrTWM5a1BaWkFITXhDRF9CeTZObWhnZzFuODlqUi05WHpmOFRNSGhRUjVkbjVZbXNZSC1lZTg5RGVSeEgwMWVOSXhtdmZsM3ptVldLaFl0UW1PU1BueTZYdWJVR2RuX0VqdWxqVmNfTUpwTW9EX3RzOHVGREJsYXNDVnhYOHlyeDQ?oc=5",
-   "publicado": "2026-12-17T11:52-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Renda em dólar: Veja como se beneficiar de cenário com juros altos nos EUA",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXZhTWRETTdCNDdWaGhzb244by1HeTM0Y3pzcEZxLTVPaHE2T2Zaa3dqbVJJeS15NUN6UDBFVXltYUpCMnJQN2JGdVg0ZURRN01HNktDLTgwSTZ3WElLV19RMHJMYkdoZ3B0NG9RSlk0T3ZTY09leWd3ZjBlOEx1WDY0aGV5Slp4LVBDLS1TX3NmZ3B2RTVrUTcxM0NEZHo4VnBXZml5WW1hMGV5RF93dkU0QXE?oc=5",
-   "publicado": "2026-12-17T11:45-03:00",
+   "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
+   "publicado": "2026-12-17T15:07-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -841,10 +848,22 @@
    "tickers": []
   },
   {
-   "titulo": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBzbjlXRzUwT2djc1hJeU1ZaW9xNGVSZHh6R3pUbWpBLVIyQVJ5c1JqeEdQNHZraU9jSC1yWUg1a0IzTFhSVG01dkwxOU0zX1dRaXBkLWxHVUVnd1hHNHNUekxXR0hKV2p2VDJUYThKTmRiQXJaOC1fR0ZGTmpPUmp4T3Q5dlppeG5NaXhUUGhlOHdDQWd1bEJVZWc4MHhfVkVoUlZNbENCajjSAbABQVVfeXFMUFhuS25NTE11UWkxc1l6dEN6NHB2QXJXd3Vmd2ZlY19MM2xiU09IQVpMbjUyY3lXYnNQN0tfaGFPdDJYWTZZSkNQM0RUcU9hck14VlVKelVMSERPXzRBZDNLU0NTQ0FGLXh0TjRraWFjb0s3YjN4UE9Bd0s4SG9DYklLUzNwX0VWdll3T2hXNVJja0ZYejhJV2Q4QW5mTW9SekVHV1dQRnkzMV8zVlcyUTM?oc=5",
-   "publicado": "2026-12-17T11:34-03:00",
+   "titulo": "A história do casamento pouco convencional de Warren Buffett e Susie",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/a-historia-do-casamento-pouco-convencional-de-warren-buffett-e-susie.shtml",
+   "publicado": "2026-12-17T15:07-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos",
+   "publicado": "2026-12-17T15:04-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -852,12 +871,38 @@
     "DI"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
+   "publicado": "2026-12-17T15:03-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/aportes-no-vgbl-acima-da-isencao-praticamente-acabaram-diz-bradesco.shtml",
+   "publicado": "2026-12-17T13:59-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BBDC4"
+   ]
   },
   {
    "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "publicado": "2026-12-17T11:32-03:00",
+   "publicado": "2026-12-17T13:27-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -865,118 +910,6 @@
     "DI"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "Galípolo diz que diretores de fiscalização e política monetária ficam até decisão de Lula sobre nomes do BC",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/galipolo-diz-que-firetores-de-fiscalizacao-e-politica-monetaria-ficam-ate-decisao-de-lula-sobre-nomes-do-bc.shtml",
-   "publicado": "2026-12-17T11:29-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/",
-   "publicado": "2026-12-17T11:25-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQODJrc2xGVkFkQ3BwYi1IMGU5eTV4M1BCTkN5Qnc4c2lodWd0cEc0ajRhMDB0Z0tRM2NiUU5nNm5sbVc4blZKamlqMWlFUE5ZaklnWUtjc3piRkVpZmhSSmg5RnpqNWpYc3ZCSEJQaXB2Wm5WTlY4UUdyNFVjQTdBSHJwSlA2Q3ZxRURvRHkwUXhxeTYwYXFMaUstVlEzZndHc0VlaDdtVG9jT3BDS1J0TVhnWGluY05MY2c0UTdIV0FzTi13VFhMUHVNbkR4VGpRQjc0Mzl0djNwOUNxRk5neXBuNEU2WkpmY29FWtIB-wFBVV95cUxPckQtNzE1R21xVFRjYjhxTVlwMGo4bG9jV04tTkVNRlhheF9raDd5MTlxSTEyN3NiTHoyTVRtNUVUN1BsU242WmVpMDJ4cVZJQ1VfdGNtdnRHUjZMQ09lMkhRelBsdXBXdFRYQ0I1SVYzcU9ieHl1V2VldEU4aWQ1QjdiSHZndHZjUEZwZWZxdlVwM3IzeFdvb2s3YmVvNlVnbVZKX0hmRkduek1hLUU0X3pCbXluVk1MZV9qZ2hXcFVISW1GYkd0M29hN19CWTczdVI5UG1WYUJ2THluaVlRV3FsNnNLaW5WMUd5b0s5WkpiNno2OUw4TzhNSQ?oc=5",
-   "publicado": "2026-12-17T11:21-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa sobe pela 2ª sessão seguida e dólar cai: veja o que move os mercados",
-   "fonte": "Exame",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMm1jbFVLUldoNkl2ZGc2TG0zNUU0NVZGN0VEdHVSMWkwc2NMbng0RXk2cUpUc1g4Sm0xQjB5UHdDb1JnaE5KQ3lUdjc4R1ZDWXdaWDN6NklWQWc0bTNuNWF1R3hUaTZlTEpj?oc=5",
-   "publicado": "2026-12-17T11:10-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml",
-   "publicado": "2026-12-17T11:10-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BCE eleva juros novamente em meio a cenário de inflação persistente",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXBLcGZkMFAtNGYycDd2M0k2X3FjVXNJSllEU1hGYmUtRTlGUmY3QkdBMVYzNVVtczFVLUxyR09YVEV3NVhQMDFxcW5BWGk3M3VhaDREd0RHaHlVZGJRS3AwRjFPMlh0bXprX2phV2JCbEc5MEZGdHItLUx0QWZOUl9sZ3otQXRYdGd2ZXVTSEZ5MHJPVk5uTFM0S0dYZjJkaUJKX0pOVUt5WDdUb2pFQW1FQlI2dVEwcHkydGFDWnpaQms4?oc=5",
-   "publicado": "2026-12-17T11:08-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa avança em sessão positiva para ativos brasileiros",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0J5aFRuamdkbXlaRC1nOUpjR0FOSERxbV93dWl6TF9PckNGYWc4VHJOTTVyU2pZU1VzVGhsQXZ2SFYxXzIxNXVuUURSSWVKckZEeU1aWHl4blAzYzFBdE5zUEhSWHhvc0x1MzNFb2Q2cjU5bEtCQkxpOHI5TWJEd3prQkJ0enBwZzhjdGEtWi1fbEpPcUpQTFhPR01DWjlROE5SaG9ON0laMXRFdFhrMXVGMlBIbk3SAcYBQVVfeXFMT2V3Vlhva0E0dUE3S1ptMXI1TXA0RHN4ZUVTWFBxaDVvTC1zc3lNVGRuZnN6Nl9xUTFYQmctcEJqVFJqTkxZVEhoQXpVaUZOWlgta3h2aDhQSUlzWWViV0J4Wm5hX05PUDhIQ3NDVF9ZVkYzTTE5Y0U2VnpKU25CUDlITkFjS0ZOQVRQMWlXWmlkbVRQV2pkbVdQV2dqclpUbzVFeXhuQll3TGlLekJFdkRUR0NJX2doakJrOTZ0ZFBybFdJUGJR?oc=5",
-   "publicado": "2026-12-17T11:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Banco da Inglaterra surpreende mercado e mantém taxa de juros",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1pHRXN2Z2NjeW9HNGRXU0NuMHpTcXhXOFlOR2VsOHhGSW9FTHlVZENQZ2pzZ2poaVZURDctY1lvVkNKTnR4TWs2by1aVnZycFhGRXY3OHh1MGJlN3IteFprZ2hnOEVWbzdJUTZmSUZFQmhueFJveTJXanNYQm9jb2VJaFA3cjhDZERWN0UxSlpaWmdOZmFueTNIWnBiZWN6UUFlcDVycGJVcjB0YkNpTlFNS3ZQUTJzN3hlLQ?oc=5",
-   "publicado": "2026-12-17T10:52-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar opera em queda, em linha com exterior; Bolsa avança com ganhos de bancos, Vale e Petrobras",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml",
-   "publicado": "2026-12-17T09:53-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": [
-    "PETR4",
-    "VALE3"
-   ]
   }
  ]
 }
