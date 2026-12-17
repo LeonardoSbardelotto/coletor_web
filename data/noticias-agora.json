@@ -2,19 +2,6 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Argentina confirma recessão técnica após PIB cair 1,6% no terceiro trimestre",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/argentina-confirma-recessao-tecnica-apos-pib-cair-16-no-terceiro-trimestre-npr/",
-   "publicado": "2026-12-16T19:07-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
    "fonte": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
@@ -22,6 +9,18 @@
    "impacto": "medio",
    "ativos": [
     "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa quebra sequência de baixas e sobe com impulso de bancos e petróleo; dólar vai a R$ 5,77",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
+   "publicado": "2026-12-16T20:00-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   },
@@ -72,13 +71,14 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-16T22:05-03:00",
+ "atualizado_em": "2026-12-16T22:33-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
+  "Exame",
   "Folha"
  ],
  "noticias": [
@@ -140,6 +140,18 @@
    "tickers": []
   },
   {
+   "titulo": "Ibovespa quebra sequência de baixas e sobe com impulso de bancos e petróleo; dólar vai a R$ 5,77",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yb01ndTBNMm9VSjN1bFVPR05OWlRlMXJvWUVDQWRoQmdKX3ZmcWJYR1ZURGhKMDEzZjFYWV9yQ3JnbzJVc3Zsc3o2Q244aDViY0RFZHhzQm9lTkhuX2ZuZmdTR3BHZ1BHNjZN?oc=5",
+   "publicado": "2026-12-16T20:00-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
    "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
    "fonte": "Agência Brasil",
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
@@ -147,19 +159,6 @@
    "impacto": "medio",
    "ativos": [
     "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Argentina confirma recessão técnica após PIB cair 1,6% no terceiro trimestre",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/argentina-confirma-recessao-tecnica-apos-pib-cair-16-no-terceiro-trimestre-npr/",
-   "publicado": "2026-12-16T19:07-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
    ],
    "tickers": []
   }
