@@ -1,1061 +1,48 @@
 {
- "mercado": {
-  "data": "2026-12-17",
-  "atualizado_em": "2026-12-17T17:33-03:00",
-  "ibov": {
-   "anterior": 163610.0,
-   "pontos": [
-    [
-     "10:00",
-     164356.0
-    ],
-    [
-     "10:05",
-     165125.0
-    ],
-    [
-     "10:10",
-     165292.0
-    ],
-    [
-     "10:15",
-     165314.0
-    ],
-    [
-     "10:20",
-     165393.0
-    ],
-    [
-     "10:25",
-     165387.0
-    ],
-    [
-     "10:30",
-     165543.0
-    ],
-    [
-     "10:35",
-     165439.0
-    ],
-    [
-     "10:40",
-     165225.0
-    ],
-    [
-     "10:45",
-     165117.0
-    ],
-    [
-     "10:50",
-     165425.0
-    ],
-    [
-     "10:55",
-     165317.0
-    ],
-    [
-     "11:00",
-     165120.0
-    ],
-    [
-     "11:05",
-     165287.0
-    ],
-    [
-     "11:10",
-     165269.0
-    ],
-    [
-     "11:15",
-     164934.0
-    ],
-    [
-     "11:20",
-     164626.0
-    ],
-    [
-     "11:25",
-     164719.0
-    ],
-    [
-     "11:30",
-     164492.0
-    ],
-    [
-     "11:35",
-     164328.0
-    ],
-    [
-     "11:40",
-     164308.0
-    ],
-    [
-     "11:45",
-     164678.0
-    ],
-    [
-     "11:50",
-     164975.0
-    ],
-    [
-     "11:55",
-     165324.0
-    ],
-    [
-     "12:00",
-     165094.0
-    ],
-    [
-     "12:05",
-     165233.0
-    ],
-    [
-     "12:10",
-     165593.0
-    ],
-    [
-     "12:15",
-     165355.0
-    ],
-    [
-     "12:20",
-     165307.0
-    ],
-    [
-     "12:25",
-     165207.0
-    ],
-    [
-     "12:30",
-     165405.0
-    ],
-    [
-     "12:35",
-     165673.0
-    ],
-    [
-     "12:40",
-     165718.0
-    ],
-    [
-     "12:45",
-     165727.0
-    ],
-    [
-     "12:50",
-     165717.0
-    ],
-    [
-     "12:55",
-     165553.0
-    ],
-    [
-     "13:00",
-     165419.0
-    ],
-    [
-     "13:05",
-     165421.0
-    ],
-    [
-     "13:10",
-     165477.0
-    ],
-    [
-     "13:15",
-     165461.0
-    ],
-    [
-     "13:20",
-     165396.0
-    ],
-    [
-     "13:25",
-     165317.0
-    ],
-    [
-     "13:30",
-     165263.0
-    ],
-    [
-     "13:35",
-     165355.0
-    ],
-    [
-     "13:40",
-     165224.0
-    ],
-    [
-     "13:45",
-     165236.0
-    ],
-    [
-     "13:50",
-     165078.0
-    ],
-    [
-     "13:55",
-     165085.0
-    ],
-    [
-     "14:00",
-     165173.0
-    ],
-    [
-     "14:05",
-     165294.0
-    ],
-    [
-     "14:10",
-     165191.0
-    ],
-    [
-     "14:15",
-     165198.0
-    ],
-    [
-     "14:20",
-     165231.0
-    ],
-    [
-     "14:25",
-     165186.0
-    ],
-    [
-     "14:30",
-     165277.0
-    ],
-    [
-     "14:35",
-     165322.0
-    ],
-    [
-     "14:40",
-     165164.0
-    ],
-    [
-     "14:45",
-     165179.0
-    ],
-    [
-     "14:50",
-     165105.0
-    ],
-    [
-     "14:55",
-     165040.0
-    ],
-    [
-     "15:00",
-     164962.0
-    ],
-    [
-     "15:05",
-     165013.0
-    ],
-    [
-     "15:10",
-     165127.0
-    ],
-    [
-     "15:15",
-     165170.0
-    ],
-    [
-     "15:20",
-     165143.0
-    ],
-    [
-     "15:25",
-     165160.0
-    ],
-    [
-     "15:30",
-     165033.0
-    ],
-    [
-     "15:35",
-     165043.0
-    ],
-    [
-     "15:40",
-     164878.0
-    ],
-    [
-     "15:45",
-     165009.0
-    ],
-    [
-     "15:50",
-     165118.0
-    ],
-    [
-     "15:55",
-     165225.0
-    ],
-    [
-     "16:00",
-     165179.0
-    ],
-    [
-     "16:05",
-     165282.0
-    ],
-    [
-     "16:10",
-     165307.0
-    ],
-    [
-     "16:15",
-     165266.0
-    ],
-    [
-     "16:20",
-     165253.0
-    ],
-    [
-     "16:25",
-     165161.0
-    ],
-    [
-     "16:30",
-     165117.0
-    ],
-    [
-     "16:35",
-     165205.0
-    ],
-    [
-     "16:40",
-     165221.0
-    ],
-    [
-     "16:45",
-     165217.0
-    ],
-    [
-     "16:50",
-     165229.0
-    ],
-    [
-     "16:55",
-     165257.0
-    ],
-    [
-     "17:00",
-     165339.0
-    ]
-   ]
-  },
-  "dolar": {
-   "anterior": 5.7613,
-   "pontos": [
-    [
-     "09:00",
-     5.7286
-    ],
-    [
-     "09:05",
-     5.7244
-    ],
-    [
-     "09:10",
-     5.7218
-    ],
-    [
-     "09:15",
-     5.7191
-    ],
-    [
-     "09:20",
-     5.7221
-    ],
-    [
-     "09:25",
-     5.7205
-    ],
-    [
-     "09:30",
-     5.7216
-    ],
-    [
-     "09:35",
-     5.731
-    ],
-    [
-     "09:40",
-     5.7314
-    ],
-    [
-     "09:45",
-     5.7341
-    ],
-    [
-     "09:50",
-     5.7356
-    ],
-    [
-     "09:55",
-     5.7263
-    ],
-    [
-     "10:00",
-     5.7185
-    ],
-    [
-     "10:05",
-     5.7196
-    ],
-    [
-     "10:10",
-     5.7236
-    ],
-    [
-     "10:15",
-     5.7195
-    ],
-    [
-     "10:20",
-     5.7165
-    ],
-    [
-     "10:25",
-     5.7165
-    ],
-    [
-     "10:30",
-     5.719
-    ],
-    [
-     "10:35",
-     5.7233
-    ],
-    [
-     "10:40",
-     5.73
-    ],
-    [
-     "10:45",
-     5.7363
-    ],
-    [
-     "10:50",
-     5.731
-    ],
-    [
-     "10:55",
-     5.7352
-    ],
-    [
-     "11:00",
-     5.7313
-    ],
-    [
-     "11:05",
-     5.7376
-    ],
-    [
-     "11:10",
-     5.7383
-    ],
-    [
-     "11:15",
-     5.7377
-    ],
-    [
-     "11:20",
-     5.7478
-    ],
-    [
-     "11:25",
-     5.7443
-    ],
-    [
-     "11:30",
-     5.7412
-    ],
-    [
-     "11:35",
-     5.7384
-    ],
-    [
-     "11:40",
-     5.7416
-    ],
-    [
-     "11:45",
-     5.7359
-    ],
-    [
-     "11:50",
-     5.7381
-    ],
-    [
-     "11:55",
-     5.7316
-    ],
-    [
-     "12:00",
-     5.7269
-    ],
-    [
-     "12:05",
-     5.7253
-    ],
-    [
-     "12:10",
-     5.7199
-    ],
-    [
-     "12:15",
-     5.7248
-    ],
-    [
-     "12:20",
-     5.7263
-    ],
-    [
-     "12:25",
-     5.7241
-    ],
-    [
-     "12:30",
-     5.7161
-    ],
-    [
-     "12:35",
-     5.7129
-    ],
-    [
-     "12:40",
-     5.7099
-    ],
-    [
-     "12:45",
-     5.7086
-    ],
-    [
-     "12:50",
-     5.7061
-    ],
-    [
-     "12:55",
-     5.7071
-    ],
-    [
-     "13:00",
-     5.7084
-    ],
-    [
-     "13:05",
-     5.714
-    ],
-    [
-     "13:10",
-     5.7128
-    ],
-    [
-     "13:15",
-     5.7121
-    ],
-    [
-     "13:20",
-     5.7133
-    ],
-    [
-     "13:25",
-     5.7111
-    ],
-    [
-     "13:30",
-     5.7112
-    ],
-    [
-     "13:35",
-     5.7078
-    ],
-    [
-     "13:40",
-     5.7038
-    ],
-    [
-     "13:45",
-     5.7067
-    ],
-    [
-     "13:50",
-     5.7056
-    ],
-    [
-     "13:55",
-     5.7072
-    ],
-    [
-     "14:00",
-     5.7064
-    ],
-    [
-     "14:05",
-     5.7036
-    ],
-    [
-     "14:10",
-     5.7066
-    ],
-    [
-     "14:15",
-     5.7071
-    ],
-    [
-     "14:20",
-     5.7066
-    ],
-    [
-     "14:25",
-     5.7025
-    ],
-    [
-     "14:30",
-     5.6981
-    ],
-    [
-     "14:35",
-     5.7016
-    ],
-    [
-     "14:40",
-     5.7018
-    ],
-    [
-     "14:45",
-     5.7006
-    ],
-    [
-     "14:50",
-     5.6991
-    ],
-    [
-     "14:55",
-     5.6988
-    ],
-    [
-     "15:00",
-     5.6956
-    ],
-    [
-     "15:05",
-     5.697
-    ],
-    [
-     "15:10",
-     5.6943
-    ],
-    [
-     "15:15",
-     5.6926
-    ],
-    [
-     "15:20",
-     5.6841
-    ],
-    [
-     "15:25",
-     5.6821
-    ],
-    [
-     "15:30",
-     5.6804
-    ],
-    [
-     "15:35",
-     5.6823
-    ],
-    [
-     "15:40",
-     5.6846
-    ],
-    [
-     "15:45",
-     5.6793
-    ],
-    [
-     "15:50",
-     5.6702
-    ],
-    [
-     "15:55",
-     5.6736
-    ],
-    [
-     "16:00",
-     5.6761
-    ],
-    [
-     "16:05",
-     5.6727
-    ],
-    [
-     "16:10",
-     5.6699
-    ],
-    [
-     "16:15",
-     5.6717
-    ],
-    [
-     "16:20",
-     5.6719
-    ],
-    [
-     "16:25",
-     5.6742
-    ],
-    [
-     "16:30",
-     5.6712
-    ],
-    [
-     "16:35",
-     5.6733
-    ],
-    [
-     "16:40",
-     5.6717
-    ],
-    [
-     "16:45",
-     5.6735
-    ],
-    [
-     "16:50",
-     5.6729
-    ],
-    [
-     "16:55",
-     5.6744
-    ],
-    [
-     "17:00",
-     5.6733
-    ],
-    [
-     "17:05",
-     5.6767
-    ],
-    [
-     "17:10",
-     5.6733
-    ],
-    [
-     "17:15",
-     5.6753
-    ],
-    [
-     "17:20",
-     5.6727
-    ],
-    [
-     "17:25",
-     5.6742
-    ],
-    [
-     "17:30",
-     5.6731
-    ],
-    [
-     "17:34",
-     5.6736
-    ]
-   ]
-  },
-  "marcadores": [
-   {
-    "hora": "15:03",
-    "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.04,
-    "dolar30": -0.27
-   },
-   {
-    "hora": "15:04",
-    "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
-    "fonte": "Agência Brasil",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.04,
-    "dolar30": -0.27
-   },
-   {
-    "hora": "15:05",
-    "titulo": "Ibovespa sobe mais de 1% com blue chips e humor positivo em NY; dólar cai a R$ 5,72",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcW9QQVVFLVZuRThwV2h3ZzNVY01uUjhtODZZaENYZUFadEJnRmZLX25TODZFU09NMFMwSVVJRzdTUVpmWGkwLW9oZW42SUNJeTZlaFFxNGhYYjk5N1hFcXVVbUNpWkZhcUtWRlBaSXg2bGFaRjZ3aEtnTGlrT1lRaXFqaEY4eDVYX3k3WWM3ck5Ccnl6UjV3M1JOTDRIQmxHeVlNTXNvY0lFZmVGN19hZzNfVUVPQ3pybFdidE81TWU2NGdES253TFpkLWlsY2xfdVBR0gHYAUFVX3lxTE5PZnBGcHRmcGdkWnloaXhnUVpvZll1aXgyTG1rQTlrS0hodUZGV2dxeXJBQXd6ZjBPYktlNGFkOUVSM2YxNU9yMkV0bE9GVWMyYVBINnBrTHI0S2s0RmhUVFBpb2pOVFh0VHU3UTVmVHJac0ZXZVREdTJodlVuMlNzNjBCSW8xLXQ1RklnUGNmVktiQTV3anBOdG93Y0h6Ti05ZUNScmlzOWZHRk10ZmxTRXAwTk1zbHlzYkV2X25OQjd5M0xrMmNjdUU4SS1FMXpEeGdaZVJ4SA?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": 0.01,
-    "dolar30": -0.29
-   },
-   {
-    "hora": "15:07",
-    "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
-    "fonte": "Agência Brasil",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": 0.02,
-    "dolar30": -0.26
-   },
-   {
-    "hora": "15:15",
-    "titulo": "Bolsa sobe com blue chips e política monetária no radar; dólar recua",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnllbmZwN0t1cFpsVVpkOGxMOVpHS0RzdDdKY1BvNU56XzlTMERqYjNtM21hLVd0TFZHdGlncVdqR1Z3VEluWTNfbFVPRFdkZkU5RWhacjZpNmphbzNqTjNZSldwNEkwRVQ2UEhabjQ0R01kVEp4eWU4V3AzdWoxaHFPdXA5cmRCeGJpY2ZNUkY5cUt3eEc2YjFLdmRrRnJaLXB5Tldn?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": -0.18,
-    "dolar30": -0.14
-   },
-   {
-    "hora": "16:05",
-    "titulo": "Ouro recupera parte das perdas da véspera com preços descontados e recuo do dólar",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcWxXUTZPQXpXVUlNRG11cHFKczhQM25HdHVZb2FkWkJ1eDlXXzlSTFpibTE1aGMycDR1TXAwaS1KVEl0bkJrbUhvakJWZ3JZWjgwSUo4SWhrVjNXbWx4akhfelhlbXJ0SDdqOGR4Mi1wQmFrUWdIQ210ZmRFSnh2Z2Y5NE85YVZGTXV2S0xVX0NiT1hnQmFxUE9GREZ6Q2MyTmxyZ2JyQkRqZEJBY3BlQWpxb084ZVNFU3hURkM4MzZwanFCX0ZtTmpKeHhvOV9WMEVnZjNn0gHkAUFVX3lxTE1xS2pWblVGOHFYdjhYRV9qSlVGVDdudkdUNkR3NXQ2aTQ0dUhsRkhnODFMSUpMa3U2TERZVm0tTGN1cnluTHV3cG15Tl9SbWRvTkVTS0pIbjFJajhpbTBZNTI3djA0ZFdpdWFMMU5QV2dBcS1yRTY4eHJCM1dBa0NTSnBhYW1Ha2pJTm9USUxhck9QeFc4bmZaQ052R1JfWVhISkhCLVRaNHBUc2x5VFhBZExIRE5ZR2ExWXd2TzNySl8yZ0Y4YmZGUEtjMmM1aUJXME9iQkZVdkJaZjhHNDN1WXJidQ?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": -0.1,
-    "dolar30": -0.03
-   },
-   {
-    "hora": "16:12",
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1%",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmFKTEpPOFdvRklSQ1cxS2g5dTRtaFV4U0xxWTIwTGtvMC1hRmpZTFE5clpRYlpqelVZZzZ3MUliWGNFLWFkNl9qV1V5Vkpxa0NYRGtCd25hZkpSeUlsaDFaTmVKOXl6SGZzYXBEaVVkY0lYeEZzRVVLOVgtSDA4WnpFOTRJYjF6VWUxR191RQ?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "PETR4",
-     "VALE3"
-    ],
-    "ibov30": -0.05,
-    "dolar30": 0.03
-   },
-   {
-    "hora": "16:22",
-    "titulo": "Ouro fecha em alta com dólar mais fraco apesar das incertezas sobre Fed",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0h0bVRaZTAzcE5wSjZyVi1kZEtfVVRkZlluM2xwbFNjTDJySVNrZksyNm4tRnRZeUpoZ3ZGd3hydkFTajlEV05mSzFDQXFkendFdVpXSWxRdlF0bGN2cDdjX0pVUzkzem1zdkRPNFF1TzJZdy1WanM5SDQ2cFp3VHRTWnFhZnNTWHZPODlLbDdtVHZRYXoyQ3dIb3dRdEd1ZHN2TXVELUNkYjREUGxn0gG0AUFVX3lxTE52endFMGF6NU5nUUFSRERTT2lIV3QwdEVkOHNRSmhZSkk0NkpQdjBHbjBOTjZpWklqQzFIak53SVR2bzQ0ajVOOUFvU0l2eWY0dTJ0OFljM3BtOG1JTjRCRlZZMGg3Ql9nMVhtR21LMFUyU3REalUwV01QZzdCczB0VW5zM0NTOGJzcnd3YmVtbFlYcFRZRVlZZHh0enZsYS14UEw4WXBoZ3l4ay1lSzVEbUwzdg?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": -0.01,
-    "dolar30": 0.02
-   },
-   {
-    "hora": "16:35",
-    "titulo": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXI5Y2hkeXUzYU5JSnN0YThnbVZ6OGJzVXRvZm45VHc4Z2h0emE3cFFUSndzZFhwNER3dEFFS2t4OGlPMjJ5WEdZOThaNUt2MjhsUWhfMXd5OUhHWHBRY1NORUwxVGp6NmFHc2NIdlUyQXNYa0NFR1NFZHpycEdLYzBwcHRfSE5NcE50bk9JUDZBLTFwQi1EZFZpVG9UZWk1Um5RcjJXNlJvUdIBrwFBVV95cUxOSE94ZS1YZ0NYMGlxam93RHhPQVdvVXNVWGllVlhocVNVYVpfZFVuY3NZdjJuTS1qb2dmREozNlNfT2lqQVozVVd2NmtBNFptbWswR1d2UDNEQzQ0eUNNVkZJQ3lVeHk1NVRIcEdWZll4aWhEWGo2cmtDbWRzWmN2bm82dlFRMzA3UXZVSVlFOUs1Ynk3amk0WEFHTVFMUXc2eWxaTmdCVUtJalc3cnVr?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": 0.08,
-    "dolar30": 0.0
-   },
-   {
-    "hora": "16:40",
-    "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": 0.09
-   },
-   {
-    "hora": "16:50",
-    "titulo": "Galípolo critica debate econômico 'infantil' nas redes e diz que quem aponta problemas vira adversário",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/galipolo-critica-debate-economico-infantil-nas-redes-e-diz-que-quem-aponta-problemas-vira-adversario.shtml",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": 0.04
-   },
-   {
-    "hora": "17:13",
-    "titulo": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2xMTHA3Q0tuRS1IYm12aEE5a0NsYWVpcHZnTmgxODJ1eHZrTjRWcmdQREpNTWpUcEZ2ZHJHa2VOYm8yMXFuMDVZVk9WQksybUxWbHBkcnpWeldFVF95WHlocVIzQUM1emNadmNhYkw5RWhPaGtuQkpZVXRYRHVCMms1cGRUcllfVjNFNzNOQVltZG15R3pzeHRqTjd3OHRLWFBsRmIxVWNtc0pGMFY00gG0AUFVX3lxTE5vd2EtdmZ6Wk1aYl9Qb2pFcHh4YkY1aWpQYU9idTI2WnFDSFNTWXZJRnZUWTNnRWRTSkpOZG5JYnFJcThteW50aGp6UF85S2ZnZUJvcDZ3MTR3UFVhT3FBdjF1TlZjSFN2X2IxdnNwbzhPMER3a05jd0ZjZnAyUlR1c0Z0cFo2bm5wSDVYTkpjX3RtNTZ6alhCLWEtNGZEc2FMeEU5UFJvNmk2OW8tZHhSMUJDQw?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": null
-   },
-   {
-    "hora": "17:14",
-    "titulo": "Dólar à vista tem queda forte com exterior favorável e suporte de ‘panda bonds’",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQTJBZWFDY01IVHhsODVwam5XMXVlcFdYUFg2eVU4WGtyWmhVVlZ1eEE4VEEwRmhHYl90dU9GcnJBbDRtSVdFcExqMGdYMnZrb1A3MDR5eVlCR3RvZDM3OTRuYkJxSjY1X192ZEw0bmtiNXNKdDFPcG1OUm9SLVQ0cEdPTy1yeFhRc1lWbDJDNG9ldkY3UUJIcWhZdjNaVXh1ZFJ4MWJGcTR1cTNoUzZMTFAyZmtQR3pPWGxtVnFZdDl5bDZOUWFVcGpxRWlhUE9x0gHfAUFVX3lxTFBGSnJYeTNES1ExQlFHR0JCUnNzcWltRWoyQkhQUXlqWWR5ajdmY0pjb3VLNGZmc21OdEtRcm96bkZFc09Xa2EtcHM0UVdSUWVwYzRKWGRyWFBfdTh2S18wX0VzRTBXVXNjT3Z3XzN2VHd3REdod244M2VvTjZqbEFySWpmSFh0X3l6ZTF2RllLM0loeU5qTzdKaXRLSl9qRG43ZUJNcEJtMGd2T0E0N016bnllNnl0OXVmSk95NzJSZHB0cVRSYTN3NGNBNFdXNFJxM3l0MEdUNTlWV2pRLTA?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": null
-   }
-  ]
- },
+ "mercado": {},
  "hoje": [
   {
-   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+   "titulo": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
-   "publicado": "2026-12-17T15:03-03:00",
-   "impacto": "alto",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-mantem-aumento-de-teto-do-simples-cria-contribuicao-sobre-meis-mas-nao-estima-impacto-fiscal.shtml",
+   "publicado": "2026-12-17T18:11-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos",
-   "publicado": "2026-12-17T15:04-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa sobe mais de 1% com blue chips e humor positivo em NY; dólar cai a R$ 5,72",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcW9QQVVFLVZuRThwV2h3ZzNVY01uUjhtODZZaENYZUFadEJnRmZLX25TODZFU09NMFMwSVVJRzdTUVpmWGkwLW9oZW42SUNJeTZlaFFxNGhYYjk5N1hFcXVVbUNpWkZhcUtWRlBaSXg2bGFaRjZ3aEtnTGlrT1lRaXFqaEY4eDVYX3k3WWM3ck5Ccnl6UjV3M1JOTDRIQmxHeVlNTXNvY0lFZmVGN19hZzNfVUVPQ3pybFdidE81TWU2NGdES253TFpkLWlsY2xfdVBR0gHYAUFVX3lxTE5PZnBGcHRmcGdkWnloaXhnUVpvZll1aXgyTG1rQTlrS0hodUZGV2dxeXJBQXd6ZjBPYktlNGFkOUVSM2YxNU9yMkV0bE9GVWMyYVBINnBrTHI0S2s0RmhUVFBpb2pOVFh0VHU3UTVmVHJac0ZXZVREdTJodlVuMlNzNjBCSW8xLXQ1RklnUGNmVktiQTV3anBOdG93Y0h6Ti05ZUNScmlzOWZHRk10ZmxTRXAwTk1zbHlzYkV2X25OQjd5M0xrMmNjdUU4SS1FMXpEeGdaZVJ4SA?oc=5",
-   "publicado": "2026-12-17T15:05-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
-   "publicado": "2026-12-17T15:07-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Bolsa sobe com blue chips e política monetária no radar; dólar recua",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnllbmZwN0t1cFpsVVpkOGxMOVpHS0RzdDdKY1BvNU56XzlTMERqYjNtM21hLVd0TFZHdGlncVdqR1Z3VEluWTNfbFVPRFdkZkU5RWhacjZpNmphbzNqTjNZSldwNEkwRVQ2UEhabjQ0R01kVEp4eWU4V3AzdWoxaHFPdXA5cmRCeGJpY2ZNUkY5cUt3eEc2YjFLdmRrRnJaLXB5Tldn?oc=5",
-   "publicado": "2026-12-17T15:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ouro recupera parte das perdas da véspera com preços descontados e recuo do dólar",
+   "titulo": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
    "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcWxXUTZPQXpXVUlNRG11cHFKczhQM25HdHVZb2FkWkJ1eDlXXzlSTFpibTE1aGMycDR1TXAwaS1KVEl0bkJrbUhvakJWZ3JZWjgwSUo4SWhrVjNXbWx4akhfelhlbXJ0SDdqOGR4Mi1wQmFrUWdIQ210ZmRFSnh2Z2Y5NE85YVZGTXV2S0xVX0NiT1hnQmFxUE9GREZ6Q2MyTmxyZ2JyQkRqZEJBY3BlQWpxb084ZVNFU3hURkM4MzZwanFCX0ZtTmpKeHhvOV9WMEVnZjNn0gHkAUFVX3lxTE1xS2pWblVGOHFYdjhYRV9qSlVGVDdudkdUNkR3NXQ2aTQ0dUhsRkhnODFMSUpMa3U2TERZVm0tTGN1cnluTHV3cG15Tl9SbWRvTkVTS0pIbjFJajhpbTBZNTI3djA0ZFdpdWFMMU5QV2dBcS1yRTY4eHJCM1dBa0NTSnBhYW1Ha2pJTm9USUxhck9QeFc4bmZaQ052R1JfWVhISkhCLVRaNHBUc2x5VFhBZExIRE5ZR2ExWXd2TzNySl8yZ0Y4YmZGUEtjMmM1aUJXME9iQkZVdkJaZjhHNDN1WXJidQ?oc=5",
-   "publicado": "2026-12-17T16:05-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1%",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmFKTEpPOFdvRklSQ1cxS2g5dTRtaFV4U0xxWTIwTGtvMC1hRmpZTFE5clpRYlpqelVZZzZ3MUliWGNFLWFkNl9qV1V5Vkpxa0NYRGtCd25hZkpSeUlsaDFaTmVKOXl6SGZzYXBEaVVkY0lYeEZzRVVLOVgtSDA4WnpFOTRJYjF6VWUxR191RQ?oc=5",
-   "publicado": "2026-12-17T16:12-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjkyT3ppUFE2MG00Qzh1QU54aHV2V09mc0RUOXNBcmlud19CS3BUMENYYXVHcUNISkhKN1Y5c3dNWktocm8xbV9QM0RobWxMU1dYUkFNeVdoTkZqS3pqUVFKU3h4UXNDbUxjbVZ1Q3ZzQm1MQ0p1TWpucEFlLWdmd3FGYmlJaFBhdDIzRVhxWl9lSUVXUTB5bGhHTEhBR2gwc2NpTUVCWWpfOHIxSk9UOGJQb1VfejdfTGRvcjNKUG5jblEyWnpqZ09ISWZySVpkaHRFemtyZTLSAecBQVVfeXFMTVF5cEVESVFaOUVSNU00RUpCN3ZUVldhazQ0cE12cFNXQm9BVWFreXkybWtpQ1FEeXgzdlU0YWJTcGdTQ3JiVVUtMVBRWEV4ajBYSnZHVDZTZEYwbU9MR1pHVnVrRF9qU0hNbUY3NUZEcGI3MTFTQVowN0RhZlJsSnJNeER0VTBVdWZXOXhFSUFTS1ZDRlEyOEN0aldFRUQtVUplVXZSaW9nZTJiYkxaclR6R1dmTnFRRnQ2NEFlNWVVY3pnQS1hUTZsMkc2NnhkaGRlZnFIRGx3UEFwa0NfQmktWFZXNXhJ?oc=5",
+   "publicado": "2026-12-17T18:21-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "PETR4",
-    "VALE3"
+    "PETR4"
    ]
   },
   {
-   "titulo": "Ouro fecha em alta com dólar mais fraco apesar das incertezas sobre Fed",
+   "titulo": "Taxas dos DIs caem em meio a mudanças nas projeções do BC e comentários de Galípolo",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0h0bVRaZTAzcE5wSjZyVi1kZEtfVVRkZlluM2xwbFNjTDJySVNrZksyNm4tRnRZeUpoZ3ZGd3hydkFTajlEV05mSzFDQXFkendFdVpXSWxRdlF0bGN2cDdjX0pVUzkzem1zdkRPNFF1TzJZdy1WanM5SDQ2cFp3VHRTWnFhZnNTWHZPODlLbDdtVHZRYXoyQ3dIb3dRdEd1ZHN2TXVELUNkYjREUGxn0gG0AUFVX3lxTE52endFMGF6NU5nUUFSRERTT2lIV3QwdEVkOHNRSmhZSkk0NkpQdjBHbjBOTjZpWklqQzFIak53SVR2bzQ0ajVOOUFvU0l2eWY0dTJ0OFljM3BtOG1JTjRCRlZZMGg3Ql9nMVhtR21LMFUyU3REalUwV01QZzdCczB0VW5zM0NTOGJzcnd3YmVtbFlYcFRZRVlZZHh0enZsYS14UEw4WXBoZ3l4ay1lSzVEbUwzdg?oc=5",
-   "publicado": "2026-12-17T16:22-03:00",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOME9aLXhjTXR3MDRGZU5XV1ZYbVZCVXMyWDlGVk56VlczRHBiYTQzZXVwLXllOFRpd3pjLTlBaWluczBmbGViZERMTWdvNTlXaE8xNzR0VWtycGV3M21pRkxhSVR3YXk5TUllbVE5YU1pZHM5U0YycTdrV2ItSW1sWkJZeWoya2xMdlZveFllbzN1eGdPVFBvR2NIMUNONHpUNExzN3lleFRyNTY1Y1V5MVJyNS1zbEMzeFRLSktMc9IBxAFBVV95cUxQV1FoQUpVNzVra1FacVoyRm8waG90MVdrMkVDN2VXV2xwOEJ4UkRtZnMyUE9CMFBrY0NYdlE3QXlPUkV2ZjltbkR0eEJNQ0Fpc0FGeTIyVEFHT1NwLXl6TU5lWWEwYWZzNnBmWXdrdkF3a2duVUlSM01JeV9ZUm5QVEM5ZVB3Z28wang0Q2lNQ0RxUXNFVzVhcHBRZmR5R1NFV1pLa0tyX1o3ekNTS3M3dWtPcnY4ZmNNNnhYaThOb1BOVkZL?oc=5",
+   "publicado": "2026-12-17T18:22-03:00",
    "impacto": "alto",
    "ativos": [
+    "WIN",
     "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXI5Y2hkeXUzYU5JSnN0YThnbVZ6OGJzVXRvZm45VHc4Z2h0emE3cFFUSndzZFhwNER3dEFFS2t4OGlPMjJ5WEdZOThaNUt2MjhsUWhfMXd5OUhHWHBRY1NORUwxVGp6NmFHc2NIdlUyQXNYa0NFR1NFZHpycEdLYzBwcHRfSE5NcE50bk9JUDZBLTFwQi1EZFZpVG9UZWk1Um5RcjJXNlJvUdIBrwFBVV95cUxOSE94ZS1YZ0NYMGlxam93RHhPQVdvVXNVWGllVlhocVNVYVpfZFVuY3NZdjJuTS1qb2dmREozNlNfT2lqQVozVVd2NmtBNFptbWswR1d2UDNEQzQ0eUNNVkZJQ3lVeHk1NVRIcEdWZll4aWhEWGo2cmtDbWRzWmN2bm82dlFRMzA3UXZVSVlFOUs1Ynk3amk0WEFHTVFMUXc2eWxaTmdCVUtJalc3cnVr?oc=5",
-   "publicado": "2026-12-17T16:35-03:00",
+   "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemFpWEU2NVpyNG91amlyWEpZOFJMNi1XMHUtQkU3VkRFMWFOME1yem1ONGJBRE5WUHo2SEt3Ul9QXzFvYTFHYWxRQ1hRd2ZvREdFSnVxdUdSX2ZmUWJKTzBYSC03aFZhX1FzNC10T1lLMmZkcFVkTnJjY2hGR3lYMlY3VXhiRElKSEpmRGxLYnVZZTZOemRiSzVqMA?oc=5",
+   "publicado": "2026-12-17T18:34-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -1063,36 +50,21 @@
    "tickers": []
   },
   {
-   "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "publicado": "2026-12-17T16:40-03:00",
-   "impacto": "alto",
+   "titulo": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/",
+   "publicado": "2026-12-17T18:40-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Galípolo critica debate econômico 'infantil' nas redes e diz que quem aponta problemas vira adversário",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/galipolo-critica-debate-economico-infantil-nas-redes-e-diz-que-quem-aponta-problemas-vira-adversario.shtml",
-   "publicado": "2026-12-17T16:50-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2xMTHA3Q0tuRS1IYm12aEE5a0NsYWVpcHZnTmgxODJ1eHZrTjRWcmdQREpNTWpUcEZ2ZHJHa2VOYm8yMXFuMDVZVk9WQksybUxWbHBkcnpWeldFVF95WHlocVIzQUM1emNadmNhYkw5RWhPaGtuQkpZVXRYRHVCMms1cGRUcllfVjNFNzNOQVltZG15R3pzeHRqTjd3OHRLWFBsRmIxVWNtc0pGMFY00gG0AUFVX3lxTE5vd2EtdmZ6Wk1aYl9Qb2pFcHh4YkY1aWpQYU9idTI2WnFDSFNTWXZJRnZUWTNnRWRTSkpOZG5JYnFJcThteW50aGp6UF85S2ZnZUJvcDZ3MTR3UFVhT3FBdjF1TlZjSFN2X2IxdnNwbzhPMER3a05jd0ZjZnAyUlR1c0Z0cFo2bm5wSDVYTkpjX3RtNTZ6alhCLWEtNGZEc2FMeEU5UFJvNmk2OW8tZHhSMUJDQw?oc=5",
-   "publicado": "2026-12-17T17:13-03:00",
+   "titulo": "Bitcoin sobe com maior apetite por risco e alívio no dólar",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcW9zeWtBenJSOEJiZHRDc3VTQXN2OG9yZU0zY2J2eU5UTDJtRDdlZ2NERWU3NHp0WG0wQUR6TzRHamhtR0U3LUZ6aFNQWmw3YWt0ZFI1QWZ6QzVmM1NneU1YX2RaV2pkYjZDRUFuUWtvRDc0Rjl4TzlRRkU5V0pmbTZWbFNsYndUYk5HTm90XzVuRzJTX3VINnpQU3QzWjJWVFUyc3NidHpLb3dwRTdpUHd4N2d4eUJGM3RIcHZRSF9MQQ?oc=5",
+   "publicado": "2026-12-17T18:48-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -1100,19 +72,42 @@
    "tickers": []
   },
   {
-   "titulo": "Dólar à vista tem queda forte com exterior favorável e suporte de ‘panda bonds’",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQTJBZWFDY01IVHhsODVwam5XMXVlcFdYUFg2eVU4WGtyWmhVVlZ1eEE4VEEwRmhHYl90dU9GcnJBbDRtSVdFcExqMGdYMnZrb1A3MDR5eVlCR3RvZDM3OTRuYkJxSjY1X192ZEw0bmtiNXNKdDFPcG1OUm9SLVQ0cEdPTy1yeFhRc1lWbDJDNG9ldkY3UUJIcWhZdjNaVXh1ZFJ4MWJGcTR1cTNoUzZMTFAyZmtQR3pPWGxtVnFZdDl5bDZOUWFVcGpxRWlhUE9x0gHfAUFVX3lxTFBGSnJYeTNES1ExQlFHR0JCUnNzcWltRWoyQkhQUXlqWWR5ajdmY0pjb3VLNGZmc21OdEtRcm96bkZFc09Xa2EtcHM0UVdSUWVwYzRKWGRyWFBfdTh2S18wX0VzRTBXVXNjT3Z3XzN2VHd3REdod244M2VvTjZqbEFySWpmSFh0X3l6ZTF2RllLM0loeU5qTzdKaXRLSl9qRG43ZUJNcEJtMGd2T0E0N016bnllNnl0OXVmSk95NzJSZHB0cVRSYTN3NGNBNFdXNFJxM3l0MEdUNTlWV2pRLTA?oc=5",
-   "publicado": "2026-12-17T17:14-03:00",
+   "titulo": "Moedas Globais: dólar cai com apetite por risco nos EUA; euro sobe após BCE",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWdmRVJOMnpIYWF5RHVtc21QV0xGcEE4Z085R3JjTHpJRmFmbU5uLU5TTDJnSFVhcGY5eU1sUWY0QTB0eXRDalFQNlNoWF9MZ2xKOUgtQ01yVDZfcllpMV9mRzcyZ1hRQ09uQWJ4VzRNYlJpclU5YmZMNFVaNTh1MG5mcHRHQVRBTlRzaUJKY18tMnBUbmhEX09ZTmlnQ1ZFXzV1OWRmNTRKTUdzbnlGdm9B0gG3AUFVX3lxTFBfN1NlUDRaeVh0S29lYjdXQ0E3UTV3VlVITUtNbEpSbUxoLUFfazNlMTZQM2JveVpSVUVzSFBkdTh6T0hZQ1A2NmJoeDdTRG4tUE1lQ3k1VGJueGk5cVhrZHV1SnFodE9rUktULXlmY0JsVWZsYVVoZkFiSDd1NlI5dndpZC0wTHFFZWJkRzhVcU54bmduV2tUODNxeFBUd0VjR0xoY01WMkxqVHFPWWNBeWprVFNNbw?oc=5",
+   "publicado": "2026-12-17T18:53-03:00",
    "impacto": "medio",
    "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Micron acumula alta de 200% no ano, mas nem balanço recorde impede queda das ações em Wall Street",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb29wUEp3clJMQnlnaHhqY1ZtakhYVlFHcTgtTERvczdCNDhjYTl0MEFUTHV4QWtmT083WDRmeVdJSXF2U2c0dUozQXY1Vndka2RPLTRYZlg2MGFiOW8xTm1oOEV3MFNXR1U2c0hLQUxkUFF4SG1LVTQ1V0Y3Mjd0UkdSRTVpYXRzbGd2b1RzM0d1UmpNMnpSaUpBZ0JkaXA0R0gzb3o1S3J1b1hIMlBLRG5SYjBvbmNoazdKMTJsRmdQbzBZQTFwR3Z6QU9XNTAxTE00RDF1c2pJT1FnaV9ia2lKRjVTenV6TFHSAe8BQVVfeXFMTUs3aHlpYVJqVDBmMmx6ZWxieEVBU3hGNVhsQ3VHcC1qXzBEOTJLUG95X2NiS0xFbDVzQkxHVGFLRXhfaXhfeXYyYTNuMWNKS3pQUXNCVkNDNk5lWlFKcXZSTWlUY0tTdm13YWFQUHdiN3ZzSkJ5N3dKZVMtWWxEMTJVN1ZQVUx3MVJXdkdwTmtuZU11NnppczBsX1dNT1JGOVgxcHJMLUFvQTBzM09JakNjSkZPTHhQNUV0a0lkQ2JCRW13VzdHNmNnb0JfT2RlbGwxZE94bjJvY2ZmdjNfeGQxenEtYTl1ejRMZmRXdDA?oc=5",
+   "publicado": "2026-12-17T19:10-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar tem queda firme e fecha a R$ 5,67; Ibovespa sobe com blue chips",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnllbmZwN0t1cFpsVVpkOGxMOVpHS0RzdDdKY1BvNU56XzlTMERqYjNtM21hLVd0TFZHdGlncVdqR1Z3VEluWTNfbFVPRFdkZkU5RWhacjZpNmphbzNqTjNZSldwNEkwRVQ2UEhabjQ0R01kVEp4eWU4V3AzdWoxaHFPdXA5cmRCeGJpY2ZNUkY5cUt3eEc2YjFLdmRrRnJaLXB5Tldn?oc=5",
+   "publicado": "2026-12-17T19:44-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
     "WDO"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-17T17:33-03:00",
+ "atualizado_em": "2026-12-17T19:56-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -1122,74 +117,83 @@
   "Estadão",
   "Folha",
   "InfoMoney",
+  "Money Times",
   "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Dólar à vista tem queda forte com exterior favorável e suporte de ‘panda bonds’",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQTJBZWFDY01IVHhsODVwam5XMXVlcFdYUFg2eVU4WGtyWmhVVlZ1eEE4VEEwRmhHYl90dU9GcnJBbDRtSVdFcExqMGdYMnZrb1A3MDR5eVlCR3RvZDM3OTRuYkJxSjY1X192ZEw0bmtiNXNKdDFPcG1OUm9SLVQ0cEdPTy1yeFhRc1lWbDJDNG9ldkY3UUJIcWhZdjNaVXh1ZFJ4MWJGcTR1cTNoUzZMTFAyZmtQR3pPWGxtVnFZdDl5bDZOUWFVcGpxRWlhUE9x0gHfAUFVX3lxTFBGSnJYeTNES1ExQlFHR0JCUnNzcWltRWoyQkhQUXlqWWR5ajdmY0pjb3VLNGZmc21OdEtRcm96bkZFc09Xa2EtcHM0UVdSUWVwYzRKWGRyWFBfdTh2S18wX0VzRTBXVXNjT3Z3XzN2VHd3REdod244M2VvTjZqbEFySWpmSFh0X3l6ZTF2RllLM0loeU5qTzdKaXRLSl9qRG43ZUJNcEJtMGd2T0E0N016bnllNnl0OXVmSk95NzJSZHB0cVRSYTN3NGNBNFdXNFJxM3l0MEdUNTlWV2pRLTA?oc=5",
-   "publicado": "2026-12-17T17:14-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2xMTHA3Q0tuRS1IYm12aEE5a0NsYWVpcHZnTmgxODJ1eHZrTjRWcmdQREpNTWpUcEZ2ZHJHa2VOYm8yMXFuMDVZVk9WQksybUxWbHBkcnpWeldFVF95WHlocVIzQUM1emNadmNhYkw5RWhPaGtuQkpZVXRYRHVCMms1cGRUcllfVjNFNzNOQVltZG15R3pzeHRqTjd3OHRLWFBsRmIxVWNtc0pGMFY00gG0AUFVX3lxTE5vd2EtdmZ6Wk1aYl9Qb2pFcHh4YkY1aWpQYU9idTI2WnFDSFNTWXZJRnZUWTNnRWRTSkpOZG5JYnFJcThteW50aGp6UF85S2ZnZUJvcDZ3MTR3UFVhT3FBdjF1TlZjSFN2X2IxdnNwbzhPMER3a05jd0ZjZnAyUlR1c0Z0cFo2bm5wSDVYTkpjX3RtNTZ6alhCLWEtNGZEc2FMeEU5UFJvNmk2OW8tZHhSMUJDQw?oc=5",
-   "publicado": "2026-12-17T17:13-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Galípolo critica debate econômico 'infantil' nas redes e diz que quem aponta problemas vira adversário",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/galipolo-critica-debate-economico-infantil-nas-redes-e-diz-que-quem-aponta-problemas-vira-adversario.shtml",
-   "publicado": "2026-12-17T16:50-03:00",
+   "titulo": "Dólar tem queda firme e fecha a R$ 5,67; Ibovespa sobe com blue chips",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnllbmZwN0t1cFpsVVpkOGxMOVpHS0RzdDdKY1BvNU56XzlTMERqYjNtM21hLVd0TFZHdGlncVdqR1Z3VEluWTNfbFVPRFdkZkU5RWhacjZpNmphbzNqTjNZSldwNEkwRVQ2UEhabjQ0R01kVEp4eWU4V3AzdWoxaHFPdXA5cmRCeGJpY2ZNUkY5cUt3eEc2YjFLdmRrRnJaLXB5Tldn?oc=5",
+   "publicado": "2026-12-17T19:44-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "WDO",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Micron acumula alta de 200% no ano, mas nem balanço recorde impede queda das ações em Wall Street",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb29wUEp3clJMQnlnaHhqY1ZtakhYVlFHcTgtTERvczdCNDhjYTl0MEFUTHV4QWtmT083WDRmeVdJSXF2U2c0dUozQXY1Vndka2RPLTRYZlg2MGFiOW8xTm1oOEV3MFNXR1U2c0hLQUxkUFF4SG1LVTQ1V0Y3Mjd0UkdSRTVpYXRzbGd2b1RzM0d1UmpNMnpSaUpBZ0JkaXA0R0gzb3o1S3J1b1hIMlBLRG5SYjBvbmNoazdKMTJsRmdQbzBZQTFwR3Z6QU9XNTAxTE00RDF1c2pJT1FnaV9ia2lKRjVTenV6TFHSAe8BQVVfeXFMTUs3aHlpYVJqVDBmMmx6ZWxieEVBU3hGNVhsQ3VHcC1qXzBEOTJLUG95X2NiS0xFbDVzQkxHVGFLRXhfaXhfeXYyYTNuMWNKS3pQUXNCVkNDNk5lWlFKcXZSTWlUY0tTdm13YWFQUHdiN3ZzSkJ5N3dKZVMtWWxEMTJVN1ZQVUx3MVJXdkdwTmtuZU11NnppczBsX1dNT1JGOVgxcHJMLUFvQTBzM09JakNjSkZPTHhQNUV0a0lkQ2JCRW13VzdHNmNnb0JfT2RlbGwxZE94bjJvY2ZmdjNfeGQxenEtYTl1ejRMZmRXdDA?oc=5",
+   "publicado": "2026-12-17T19:10-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Moedas Globais: dólar cai com apetite por risco nos EUA; euro sobe após BCE",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWdmRVJOMnpIYWF5RHVtc21QV0xGcEE4Z085R3JjTHpJRmFmbU5uLU5TTDJnSFVhcGY5eU1sUWY0QTB0eXRDalFQNlNoWF9MZ2xKOUgtQ01yVDZfcllpMV9mRzcyZ1hRQ09uQWJ4VzRNYlJpclU5YmZMNFVaNTh1MG5mcHRHQVRBTlRzaUJKY18tMnBUbmhEX09ZTmlnQ1ZFXzV1OWRmNTRKTUdzbnlGdm9B0gG3AUFVX3lxTFBfN1NlUDRaeVh0S29lYjdXQ0E3UTV3VlVITUtNbEpSbUxoLUFfazNlMTZQM2JveVpSVUVzSFBkdTh6T0hZQ1A2NmJoeDdTRG4tUE1lQ3k1VGJueGk5cVhrZHV1SnFodE9rUktULXlmY0JsVWZsYVVoZkFiSDd1NlI5dndpZC0wTHFFZWJkRzhVcU54bmduV2tUODNxeFBUd0VjR0xoY01WMkxqVHFPWWNBeWprVFNNbw?oc=5",
+   "publicado": "2026-12-17T18:53-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bitcoin sobe com maior apetite por risco e alívio no dólar",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcW9zeWtBenJSOEJiZHRDc3VTQXN2OG9yZU0zY2J2eU5UTDJtRDdlZ2NERWU3NHp0WG0wQUR6TzRHamhtR0U3LUZ6aFNQWmw3YWt0ZFI1QWZ6QzVmM1NneU1YX2RaV2pkYjZDRUFuUWtvRDc0Rjl4TzlRRkU5V0pmbTZWbFNsYndUYk5HTm90XzVuRzJTX3VINnpQU3QzWjJWVFUyc3NidHpLb3dwRTdpUHd4N2d4eUJGM3RIcHZRSF9MQQ?oc=5",
+   "publicado": "2026-12-17T18:48-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1BvVlIxM3Y4VWxRNDNfRXhuajhjSm4xa2liMzZrNjlHSGxlWE1WdldFSU1DeVNGTHloZFFCQ0JfLTkxX3Z3U0RxMlhyN3dZazk1WW85S2dYaXI2S0hSTll4eUNvdTRiZVhVNXVDOFFzLUhIQXRDQnlqLXk3YmVaVkFxai1oSXB2R1psWHF0c1RYZDFrZERlalhVY1VoaHVzS0NPUmN1UnZYVzZRUEk1ODB1bHlyb1BjaWtmeWR5bWg?oc=5",
+   "publicado": "2026-12-17T18:48-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/",
+   "publicado": "2026-12-17T18:40-03:00",
+   "impacto": "medio",
+   "ativos": [
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "publicado": "2026-12-17T16:47-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "publicado": "2026-12-17T16:40-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXI5Y2hkeXUzYU5JSnN0YThnbVZ6OGJzVXRvZm45VHc4Z2h0emE3cFFUSndzZFhwNER3dEFFS2t4OGlPMjJ5WEdZOThaNUt2MjhsUWhfMXd5OUhHWHBRY1NORUwxVGp6NmFHc2NIdlUyQXNYa0NFR1NFZHpycEdLYzBwcHRfSE5NcE50bk9JUDZBLTFwQi1EZFZpVG9UZWk1Um5RcjJXNlJvUdIBrwFBVV95cUxOSE94ZS1YZ0NYMGlxam93RHhPQVdvVXNVWGllVlhocVNVYVpfZFVuY3NZdjJuTS1qb2dmREozNlNfT2lqQVozVVd2NmtBNFptbWswR1d2UDNEQzQ0eUNNVkZJQ3lVeHk1NVRIcEdWZll4aWhEWGo2cmtDbWRzWmN2bm82dlFRMzA3UXZVSVlFOUs1Ynk3amk0WEFHTVFMUXc2eWxaTmdCVUtJalc3cnVr?oc=5",
-   "publicado": "2026-12-17T16:35-03:00",
+   "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemFpWEU2NVpyNG91amlyWEpZOFJMNi1XMHUtQkU3VkRFMWFOME1yem1ONGJBRE5WUHo2SEt3Ul9QXzFvYTFHYWxRQ1hRd2ZvREdFSnVxdUdSX2ZmUWJKTzBYSC03aFZhX1FzNC10T1lLMmZkcFVkTnJjY2hGR3lYMlY3VXhiRElKSEpmRGxLYnVZZTZOemRiSzVqMA?oc=5",
+   "publicado": "2026-12-17T18:34-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -1197,122 +201,38 @@
    "tickers": []
   },
   {
-   "titulo": "Ouro fecha em alta com dólar mais fraco apesar das incertezas sobre Fed",
+   "titulo": "Taxas dos DIs caem em meio a mudanças nas projeções do BC e comentários de Galípolo",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0h0bVRaZTAzcE5wSjZyVi1kZEtfVVRkZlluM2xwbFNjTDJySVNrZksyNm4tRnRZeUpoZ3ZGd3hydkFTajlEV05mSzFDQXFkendFdVpXSWxRdlF0bGN2cDdjX0pVUzkzem1zdkRPNFF1TzJZdy1WanM5SDQ2cFp3VHRTWnFhZnNTWHZPODlLbDdtVHZRYXoyQ3dIb3dRdEd1ZHN2TXVELUNkYjREUGxn0gG0AUFVX3lxTE52endFMGF6NU5nUUFSRERTT2lIV3QwdEVkOHNRSmhZSkk0NkpQdjBHbjBOTjZpWklqQzFIak53SVR2bzQ0ajVOOUFvU0l2eWY0dTJ0OFljM3BtOG1JTjRCRlZZMGg3Ql9nMVhtR21LMFUyU3REalUwV01QZzdCczB0VW5zM0NTOGJzcnd3YmVtbFlYcFRZRVlZZHh0enZsYS14UEw4WXBoZ3l4ay1lSzVEbUwzdg?oc=5",
-   "publicado": "2026-12-17T16:22-03:00",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOME9aLXhjTXR3MDRGZU5XV1ZYbVZCVXMyWDlGVk56VlczRHBiYTQzZXVwLXllOFRpd3pjLTlBaWluczBmbGViZERMTWdvNTlXaE8xNzR0VWtycGV3M21pRkxhSVR3YXk5TUllbVE5YU1pZHM5U0YycTdrV2ItSW1sWkJZeWoya2xMdlZveFllbzN1eGdPVFBvR2NIMUNONHpUNExzN3lleFRyNTY1Y1V5MVJyNS1zbEMzeFRLSktMc9IBxAFBVV95cUxQV1FoQUpVNzVra1FacVoyRm8waG90MVdrMkVDN2VXV2xwOEJ4UkRtZnMyUE9CMFBrY0NYdlE3QXlPUkV2ZjltbkR0eEJNQ0Fpc0FGeTIyVEFHT1NwLXl6TU5lWWEwYWZzNnBmWXdrdkF3a2duVUlSM01JeV9ZUm5QVEM5ZVB3Z28wang0Q2lNQ0RxUXNFVzVhcHBRZmR5R1NFV1pLa0tyX1o3ekNTS3M3dWtPcnY4ZmNNNnhYaThOb1BOVkZL?oc=5",
+   "publicado": "2026-12-17T18:22-03:00",
    "impacto": "alto",
    "ativos": [
+    "WIN",
     "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1%",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmFKTEpPOFdvRklSQ1cxS2g5dTRtaFV4U0xxWTIwTGtvMC1hRmpZTFE5clpRYlpqelVZZzZ3MUliWGNFLWFkNl9qV1V5Vkpxa0NYRGtCd25hZkpSeUlsaDFaTmVKOXl6SGZzYXBEaVVkY0lYeEZzRVVLOVgtSDA4WnpFOTRJYjF6VWUxR191RQ?oc=5",
-   "publicado": "2026-12-17T16:12-03:00",
+   "titulo": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjkyT3ppUFE2MG00Qzh1QU54aHV2V09mc0RUOXNBcmlud19CS3BUMENYYXVHcUNISkhKN1Y5c3dNWktocm8xbV9QM0RobWxMU1dYUkFNeVdoTkZqS3pqUVFKU3h4UXNDbUxjbVZ1Q3ZzQm1MQ0p1TWpucEFlLWdmd3FGYmlJaFBhdDIzRVhxWl9lSUVXUTB5bGhHTEhBR2gwc2NpTUVCWWpfOHIxSk9UOGJQb1VfejdfTGRvcjNKUG5jblEyWnpqZ09ISWZySVpkaHRFemtyZTLSAecBQVVfeXFMTVF5cEVESVFaOUVSNU00RUpCN3ZUVldhazQ0cE12cFNXQm9BVWFreXkybWtpQ1FEeXgzdlU0YWJTcGdTQ3JiVVUtMVBRWEV4ajBYSnZHVDZTZEYwbU9MR1pHVnVrRF9qU0hNbUY3NUZEcGI3MTFTQVowN0RhZlJsSnJNeER0VTBVdWZXOXhFSUFTS1ZDRlEyOEN0aldFRUQtVUplVXZSaW9nZTJiYkxaclR6R1dmTnFRRnQ2NEFlNWVVY3pnQS1hUTZsMkc2NnhkaGRlZnFIRGx3UEFwa0NfQmktWFZXNXhJ?oc=5",
+   "publicado": "2026-12-17T18:21-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "PETR4",
-    "VALE3"
+    "PETR4"
    ]
   },
   {
-   "titulo": "Fim da 6x1: supermercados terão ‘guerra de contratação de pessoas’, diz presidente da Abras",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/fim-6x1-supermercados-guerra-contratacao-pessoas-abras/",
-   "publicado": "2026-12-17T16:07-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ouro recupera parte das perdas da véspera com preços descontados e recuo do dólar",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcWxXUTZPQXpXVUlNRG11cHFKczhQM25HdHVZb2FkWkJ1eDlXXzlSTFpibTE1aGMycDR1TXAwaS1KVEl0bkJrbUhvakJWZ3JZWjgwSUo4SWhrVjNXbWx4akhfelhlbXJ0SDdqOGR4Mi1wQmFrUWdIQ210ZmRFSnh2Z2Y5NE85YVZGTXV2S0xVX0NiT1hnQmFxUE9GREZ6Q2MyTmxyZ2JyQkRqZEJBY3BlQWpxb084ZVNFU3hURkM4MzZwanFCX0ZtTmpKeHhvOV9WMEVnZjNn0gHkAUFVX3lxTE1xS2pWblVGOHFYdjhYRV9qSlVGVDdudkdUNkR3NXQ2aTQ0dUhsRkhnODFMSUpMa3U2TERZVm0tTGN1cnluTHV3cG15Tl9SbWRvTkVTS0pIbjFJajhpbTBZNTI3djA0ZFdpdWFMMU5QV2dBcS1yRTY4eHJCM1dBa0NTSnBhYW1Ha2pJTm9USUxhck9QeFc4bmZaQ052R1JfWVhISkhCLVRaNHBUc2x5VFhBZExIRE5ZR2ExWXd2TzNySl8yZ0Y4YmZGUEtjMmM1aUJXME9iQkZVdkJaZjhHNDN1WXJidQ?oc=5",
-   "publicado": "2026-12-17T16:05-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-   "publicado": "2026-12-17T16:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Bolsa sobe com blue chips e política monetária no radar; dólar recua",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnllbmZwN0t1cFpsVVpkOGxMOVpHS0RzdDdKY1BvNU56XzlTMERqYjNtM21hLVd0TFZHdGlncVdqR1Z3VEluWTNfbFVPRFdkZkU5RWhacjZpNmphbzNqTjNZSldwNEkwRVQ2UEhabjQ0R01kVEp4eWU4V3AzdWoxaHFPdXA5cmRCeGJpY2ZNUkY5cUt3eEc2YjFLdmRrRnJaLXB5Tldn?oc=5",
-   "publicado": "2026-12-17T15:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-elogia-decisao-da-omc-sobre-tarifas-dos-eua-ao-brasil",
-   "publicado": "2026-12-17T15:07-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa sobe mais de 1% com blue chips e humor positivo em NY; dólar cai a R$ 5,72",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcW9QQVVFLVZuRThwV2h3ZzNVY01uUjhtODZZaENYZUFadEJnRmZLX25TODZFU09NMFMwSVVJRzdTUVpmWGkwLW9oZW42SUNJeTZlaFFxNGhYYjk5N1hFcXVVbUNpWkZhcUtWRlBaSXg2bGFaRjZ3aEtnTGlrT1lRaXFqaEY4eDVYX3k3WWM3ck5Ccnl6UjV3M1JOTDRIQmxHeVlNTXNvY0lFZmVGN19hZzNfVUVPQ3pybFdidE81TWU2NGdES253TFpkLWlsY2xfdVBR0gHYAUFVX3lxTE5PZnBGcHRmcGdkWnloaXhnUVpvZll1aXgyTG1rQTlrS0hodUZGV2dxeXJBQXd6ZjBPYktlNGFkOUVSM2YxNU9yMkV0bE9GVWMyYVBINnBrTHI0S2s0RmhUVFBpb2pOVFh0VHU3UTVmVHJac0ZXZVREdTJodlVuMlNzNjBCSW8xLXQ1RklnUGNmVktiQTV3anBOdG93Y0h6Ti05ZUNScmlzOWZHRk10ZmxTRXAwTk1zbHlzYkV2X25OQjd5M0xrMmNjdUU4SS1FMXpEeGdaZVJ4SA?oc=5",
-   "publicado": "2026-12-17T15:05-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/galipolo-ve-risco-em-punir-bancos-por-recusar-servicos-politicos",
-   "publicado": "2026-12-17T15:04-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+   "titulo": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/subir-juros-nao-vai-sensibilizar-trump-a-abrir-estreito-de-hormuz-e-nao-vai-resolver-el-nino-diz-galipolo.shtml",
-   "publicado": "2026-12-17T15:03-03:00",
-   "impacto": "alto",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-mantem-aumento-de-teto-do-simples-cria-contribuicao-sobre-meis-mas-nao-estima-impacto-fiscal.shtml",
+   "publicado": "2026-12-17T18:11-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO",
     "DI"
    ],
    "tickers": []
