@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-18",
-  "atualizado_em": "2026-12-18T16:41-03:00",
+  "atualizado_em": "2026-12-18T17:31-03:00",
   "ibov": {
    "anterior": 165026.19,
    "pontos": [
@@ -315,11 +315,35 @@
     ],
     [
      "16:25",
-     164856.0
+     164911.0
     ],
     [
-     "16:26",
-     164856.0
+     "16:30",
+     164975.0
+    ],
+    [
+     "16:35",
+     165025.0
+    ],
+    [
+     "16:40",
+     165183.0
+    ],
+    [
+     "16:45",
+     165179.0
+    ],
+    [
+     "16:50",
+     165134.0
+    ],
+    [
+     "16:55",
+     165112.0
+    ],
+    [
+     "17:00",
+     164992.0
     ]
    ]
   },
@@ -696,85 +720,55 @@
     ],
     [
      "16:40",
-     5.6587
+     5.656
     ],
     [
-     "16:41",
-     5.6584
+     "16:45",
+     5.6589
+    ],
+    [
+     "16:50",
+     5.6582
+    ],
+    [
+     "16:55",
+     5.6565
+    ],
+    [
+     "17:00",
+     5.6585
+    ],
+    [
+     "17:05",
+     5.6634
+    ],
+    [
+     "17:10",
+     5.6624
+    ],
+    [
+     "17:15",
+     5.662
+    ],
+    [
+     "17:20",
+     5.6642
+    ],
+    [
+     "17:25",
+     5.6659
+    ],
+    [
+     "17:30",
+     5.6649
+    ],
+    [
+     "17:31",
+     5.6659
     ]
    ]
   },
   "marcadores": [
-   {
-    "hora": "13:45",
-    "titulo": "Binance busca atrair investidor institucional no Brasil após obter licença de câmbio",
-    "fonte": "Bloomberg Línea",
-    "url": "https://www.bloomberglinea.com.br/crypto/binance-busca-atrair-investidor-institucional-no-brasil-apos-obter-licenca-de-cambio/",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": 0.02,
-    "dolar30": -0.07
-   },
-   {
-    "hora": "13:53",
-    "titulo": "Petrobras: óleo de cozinha vai virar diesel coprocessado e combustível de aviação, diz Magda",
-    "fonte": "Estadão",
-    "url": "https://www.estadao.com.br/economia/negocios/petrobras-oleo-de-cozinha-vai-virar-diesel-coprocessado-e-combustivel-de-aviacao-diz-magda/",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "PETR4"
-    ],
-    "ibov30": 0.11,
-    "dolar30": -0.15
-   },
-   {
-    "hora": "13:58",
-    "titulo": "Embraer e Saab renovam acordo para a produção de 16 caças Gripen no Brasil",
-    "fonte": "Estadão",
-    "url": "https://www.estadao.com.br/economia/negocios/embraer-saab-acordo-producao-cacas-gripen-brasil/",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "EMBR3"
-    ],
-    "ibov30": 0.05,
-    "dolar30": -0.18
-   },
-   {
-    "hora": "14:11",
-    "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.01,
-    "dolar30": -0.18
-   },
-   {
-    "hora": "14:12",
-    "titulo": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/conta-de-luz-sobe-quase-o-dobro-da-inflacao-em-2026-apesar-de-alivios-temporarios.shtml",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.01,
-    "dolar30": -0.18
-   },
    {
     "hora": "14:50",
     "titulo": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -803,34 +797,6 @@
     "dolar30": 0.0
    },
    {
-    "hora": "15:19",
-    "titulo": "Ibovespa cai com revisão do PIB e Orçamento de 2027 no radar; dólar sobe",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.0,
-    "dolar30": 0.02
-   },
-   {
-    "hora": "15:35",
-    "titulo": "Dívida em yuan e G20: o que a desdolarização não explica",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLS1VLUpRQUhIQmVrLXU1OGxJbXdPa0JZRGdkVGFySFY1VFdqdTFXdTlXWGstb3pXUk1wWktTLWpnam44WWV6eGdvY0RMNVhkd2xNdlhzZkVnWkNUelB5OUswcncxY0UyNFJlRE9LUGlZMW5OOUxYY3Y3TEZSVFdlOHBWLXlSSlBDTmpvc3RybWdZRUVSdGd6cEdabV9VbHRwVEVOOXg4QVV2aFVw0gGyAUFVX3lxTE9fMjRSRm5PRnc3b21XYkVmSG1SZWo5dUE0cDhQLS1DYndFWENpTWstUlFsbFBvUlo5ZmFVVERqVVpSb1ZENi01TG5McmVsaFNSZ190T28wSHZraDZLSW1JVDItS0tUQzY0OGtyS01LaDA2cmtOWHg0ajhiQlRaWkYtZkVyUUlPbTI2cW5JSi1NX1o4ZEszMHpQYkp1T3JRNGNNcWljVUwtelpDOVhjVDhJdEE?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": 0.1,
-    "dolar30": -0.1
-   },
-   {
     "hora": "16:04",
     "titulo": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
     "fonte": "Folha",
@@ -841,7 +807,7 @@
      "DI"
     ],
     "tickers": [],
-    "ibov30": null,
+    "ibov30": 0.07,
     "dolar30": 0.04
    },
    {
@@ -854,73 +820,27 @@
      "WIN"
     ],
     "tickers": [],
+    "ibov30": 0.01,
+    "dolar30": -0.02
+   },
+   {
+    "hora": "16:54",
+    "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
     "ibov30": null,
-    "dolar30": null
+    "dolar30": 0.11
    }
   ]
  },
  "hoje": [
   {
-   "titulo": "Binance busca atrair investidor institucional no Brasil após obter licença de câmbio",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/crypto/binance-busca-atrair-investidor-institucional-no-brasil-apos-obter-licenca-de-cambio/",
-   "publicado": "2026-12-18T13:45-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petrobras: óleo de cozinha vai virar diesel coprocessado e combustível de aviação, diz Magda",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/petrobras-oleo-de-cozinha-vai-virar-diesel-coprocessado-e-combustivel-de-aviacao-diz-magda/",
-   "publicado": "2026-12-18T13:53-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Embraer e Saab renovam acordo para a produção de 16 caças Gripen no Brasil",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/embraer-saab-acordo-producao-cacas-gripen-brasil/",
-   "publicado": "2026-12-18T13:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EMBR3"
-   ]
-  },
-  {
-   "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "publicado": "2026-12-18T14:11-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/conta-de-luz-sobe-quase-o-dobro-da-inflacao-em-2026-apesar-de-alivios-temporarios.shtml",
-   "publicado": "2026-12-18T14:12-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
@@ -939,30 +859,6 @@
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa cai com revisão do PIB e Orçamento de 2027 no radar; dólar sobe",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
-   "publicado": "2026-12-18T15:19-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dívida em yuan e G20: o que a desdolarização não explica",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLS1VLUpRQUhIQmVrLXU1OGxJbXdPa0JZRGdkVGFySFY1VFdqdTFXdTlXWGstb3pXUk1wWktTLWpnam44WWV6eGdvY0RMNVhkd2xNdlhzZkVnWkNUelB5OUswcncxY0UyNFJlRE9LUGlZMW5OOUxYY3Y3TEZSVFdlOHBWLXlSSlBDTmpvc3RybWdZRUVSdGd6cEdabV9VbHRwVEVOOXg4QVV2aFVw0gGyAUFVX3lxTE9fMjRSRm5PRnc3b21XYkVmSG1SZWo5dUE0cDhQLS1DYndFWENpTWstUlFsbFBvUlo5ZmFVVERqVVpSb1ZENi01TG5McmVsaFNSZ190T28wSHZraDZLSW1JVDItS0tUQzY0OGtyS01LaDA2cmtOWHg0ajhiQlRaWkYtZkVyUUlPbTI2cW5JSi1NX1o4ZEszMHpQYkp1T3JRNGNNcWljVUwtelpDOVhjVDhJdEE?oc=5",
-   "publicado": "2026-12-18T15:35-03:00",
-   "impacto": "medio",
-   "ativos": [
     "WDO"
    ],
    "tickers": []
@@ -987,23 +883,69 @@
    "impacto": "alto",
    "ativos": [
     "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "publicado": "2026-12-18T16:54-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-18T16:41-03:00",
+ "atualizado_em": "2026-12-18T17:31-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
-  "Exame",
   "Folha"
  ],
  "noticias": [
+  {
+   "titulo": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "publicado": "2026-12-18T17:06-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "publicado": "2026-12-18T16:58-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "publicado": "2026-12-18T16:54-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
   {
    "titulo": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
    "fonte": "CNBC",
@@ -1028,30 +970,6 @@
    "tickers": []
   },
   {
-   "titulo": "Dívida em yuan e G20: o que a desdolarização não explica",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLS1VLUpRQUhIQmVrLXU1OGxJbXdPa0JZRGdkVGFySFY1VFdqdTFXdTlXWGstb3pXUk1wWktTLWpnam44WWV6eGdvY0RMNVhkd2xNdlhzZkVnWkNUelB5OUswcncxY0UyNFJlRE9LUGlZMW5OOUxYY3Y3TEZSVFdlOHBWLXlSSlBDTmpvc3RybWdZRUVSdGd6cEdabV9VbHRwVEVOOXg4QVV2aFVw0gGyAUFVX3lxTE9fMjRSRm5PRnc3b21XYkVmSG1SZWo5dUE0cDhQLS1DYndFWENpTWstUlFsbFBvUlo5ZmFVVERqVVpSb1ZENi01TG5McmVsaFNSZ190T28wSHZraDZLSW1JVDItS0tUQzY0OGtyS01LaDA2cmtOWHg0ajhiQlRaWkYtZkVyUUlPbTI2cW5JSi1NX1o4ZEszMHpQYkp1T3JRNGNNcWljVUwtelpDOVhjVDhJdEE?oc=5",
-   "publicado": "2026-12-18T15:35-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa cai com revisão do PIB e Orçamento de 2027 no radar; dólar sobe",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
-   "publicado": "2026-12-18T15:19-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
@@ -1068,78 +986,6 @@
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
    "publicado": "2026-12-18T14:50-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/conta-de-luz-sobe-quase-o-dobro-da-inflacao-em-2026-apesar-de-alivios-temporarios.shtml",
-   "publicado": "2026-12-18T14:12-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "publicado": "2026-12-18T14:11-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Embraer e Saab renovam acordo para a produção de 16 caças Gripen no Brasil",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/embraer-saab-acordo-producao-cacas-gripen-brasil/",
-   "publicado": "2026-12-18T13:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EMBR3"
-   ]
-  },
-  {
-   "titulo": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "publicado": "2026-12-18T13:57-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petrobras: óleo de cozinha vai virar diesel coprocessado e combustível de aviação, diz Magda",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/petrobras-oleo-de-cozinha-vai-virar-diesel-coprocessado-e-combustivel-de-aviacao-diz-magda/",
-   "publicado": "2026-12-18T13:53-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Binance busca atrair investidor institucional no Brasil após obter licença de câmbio",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/crypto/binance-busca-atrair-investidor-institucional-no-brasil-apos-obter-licenca-de-cambio/",
-   "publicado": "2026-12-18T13:45-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
