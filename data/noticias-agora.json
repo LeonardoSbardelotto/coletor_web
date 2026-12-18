@@ -1,80 +1,524 @@
 {
- "mercado": {},
+ "mercado": {
+  "data": "2026-12-18",
+  "atualizado_em": "2026-12-18T12:02-03:00",
+  "ibov": {
+   "anterior": 165026.19,
+   "pontos": [
+    [
+     "10:00",
+     164677.0
+    ],
+    [
+     "10:05",
+     164599.0
+    ],
+    [
+     "10:10",
+     164470.0
+    ],
+    [
+     "10:15",
+     164253.0
+    ],
+    [
+     "10:20",
+     163948.0
+    ],
+    [
+     "10:25",
+     163889.0
+    ],
+    [
+     "10:30",
+     163746.0
+    ],
+    [
+     "10:35",
+     163864.0
+    ],
+    [
+     "10:40",
+     163914.0
+    ],
+    [
+     "10:45",
+     164186.0
+    ],
+    [
+     "10:50",
+     164111.0
+    ],
+    [
+     "10:55",
+     164126.0
+    ],
+    [
+     "11:00",
+     164295.0
+    ],
+    [
+     "11:05",
+     164307.0
+    ],
+    [
+     "11:10",
+     164173.0
+    ],
+    [
+     "11:15",
+     163990.0
+    ],
+    [
+     "11:20",
+     164113.0
+    ],
+    [
+     "11:25",
+     163868.0
+    ],
+    [
+     "11:30",
+     164180.0
+    ],
+    [
+     "11:35",
+     163921.0
+    ],
+    [
+     "11:40",
+     164096.0
+    ],
+    [
+     "11:45",
+     164107.0
+    ],
+    [
+     "11:47",
+     164045.0
+    ]
+   ]
+  },
+  "dolar": {
+   "anterior": 5.6664,
+   "pontos": [
+    [
+     "09:00",
+     5.6703
+    ],
+    [
+     "09:05",
+     5.6755
+    ],
+    [
+     "09:10",
+     5.6792
+    ],
+    [
+     "09:15",
+     5.6797
+    ],
+    [
+     "09:20",
+     5.6797
+    ],
+    [
+     "09:25",
+     5.6807
+    ],
+    [
+     "09:30",
+     5.6795
+    ],
+    [
+     "09:35",
+     5.6805
+    ],
+    [
+     "09:40",
+     5.6735
+    ],
+    [
+     "09:45",
+     5.6809
+    ],
+    [
+     "09:50",
+     5.6761
+    ],
+    [
+     "09:55",
+     5.6841
+    ],
+    [
+     "10:00",
+     5.6796
+    ],
+    [
+     "10:05",
+     5.6753
+    ],
+    [
+     "10:10",
+     5.6781
+    ],
+    [
+     "10:15",
+     5.674
+    ],
+    [
+     "10:20",
+     5.6817
+    ],
+    [
+     "10:25",
+     5.6842
+    ],
+    [
+     "10:30",
+     5.6847
+    ],
+    [
+     "10:35",
+     5.6797
+    ],
+    [
+     "10:40",
+     5.6844
+    ],
+    [
+     "10:45",
+     5.6794
+    ],
+    [
+     "10:50",
+     5.6802
+    ],
+    [
+     "10:55",
+     5.6806
+    ],
+    [
+     "11:00",
+     5.675
+    ],
+    [
+     "11:05",
+     5.6818
+    ],
+    [
+     "11:10",
+     5.684
+    ],
+    [
+     "11:15",
+     5.6837
+    ],
+    [
+     "11:20",
+     5.677
+    ],
+    [
+     "11:25",
+     5.679
+    ],
+    [
+     "11:30",
+     5.6777
+    ],
+    [
+     "11:35",
+     5.683
+    ],
+    [
+     "11:40",
+     5.681
+    ],
+    [
+     "11:45",
+     5.6881
+    ],
+    [
+     "11:50",
+     5.6902
+    ],
+    [
+     "11:55",
+     5.6901
+    ],
+    [
+     "12:00",
+     5.6916
+    ],
+    [
+     "12:02",
+     5.6915
+    ]
+   ]
+  },
+  "marcadores": [
+   {
+    "hora": "09:46",
+    "titulo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos",
+    "fonte": "Estadão",
+    "url": "https://www.estadao.com.br/economia/banco-central-japao-eleva-juros-maior-nivel-31-anos/",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.12
+   },
+   {
+    "hora": "09:49",
+    "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": -0.12
+   },
+   {
+    "hora": "10:15",
+    "titulo": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
+    "fonte": "Money Times",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzdkMxS0JyTkFUeHVPdC1aeUo0eTZJek5tYWk2MjhFZGF2dUFBbFRlRHZpaHlrZWE3ZFhVZnBEWS11MERnano4WWJuVWJGNlFpTTI1dG1QS2hhVFktWkZpY25MNllCeEpETXN2Y1lsSQ?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "ibov30": -0.21,
+    "dolar30": 0.18
+   },
+   {
+    "hora": "10:39",
+    "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
+    "fonte": "Valor",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFlTRm1lOWpNOGZDM05qS2J1WTUzbG5GOHQzWjRkeGliZnhvcG1jVWdwRjNWTnhyaWZJQXh4R3NLa0sxbS1nSTdXMU5VRk5LVFY5blg5bnEtMUoyM3NrY2FxbDdFY2pLWWpIMDFLbmFmTldRTTlXRDk4X0Jmd1pDYTRlSGFqbGVCTV83Q0lQNi04YklsRTgtano4RlRBZXJGWG5UTE14MnJuYjJjbGZDN2pCRGJiS1QtZUJKUGFpYzluVG02aUlRYWNiUTgweTjSAd4BQVVfeXFMTktNQjJraW94OEdwZjlHcXI3bXhzemJTOUhKTUNkRV9GLUU2WUtLT01qdmY4MmJYY25oUy1DcWVud3dHSG5qa0gwenNxZnNpTGsyNzc5YzV0UDBHZGpLYkZGdWQ3b1FxQWxSVDhaUW9sT2lJay1jMWxMWm9qRTRwaDVaQjlEdnhnYWJVa3RrX3lkeFNYY3JfbW1aU0t4am82bGpUZ3pGNEpna2JNRUpJRUVOLXdqc2xtSEhSQkF5aFFXNGVYY080Uk5VMWVfYnMxMGhveWtfamUzRlp3OTNn?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "ibov30": 0.27,
+    "dolar30": 0.04
+   },
+   {
+    "hora": "11:00",
+    "titulo": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6dGRCUkR3S25TWWsxVXlfcGNRZDJIQk9NcVBCSVA0VFI5cXZraTRkQ09hcnN5NlYxNk0wRGlEMVVHRDU5REEtWjYxLVIwRWZGbERVakJCeTg2aFdwQ1lkYkpiQUIwSGpKVFFxSXhTN1pYSjlmYzJHadIBfkFVX3lxTE9NcnQ3eGRwRjBZUnV6dm1makFDUjI5MzVhNUJpazZJVjlPS2dpQjNMdUtmZG13THR5T3drR1o5clc5S2YwWi1uMXVXeVJFdnBnVU53M09ZUnY5VEJ6a3phTm1IUm1IWkpaa1RVRkRGM3pNRUF2d1c5WlY5UG0zZw?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": -0.26,
+    "dolar30": 0.07
+   },
+   {
+    "hora": "11:00",
+    "titulo": "CDI bateu todos os investimentos do Brasil em 2026. Vale deixar tudo nele em 2027?",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1l6bkF3aC1NQ3ZqS21zMDBHNkotRVg0WE1WWjBrVXNuVmt0bzBLb1lBNjZCR0FOMU5XNVV4UUZBSFNkRGIxdlRobmJTbE9CUDdld0lkUFBjc1poUU5MUFZLblBZNURXOHBrSTJWUEZYZ3NrT04zTjhtTkpCWmNjU0ZuaWt1M21tQjNsWjQtaFZDdGd0QkZycTg3OFRjdndqcUNTQkxXbUhMZlNvamk0ODVUOElwOTNOalA0dlFsTGpyZ9IBxwFBVV95cUxNQkNtYXI2TTdic25JM2JYQTlsX05vX09wenRYY0VpbDVrd01iMmZwX2dFZkVITWI1Y2ZhdVRaQklIWVdOcmlWUEk5YlJ2MmRycWVONnBuUzFEWGxKZW1xb3NQc3JOcDRweHkwQXFaZWwtb1AzdkJvUEZ0RUM1VW9UelBXemRRSGlpNXlMcF9jVm1uTTdmandSc2txYjhFZUFCZXNUUFBZNFBzTU53OFhtUlZYSnNkdC1nLUdRZnpjRUFhcnRKWFU4?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [
+     "VALE3"
+    ],
+    "ibov30": -0.26,
+    "dolar30": 0.07
+   },
+   {
+    "hora": "11:10",
+    "titulo": "Fundo do BTG arremata 650 km de estradas na Bahia",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/fundo-do-btg-arremata-650-km-de-estradas-na-bahia.shtml",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [
+     "BPAC11"
+    ],
+    "ibov30": -0.15,
+    "dolar30": -0.02
+   },
+   {
+    "hora": "11:12",
+    "titulo": "Ibovespa perde força com blue chips e cautela no Brasil e no exterior; dólar fica de lado",
+    "fonte": "Exame",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CSVBYT2JsaV9HdmR2RHdacXo3WUd3VkZhMWhiZktyajQ4cmwtVWlMd1JkLWJkZkpqM212SDEwMEstbnZET19EVVozRVh1Yl9wNGcyTml3ZTczcHBSbEVzcUFGTVpfNl9wWXdv?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": -0.05,
+    "dolar30": -0.05
+   },
+   {
+    "hora": "11:48",
+    "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": null
+   },
+   {
+    "hora": "12:00",
+    "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": null
+   }
+  ]
+ },
  "hoje": [
   {
-   "titulo": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-   "publicado": "2026-12-17T20:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Congresso derruba vetos a reajustes salariais de servidores uma semana após aprovar ajuste fiscal",
+   "titulo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/congresso-derruba-vetos-a-reajustes-salariais-de-servidores-uma-semana-apos-aprovar-ajuste-fiscal/",
-   "publicado": "2026-12-17T20:19-03:00",
-   "impacto": "medio",
+   "url": "https://www.estadao.com.br/economia/banco-central-japao-eleva-juros-maior-nivel-31-anos/",
+   "publicado": "2026-12-18T09:46-03:00",
+   "impacto": "alto",
    "ativos": [
+    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "publicado": "2026-12-17T21:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/",
-   "publicado": "2026-12-17T22:35-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Varejo tem 5 das 20 empresas mais diversas do país; Petrobras lidera ranking",
+   "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/varejo-tem-5-das-20-empresas-mais-diversas-do-pais-petrobras-lidera-ranking.shtml",
-   "publicado": "2026-12-17T23:00-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml",
+   "publicado": "2026-12-18T09:49-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "DI"
+    "WDO"
    ],
-   "tickers": [
-    "PETR4"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Renner é destaque em promoção da diversidade pela 1ª vez no Datafolha",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/renner-e-destaque-em-promocao-da-diversidade-pela-1a-vez-no-datafolha.shtml",
-   "publicado": "2026-12-17T23:00-03:00",
+   "titulo": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzdkMxS0JyTkFUeHVPdC1aeUo0eTZJek5tYWk2MjhFZGF2dUFBbFRlRHZpaHlrZWE3ZFhVZnBEWS11MERnano4WWJuVWJGNlFpTTI1dG1QS2hhVFktWkZpY25MNllCeEpETXN2Y1lsSQ?oc=5",
+   "publicado": "2026-12-18T10:15-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFlTRm1lOWpNOGZDM05qS2J1WTUzbG5GOHQzWjRkeGliZnhvcG1jVWdwRjNWTnhyaWZJQXh4R3NLa0sxbS1nSTdXMU5VRk5LVFY5blg5bnEtMUoyM3NrY2FxbDdFY2pLWWpIMDFLbmFmTldRTTlXRDk4X0Jmd1pDYTRlSGFqbGVCTV83Q0lQNi04YklsRTgtano4RlRBZXJGWG5UTE14MnJuYjJjbGZDN2pCRGJiS1QtZUJKUGFpYzluVG02aUlRYWNiUTgweTjSAd4BQVVfeXFMTktNQjJraW94OEdwZjlHcXI3bXhzemJTOUhKTUNkRV9GLUU2WUtLT01qdmY4MmJYY25oUy1DcWVud3dHSG5qa0gwenNxZnNpTGsyNzc5YzV0UDBHZGpLYkZGdWQ3b1FxQWxSVDhaUW9sT2lJay1jMWxMWm9qRTRwaDVaQjlEdnhnYWJVa3RrX3lkeFNYY3JfbW1aU0t4am82bGpUZ3pGNEpna2JNRUpJRUVOLXdqc2xtSEhSQkF5aFFXNGVYY080Uk5VMWVfYnMxMGhveWtfamUzRlp3OTNn?oc=5",
+   "publicado": "2026-12-18T10:39-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6dGRCUkR3S25TWWsxVXlfcGNRZDJIQk9NcVBCSVA0VFI5cXZraTRkQ09hcnN5NlYxNk0wRGlEMVVHRDU5REEtWjYxLVIwRWZGbERVakJCeTg2aFdwQ1lkYkpiQUIwSGpKVFFxSXhTN1pYSjlmYzJHadIBfkFVX3lxTE9NcnQ3eGRwRjBZUnV6dm1makFDUjI5MzVhNUJpazZJVjlPS2dpQjNMdUtmZG13THR5T3drR1o5clc5S2YwWi1uMXVXeVJFdnBnVU53M09ZUnY5VEJ6a3phTm1IUm1IWkpaa1RVRkRGM3pNRUF2d1c5WlY5UG0zZw?oc=5",
+   "publicado": "2026-12-18T11:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "CDI bateu todos os investimentos do Brasil em 2026. Vale deixar tudo nele em 2027?",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1l6bkF3aC1NQ3ZqS21zMDBHNkotRVg0WE1WWjBrVXNuVmt0bzBLb1lBNjZCR0FOMU5XNVV4UUZBSFNkRGIxdlRobmJTbE9CUDdld0lkUFBjc1poUU5MUFZLblBZNURXOHBrSTJWUEZYZ3NrT04zTjhtTkpCWmNjU0ZuaWt1M21tQjNsWjQtaFZDdGd0QkZycTg3OFRjdndqcUNTQkxXbUhMZlNvamk0ODVUOElwOTNOalA0dlFsTGpyZ9IBxwFBVV95cUxNQkNtYXI2TTdic25JM2JYQTlsX05vX09wenRYY0VpbDVrd01iMmZwX2dFZkVITWI1Y2ZhdVRaQklIWVdOcmlWUEk5YlJ2MmRycWVONnBuUzFEWGxKZW1xb3NQc3JOcDRweHkwQXFaZWwtb1AzdkJvUEZ0RUM1VW9UelBXemRRSGlpNXlMcF9jVm1uTTdmandSc2txYjhFZUFCZXNUUFBZNFBzTU53OFhtUlZYSnNkdC1nLUdRZnpjRUFhcnRKWFU4?oc=5",
+   "publicado": "2026-12-18T11:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "LREN3"
+    "VALE3"
    ]
+  },
+  {
+   "titulo": "Fundo do BTG arremata 650 km de estradas na Bahia",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/fundo-do-btg-arremata-650-km-de-estradas-na-bahia.shtml",
+   "publicado": "2026-12-18T11:10-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BPAC11"
+   ]
+  },
+  {
+   "titulo": "Ibovespa perde força com blue chips e cautela no Brasil e no exterior; dólar fica de lado",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CSVBYT2JsaV9HdmR2RHdacXo3WUd3VkZhMWhiZktyajQ4cmwtVWlMd1JkLWJkZkpqM212SDEwMEstbnZET19EVVozRVh1Yl9wNGcyTml3ZTczcHBSbEVzcUFGTVpfNl9wWXdv?oc=5",
+   "publicado": "2026-12-18T11:12-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "publicado": "2026-12-18T11:48-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+   "publicado": "2026-12-18T12:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-17T23:03-03:00",
+ "atualizado_em": "2026-12-18T12:02-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -82,78 +526,140 @@
   "CNBC",
   "CNN Brasil",
   "Estadão",
+  "Exame",
   "Folha",
-  "InfoMoney"
+  "InfoMoney",
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Varejo tem 5 das 20 empresas mais diversas do país; Petrobras lidera ranking",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/varejo-tem-5-das-20-empresas-mais-diversas-do-pais-petrobras-lidera-ranking.shtml",
-   "publicado": "2026-12-17T23:00-03:00",
+   "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+   "publicado": "2026-12-18T12:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "publicado": "2026-12-18T11:48-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa perde força com blue chips e cautela no Brasil e no exterior; dólar fica de lado",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CSVBYT2JsaV9HdmR2RHdacXo3WUd3VkZhMWhiZktyajQ4cmwtVWlMd1JkLWJkZkpqM212SDEwMEstbnZET19EVVozRVh1Yl9wNGcyTml3ZTczcHBSbEVzcUFGTVpfNl9wWXdv?oc=5",
+   "publicado": "2026-12-18T11:12-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "DI"
+    "WDO"
    ],
-   "tickers": [
-    "PETR4"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Renner é destaque em promoção da diversidade pela 1ª vez no Datafolha",
+   "titulo": "Fundo do BTG arremata 650 km de estradas na Bahia",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/renner-e-destaque-em-promocao-da-diversidade-pela-1a-vez-no-datafolha.shtml",
-   "publicado": "2026-12-17T23:00-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/fundo-do-btg-arremata-650-km-de-estradas-na-bahia.shtml",
+   "publicado": "2026-12-18T11:10-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "LREN3"
+    "BPAC11"
    ]
   },
   {
-   "titulo": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/",
-   "publicado": "2026-12-17T22:35-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "titulo": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "publicado": "2026-12-17T21:00-03:00",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "publicado": "2026-12-18T11:05-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Congresso derruba vetos a reajustes salariais de servidores uma semana após aprovar ajuste fiscal",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/congresso-derruba-vetos-a-reajustes-salariais-de-servidores-uma-semana-apos-aprovar-ajuste-fiscal/",
-   "publicado": "2026-12-17T20:19-03:00",
+   "titulo": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6dGRCUkR3S25TWWsxVXlfcGNRZDJIQk9NcVBCSVA0VFI5cXZraTRkQ09hcnN5NlYxNk0wRGlEMVVHRDU5REEtWjYxLVIwRWZGbERVakJCeTg2aFdwQ1lkYkpiQUIwSGpKVFFxSXhTN1pYSjlmYzJHadIBfkFVX3lxTE9NcnQ3eGRwRjBZUnV6dm1makFDUjI5MzVhNUJpazZJVjlPS2dpQjNMdUtmZG13THR5T3drR1o5clc5S2YwWi1uMXVXeVJFdnBnVU53M09ZUnY5VEJ6a3phTm1IUm1IWkpaa1RVRkRGM3pNRUF2d1c5WlY5UG0zZw?oc=5",
+   "publicado": "2026-12-18T11:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-   "publicado": "2026-12-17T20:15-03:00",
+   "titulo": "CDI bateu todos os investimentos do Brasil em 2026. Vale deixar tudo nele em 2027?",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1l6bkF3aC1NQ3ZqS21zMDBHNkotRVg0WE1WWjBrVXNuVmt0bzBLb1lBNjZCR0FOMU5XNVV4UUZBSFNkRGIxdlRobmJTbE9CUDdld0lkUFBjc1poUU5MUFZLblBZNURXOHBrSTJWUEZYZ3NrT04zTjhtTkpCWmNjU0ZuaWt1M21tQjNsWjQtaFZDdGd0QkZycTg3OFRjdndqcUNTQkxXbUhMZlNvamk0ODVUOElwOTNOalA0dlFsTGpyZ9IBxwFBVV95cUxNQkNtYXI2TTdic25JM2JYQTlsX05vX09wenRYY0VpbDVrd01iMmZwX2dFZkVITWI1Y2ZhdVRaQklIWVdOcmlWUEk5YlJ2MmRycWVONnBuUzFEWGxKZW1xb3NQc3JOcDRweHkwQXFaZWwtb1AzdkJvUEZ0RUM1VW9UelBXemRRSGlpNXlMcF9jVm1uTTdmandSc2txYjhFZUFCZXNUUFBZNFBzTU53OFhtUlZYSnNkdC1nLUdRZnpjRUFhcnRKWFU4?oc=5",
+   "publicado": "2026-12-18T11:00-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
+   ],
+   "tickers": [
+    "VALE3"
+   ]
+  },
+  {
+   "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFlTRm1lOWpNOGZDM05qS2J1WTUzbG5GOHQzWjRkeGliZnhvcG1jVWdwRjNWTnhyaWZJQXh4R3NLa0sxbS1nSTdXMU5VRk5LVFY5blg5bnEtMUoyM3NrY2FxbDdFY2pLWWpIMDFLbmFmTldRTTlXRDk4X0Jmd1pDYTRlSGFqbGVCTV83Q0lQNi04YklsRTgtano4RlRBZXJGWG5UTE14MnJuYjJjbGZDN2pCRGJiS1QtZUJKUGFpYzluVG02aUlRYWNiUTgweTjSAd4BQVVfeXFMTktNQjJraW94OEdwZjlHcXI3bXhzemJTOUhKTUNkRV9GLUU2WUtLT01qdmY4MmJYY25oUy1DcWVud3dHSG5qa0gwenNxZnNpTGsyNzc5YzV0UDBHZGpLYkZGdWQ3b1FxQWxSVDhaUW9sT2lJay1jMWxMWm9qRTRwaDVaQjlEdnhnYWJVa3RrX3lkeFNYY3JfbW1aU0t4am82bGpUZ3pGNEpna2JNRUpJRUVOLXdqc2xtSEhSQkF5aFFXNGVYY080Uk5VMWVfYnMxMGhveWtfamUzRlp3OTNn?oc=5",
+   "publicado": "2026-12-18T10:39-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzdkMxS0JyTkFUeHVPdC1aeUo0eTZJek5tYWk2MjhFZGF2dUFBbFRlRHZpaHlrZWE3ZFhVZnBEWS11MERnano4WWJuVWJGNlFpTTI1dG1QS2hhVFktWkZpY25MNllCeEpETXN2Y1lsSQ?oc=5",
+   "publicado": "2026-12-18T10:15-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml",
+   "publicado": "2026-12-18T09:49-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/banco-central-japao-eleva-juros-maior-nivel-31-anos/",
+   "publicado": "2026-12-18T09:46-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
    ],
    "tickers": []
   }
