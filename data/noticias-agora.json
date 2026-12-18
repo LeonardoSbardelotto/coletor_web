@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-18",
-  "atualizado_em": "2026-12-18T12:02-03:00",
+  "atualizado_em": "2026-12-18T12:46-03:00",
   "ibov": {
    "anterior": 165026.19,
    "pontos": [
@@ -91,11 +91,47 @@
     ],
     [
      "11:45",
-     164107.0
+     163836.0
     ],
     [
-     "11:47",
-     164045.0
+     "11:50",
+     163774.0
+    ],
+    [
+     "11:55",
+     163849.0
+    ],
+    [
+     "12:00",
+     163968.0
+    ],
+    [
+     "12:05",
+     164261.0
+    ],
+    [
+     "12:10",
+     164207.0
+    ],
+    [
+     "12:15",
+     164237.0
+    ],
+    [
+     "12:20",
+     164420.0
+    ],
+    [
+     "12:25",
+     164421.0
+    ],
+    [
+     "12:30",
+     164554.0
+    ],
+    [
+     "12:31",
+     164605.0
     ]
    ]
   },
@@ -248,32 +284,54 @@
     ],
     [
      "12:00",
-     5.6916
+     5.69
     ],
     [
-     "12:02",
-     5.6915
+     "12:05",
+     5.6822
+    ],
+    [
+     "12:10",
+     5.6842
+    ],
+    [
+     "12:15",
+     5.683
+    ],
+    [
+     "12:20",
+     5.6846
+    ],
+    [
+     "12:25",
+     5.6811
+    ],
+    [
+     "12:30",
+     5.6756
+    ],
+    [
+     "12:35",
+     5.6747
+    ],
+    [
+     "12:40",
+     5.6777
+    ],
+    [
+     "12:45",
+     5.6782
+    ],
+    [
+     "12:46",
+     5.6762
     ]
    ]
   },
   "marcadores": [
    {
-    "hora": "09:46",
-    "titulo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos",
-    "fonte": "Estadão",
-    "url": "https://www.estadao.com.br/economia/banco-central-japao-eleva-juros-maior-nivel-31-anos/",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": -0.12
-   },
-   {
     "hora": "09:49",
-    "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
+    "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar oscila",
     "fonte": "Folha",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml",
     "impacto": "alto",
@@ -284,32 +342,6 @@
     "tickers": [],
     "ibov30": null,
     "dolar30": -0.12
-   },
-   {
-    "hora": "10:15",
-    "titulo": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzdkMxS0JyTkFUeHVPdC1aeUo0eTZJek5tYWk2MjhFZGF2dUFBbFRlRHZpaHlrZWE3ZFhVZnBEWS11MERnano4WWJuVWJGNlFpTTI1dG1QS2hhVFktWkZpY25MNllCeEpETXN2Y1lsSQ?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": -0.21,
-    "dolar30": 0.18
-   },
-   {
-    "hora": "10:39",
-    "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFlTRm1lOWpNOGZDM05qS2J1WTUzbG5GOHQzWjRkeGliZnhvcG1jVWdwRjNWTnhyaWZJQXh4R3NLa0sxbS1nSTdXMU5VRk5LVFY5blg5bnEtMUoyM3NrY2FxbDdFY2pLWWpIMDFLbmFmTldRTTlXRDk4X0Jmd1pDYTRlSGFqbGVCTV83Q0lQNi04YklsRTgtano4RlRBZXJGWG5UTE14MnJuYjJjbGZDN2pCRGJiS1QtZUJKUGFpYzluVG02aUlRYWNiUTgweTjSAd4BQVVfeXFMTktNQjJraW94OEdwZjlHcXI3bXhzemJTOUhKTUNkRV9GLUU2WUtLT01qdmY4MmJYY25oUy1DcWVud3dHSG5qa0gwenNxZnNpTGsyNzc5YzV0UDBHZGpLYkZGdWQ3b1FxQWxSVDhaUW9sT2lJay1jMWxMWm9qRTRwaDVaQjlEdnhnYWJVa3RrX3lkeFNYY3JfbW1aU0t4am82bGpUZ3pGNEpna2JNRUpJRUVOLXdqc2xtSEhSQkF5aFFXNGVYY080Uk5VMWVfYnMxMGhveWtfamUzRlp3OTNn?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": 0.27,
-    "dolar30": 0.04
    },
    {
     "hora": "11:00",
@@ -369,6 +401,19 @@
     "dolar30": -0.05
    },
    {
+    "hora": "11:29",
+    "titulo": "Bitcoin hoje: dólar perde força, criptomoedas disparam, mas ameaça dos juros continua no radar",
+    "fonte": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjhwVE02M1NGNTZVNVlOeFhpVmdicjhZa0N0SkhDVkFCNnEzZkM1U3J5eEZvQy1FbVp1djBHOGN1SGJlakF0Q19leElTNHNXWHo3WDVHUTVuRVpzLU1oMXRCaWp4MmNQV3MxTzlOeFZNQUdMWjV4Sm1raDVwdlJUQ0FIR09MMnBMMVFpWlZ6U2RCX1JHeFVXdmdVQVpqcmxQajhQTXJxVDJHQW9QQlUzR1BUTVpMQQ?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": -0.01,
+    "dolar30": 0.2
+   },
+   {
     "hora": "11:48",
     "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "fonte": "CNBC",
@@ -379,39 +424,28 @@
      "DI"
     ],
     "tickers": [],
-    "ibov30": null,
-    "dolar30": null
+    "ibov30": 0.24,
+    "dolar30": -0.09
    },
    {
-    "hora": "12:00",
-    "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+    "hora": "12:02",
+    "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
     "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-    "impacto": "medio",
+    "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+    "impacto": "alto",
     "ativos": [
-     "WIN"
+     "WDO",
+     "DI"
     ],
     "tickers": [],
-    "ibov30": null,
-    "dolar30": null
+    "ibov30": 0.36,
+    "dolar30": -0.25
    }
   ]
  },
  "hoje": [
   {
-   "titulo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/banco-central-japao-eleva-juros-maior-nivel-31-anos/",
-   "publicado": "2026-12-18T09:46-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
+   "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar oscila",
    "fonte": "Folha",
    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml",
    "publicado": "2026-12-18T09:49-03:00",
@@ -419,28 +453,6 @@
    "ativos": [
     "WIN",
     "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzdkMxS0JyTkFUeHVPdC1aeUo0eTZJek5tYWk2MjhFZGF2dUFBbFRlRHZpaHlrZWE3ZFhVZnBEWS11MERnano4WWJuVWJGNlFpTTI1dG1QS2hhVFktWkZpY25MNllCeEpETXN2Y1lsSQ?oc=5",
-   "publicado": "2026-12-18T10:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFlTRm1lOWpNOGZDM05qS2J1WTUzbG5GOHQzWjRkeGliZnhvcG1jVWdwRjNWTnhyaWZJQXh4R3NLa0sxbS1nSTdXMU5VRk5LVFY5blg5bnEtMUoyM3NrY2FxbDdFY2pLWWpIMDFLbmFmTldRTTlXRDk4X0Jmd1pDYTRlSGFqbGVCTV83Q0lQNi04YklsRTgtano4RlRBZXJGWG5UTE14MnJuYjJjbGZDN2pCRGJiS1QtZUJKUGFpYzluVG02aUlRYWNiUTgweTjSAd4BQVVfeXFMTktNQjJraW94OEdwZjlHcXI3bXhzemJTOUhKTUNkRV9GLUU2WUtLT01qdmY4MmJYY25oUy1DcWVud3dHSG5qa0gwenNxZnNpTGsyNzc5YzV0UDBHZGpLYkZGdWQ3b1FxQWxSVDhaUW9sT2lJay1jMWxMWm9qRTRwaDVaQjlEdnhnYWJVa3RrX3lkeFNYY3JfbW1aU0t4am82bGpUZ3pGNEpna2JNRUpJRUVOLXdqc2xtSEhSQkF5aFFXNGVYY080Uk5VMWVfYnMxMGhveWtfamUzRlp3OTNn?oc=5",
-   "publicado": "2026-12-18T10:39-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
    ],
    "tickers": []
   },
@@ -494,6 +506,17 @@
    "tickers": []
   },
   {
+   "titulo": "Bitcoin hoje: dólar perde força, criptomoedas disparam, mas ameaça dos juros continua no radar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjhwVE02M1NGNTZVNVlOeFhpVmdicjhZa0N0SkhDVkFCNnEzZkM1U3J5eEZvQy1FbVp1djBHOGN1SGJlakF0Q19leElTNHNXWHo3WDVHUTVuRVpzLU1oMXRCaWp4MmNQV3MxTzlOeFZNQUdMWjV4Sm1raDVwdlJUQ0FIR09MMnBMMVFpWlZ6U2RCX1JHeFVXdmdVQVpqcmxQajhQTXJxVDJHQW9QQlUzR1BUTVpMQQ?oc=5",
+   "publicado": "2026-12-18T11:29-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
    "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -506,19 +529,20 @@
    "tickers": []
   },
   {
-   "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "publicado": "2026-12-18T12:00-03:00",
-   "impacto": "medio",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "publicado": "2026-12-18T12:02-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
+    "WDO",
+    "DI"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-18T12:02-03:00",
+ "atualizado_em": "2026-12-18T12:46-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -528,19 +552,18 @@
   "Estadão",
   "Exame",
   "Folha",
-  "InfoMoney",
-  "Money Times",
-  "Valor"
+  "InfoMoney"
  ],
  "noticias": [
   {
-   "titulo": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+   "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "publicado": "2026-12-18T12:00-03:00",
-   "impacto": "medio",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "publicado": "2026-12-18T12:02-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
+    "WDO",
+    "DI"
    ],
    "tickers": []
   },
@@ -553,6 +576,17 @@
    "ativos": [
     "WDO",
     "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bitcoin hoje: dólar perde força, criptomoedas disparam, mas ameaça dos juros continua no radar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjhwVE02M1NGNTZVNVlOeFhpVmdicjhZa0N0SkhDVkFCNnEzZkM1U3J5eEZvQy1FbVp1djBHOGN1SGJlakF0Q19leElTNHNXWHo3WDVHUTVuRVpzLU1oMXRCaWp4MmNQV3MxTzlOeFZNQUdMWjV4Sm1raDVwdlJUQ0FIR09MMnBMMVFpWlZ6U2RCX1JHeFVXdmdVQVpqcmxQajhQTXJxVDJHQW9QQlUzR1BUTVpMQQ?oc=5",
+   "publicado": "2026-12-18T11:29-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
    ],
    "tickers": []
   },
@@ -618,29 +652,7 @@
    ]
   },
   {
-   "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFlTRm1lOWpNOGZDM05qS2J1WTUzbG5GOHQzWjRkeGliZnhvcG1jVWdwRjNWTnhyaWZJQXh4R3NLa0sxbS1nSTdXMU5VRk5LVFY5blg5bnEtMUoyM3NrY2FxbDdFY2pLWWpIMDFLbmFmTldRTTlXRDk4X0Jmd1pDYTRlSGFqbGVCTV83Q0lQNi04YklsRTgtano4RlRBZXJGWG5UTE14MnJuYjJjbGZDN2pCRGJiS1QtZUJKUGFpYzluVG02aUlRYWNiUTgweTjSAd4BQVVfeXFMTktNQjJraW94OEdwZjlHcXI3bXhzemJTOUhKTUNkRV9GLUU2WUtLT01qdmY4MmJYY25oUy1DcWVud3dHSG5qa0gwenNxZnNpTGsyNzc5YzV0UDBHZGpLYkZGdWQ3b1FxQWxSVDhaUW9sT2lJay1jMWxMWm9qRTRwaDVaQjlEdnhnYWJVa3RrX3lkeFNYY3JfbW1aU0t4am82bGpUZ3pGNEpna2JNRUpJRUVOLXdqc2xtSEhSQkF5aFFXNGVYY080Uk5VMWVfYnMxMGhveWtfamUzRlp3OTNn?oc=5",
-   "publicado": "2026-12-18T10:39-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzdkMxS0JyTkFUeHVPdC1aeUo0eTZJek5tYWk2MjhFZGF2dUFBbFRlRHZpaHlrZWE3ZFhVZnBEWS11MERnano4WWJuVWJGNlFpTTI1dG1QS2hhVFktWkZpY25MNllCeEpETXN2Y1lsSQ?oc=5",
-   "publicado": "2026-12-18T10:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
+   "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar oscila",
    "fonte": "Folha",
    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml",
    "publicado": "2026-12-18T09:49-03:00",
@@ -648,18 +660,6 @@
    "ativos": [
     "WIN",
     "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Banco Central do Japão eleva taxa básica de juros para cerca de 1,5%, maior nível em 31 anos",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/banco-central-japao-eleva-juros-maior-nivel-31-anos/",
-   "publicado": "2026-12-18T09:46-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
    ],
    "tickers": []
   }
