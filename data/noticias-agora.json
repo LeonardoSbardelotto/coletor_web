@@ -1,20 +1,8 @@
 {
  "mercado": {},
- "hoje": [
-  {
-   "titulo": "A elevação das expectativas de inflação desafia a política monetária",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
-   "publicado": "2026-12-19T17:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  }
- ],
+ "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-19T19:08-03:00",
+ "atualizado_em": "2026-12-19T20:51-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -23,17 +11,5 @@
   "Estadão",
   "Folha"
  ],
- "noticias": [
-  {
-   "titulo": "A elevação das expectativas de inflação desafia a política monetária",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
-   "publicado": "2026-12-19T17:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  }
- ]
+ "noticias": []
 }
