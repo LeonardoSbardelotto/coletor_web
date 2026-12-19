@@ -2,17 +2,6 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "publicado": "2026-12-19T15:19-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "A elevação das expectativas de inflação desafia a política monetária",
    "fonte": "Estadão",
    "url": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
@@ -25,7 +14,7 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-19T18:09-03:00",
+ "atualizado_em": "2026-12-19T19:08-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -43,17 +32,6 @@
    "impacto": "medio",
    "ativos": [
     "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "publicado": "2026-12-19T15:19-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
    ],
    "tickers": []
   }
