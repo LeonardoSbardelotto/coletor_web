@@ -2,35 +2,10 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Ibovespa fecha estável com sessão de baixa liquidez e fiscal no radar; dólar cai na semana",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
-   "publicado": "2026-12-18T21:06-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Santander muda de lado e vê na XP uma oportunidade antes da queda da Selic",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUnQ3YTFNMDRsNWhhcXNfcXE2SUJUSjZSWFNISktsRXNTOG12VnR4S21SbWhOSzRxY3ZSTGg4NVBUU2ZaSWg4OW1sbENhWWJlSU43YXo3bUVoUXhzZkNfNHBScUxibXRZLVpVdHpZeFV1VGJ1V2lOcHlRdmJPeWVaaS1KaHlHaHJkM0pDTEw4dVpSWTJBMlhxalVleGlMUlZGQ1h4MEN1U09aa3BaaVJrNFpocHlCWXVzRTVGblFMTjFPb0NLTkdIMVJYRTM5Qndyd3c?oc=5",
-   "publicado": "2026-12-18T21:06-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
-   "publicado": "2026-12-18T21:42-03:00",
+   "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+   "publicado": "2026-12-19T08:09-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -38,11 +13,22 @@
    "tickers": []
   },
   {
-   "titulo": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+   "titulo": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
-   "publicado": "2026-12-18T22:00-03:00",
-   "impacto": "alto",
+   "url": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/",
+   "publicado": "2026-12-19T08:58-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "publicado": "2026-12-19T09:00-03:00",
+   "impacto": "medio",
    "ativos": [
     "DI"
    ],
@@ -50,33 +36,21 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-18T23:06-03:00",
+ "atualizado_em": "2026-12-19T10:42-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
   "Folha"
  ],
  "noticias": [
   {
-   "titulo": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
-   "publicado": "2026-12-18T22:00-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
-   "publicado": "2026-12-18T21:42-03:00",
+   "titulo": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+   "publicado": "2026-12-19T09:00-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -84,26 +58,23 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa fecha estável com sessão de baixa liquidez e fiscal no radar; dólar cai na semana",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
-   "publicado": "2026-12-18T21:06-03:00",
-   "impacto": "alto",
+   "titulo": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/",
+   "publicado": "2026-12-19T08:58-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Santander muda de lado e vê na XP uma oportunidade antes da queda da Selic",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUnQ3YTFNMDRsNWhhcXNfcXE2SUJUSjZSWFNISktsRXNTOG12VnR4S21SbWhOSzRxY3ZSTGg4NVBUU2ZaSWg4OW1sbENhWWJlSU43YXo3bUVoUXhzZkNfNHBScUxibXRZLVpVdHpZeFV1VGJ1V2lOcHlRdmJPeWVaaS1KaHlHaHJkM0pDTEw4dVpSWTJBMlhxalVleGlMUlZGQ1h4MEN1U09aa3BaaVJrNFpocHlCWXVzRTVGblFMTjFPb0NLTkdIMVJYRTM5Qndyd3c?oc=5",
-   "publicado": "2026-12-18T21:06-03:00",
-   "impacto": "alto",
+   "titulo": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+   "publicado": "2026-12-19T08:09-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WDO",
     "DI"
    ],
    "tickers": []
