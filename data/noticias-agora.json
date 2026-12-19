@@ -1,8 +1,20 @@
 {
  "mercado": {},
- "hoje": [],
+ "hoje": [
+  {
+   "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "publicado": "2026-12-19T15:19-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  }
+ ],
  "enviadas": [],
- "atualizado_em": "2026-12-19T14:56-03:00",
+ "atualizado_em": "2026-12-19T16:06-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -13,22 +25,21 @@
  ],
  "noticias": [
   {
-   "titulo": "Nike patina na recuperação, perde espaço na China e vê crise se aprofundar",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/nike-patina-na-recuperacao-perde-espaco-na-china-e-ve-crise-se-aprofundar/",
-   "publicado": "2026-12-19T13:39-03:00",
+   "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "publicado": "2026-12-19T15:19-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO"
+    "WIN"
    ],
    "tickers": []
   },
   {
-   "titulo": "Taiwan rebate falas de Trump sobre chips 'fabricados na China'",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/taiwan-rebate-falas-de-trump-sobre-chips-fabricados-na-china.shtml",
-   "publicado": "2026-12-19T12:00-03:00",
+   "titulo": "Nike patina na recuperação, perde espaço na China e vê crise se aprofundar",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/nike-patina-na-recuperacao-perde-espaco-na-china-e-ve-crise-se-aprofundar/",
+   "publicado": "2026-12-19T13:39-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
