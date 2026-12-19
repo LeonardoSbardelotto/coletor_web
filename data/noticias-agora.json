@@ -1,66 +1,38 @@
 {
  "mercado": {},
- "hoje": [
-  {
-   "titulo": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "publicado": "2026-12-19T09:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV3JWZXY2dTlTVnZKd1BpNWlMT2ROaExJVUFrZHZ1R2I3LVlYX2tIenZWeWUxLTlldVliQlZEOGZYTTg0Ylo4eEJtdVd1OTRYQmp2TlM3WFdfREYyWVNXLUxKclJ1TTFPYjE3OFEzNFp3dXNSanQ0YS01TTFzLVJ4VUF6UWpOZXh4Wl9sNm0zQjVXQ3E4Z0J0bGlkSl9jN1p4QzhpOEs4VjNDM1FhM25IRi1FdkdEUktPQ3pWU1pjYmZXbmVrejk1SlQzZkNiaTktMldiZmJVY0llVWpRUU1UTw?oc=5",
-   "publicado": "2026-12-19T11:50-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "AXIA3",
-    "ITUB4"
-   ]
-  }
- ],
+ "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-19T11:59-03:00",
+ "atualizado_em": "2026-12-19T14:56-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha",
-  "Money Times"
+  "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV3JWZXY2dTlTVnZKd1BpNWlMT2ROaExJVUFrZHZ1R2I3LVlYX2tIenZWeWUxLTlldVliQlZEOGZYTTg0Ylo4eEJtdVd1OTRYQmp2TlM3WFdfREYyWVNXLUxKclJ1TTFPYjE3OFEzNFp3dXNSanQ0YS01TTFzLVJ4VUF6UWpOZXh4Wl9sNm0zQjVXQ3E4Z0J0bGlkSl9jN1p4QzhpOEs4VjNDM1FhM25IRi1FdkdEUktPQ3pWU1pjYmZXbmVrejk1SlQzZkNiaTktMldiZmJVY0llVWpRUU1UTw?oc=5",
-   "publicado": "2026-12-19T11:50-03:00",
+   "titulo": "Nike patina na recuperação, perde espaço na China e vê crise se aprofundar",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/nike-patina-na-recuperacao-perde-espaco-na-china-e-ve-crise-se-aprofundar/",
+   "publicado": "2026-12-19T13:39-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "WIN",
+    "WDO"
    ],
-   "tickers": [
-    "AXIA3",
-    "ITUB4"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "publicado": "2026-12-19T09:00-03:00",
+   "titulo": "Taiwan rebate falas de Trump sobre chips 'fabricados na China'",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/taiwan-rebate-falas-de-trump-sobre-chips-fabricados-na-china.shtml",
+   "publicado": "2026-12-19T12:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   }
