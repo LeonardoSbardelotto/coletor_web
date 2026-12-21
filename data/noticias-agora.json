@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-21",
-  "atualizado_em": "2026-12-21T14:48-03:00",
+  "atualizado_em": "2026-12-21T15:57-03:00",
   "ibov": {
    "anterior": 165061.4,
    "pontos": [
@@ -223,11 +223,67 @@
     ],
     [
      "14:30",
-     166775.0
+     166739.0
     ],
     [
-     "14:33",
-     166772.0
+     "14:35",
+     166731.0
+    ],
+    [
+     "14:40",
+     166660.0
+    ],
+    [
+     "14:45",
+     166677.0
+    ],
+    [
+     "14:50",
+     166596.0
+    ],
+    [
+     "14:55",
+     166694.0
+    ],
+    [
+     "15:00",
+     166707.0
+    ],
+    [
+     "15:05",
+     166693.0
+    ],
+    [
+     "15:10",
+     166603.0
+    ],
+    [
+     "15:15",
+     166414.0
+    ],
+    [
+     "15:20",
+     166511.0
+    ],
+    [
+     "15:25",
+     166495.0
+    ],
+    [
+     "15:30",
+     166333.0
+    ],
+    [
+     "15:35",
+     166507.0
+    ],
+    [
+     "15:40",
+     166619.0
+    ],
+    [
+     "15:42",
+     166619.0
     ]
    ]
   },
@@ -512,56 +568,71 @@
     ],
     [
      "14:45",
-     5.6722
+     5.673
     ],
     [
-     "14:48",
-     5.6727
+     "14:50",
+     5.6721
+    ],
+    [
+     "14:55",
+     5.672
+    ],
+    [
+     "15:00",
+     5.6712
+    ],
+    [
+     "15:05",
+     5.6726
+    ],
+    [
+     "15:10",
+     5.6725
+    ],
+    [
+     "15:15",
+     5.6765
+    ],
+    [
+     "15:20",
+     5.6741
+    ],
+    [
+     "15:25",
+     5.674
+    ],
+    [
+     "15:30",
+     5.6739
+    ],
+    [
+     "15:35",
+     5.674
+    ],
+    [
+     "15:40",
+     5.6673
+    ],
+    [
+     "15:45",
+     5.672
+    ],
+    [
+     "15:50",
+     5.6653
+    ],
+    [
+     "15:55",
+     5.665
+    ],
+    [
+     "15:57",
+     5.6638
     ]
    ]
   },
   "marcadores": [
-   {
-    "hora": "12:09",
-    "titulo": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": 0.13,
-    "dolar30": 0.08
-   },
-   {
-    "hora": "12:35",
-    "titulo": "Smart Fit (SMFT3) sobe até 5% com mercado de olho em expansão na América Latina",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVJoZFZkbTUyMzZMU2lDSkFSZzdXejVEUjJHVkRqRGVvTTdENngzRVhiaXU0dC13d2c0cHI4NW44NWU1OS1iQmtjMWRRdjYyMXpUNGNUeGo0M0Rpdk15NVo0QjdtaDdJWFdyYUk5STJxMUhJZ3hLVHJSZkNzQWh1dDY3TUI3eWNCYVRveDBnY19ZZklxUTRra2pYZF9jQjJMeE1TczFTd3lnUlJTaExrZXl3?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "SMFT3"
-    ],
-    "ibov30": 0.33,
-    "dolar30": -0.12
-   },
-   {
-    "hora": "12:50",
-    "titulo": "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMW1zWFk1LTRqNGIwUnVfSlI3aFFUYmoxRjVvSEVhaUNFNXU5THNOQ3huMVVZZVFnelVVRlJPNXdnTExIS3ZIaW03aU1vOUFkNzV0S2xuQnpsRW9ZS0dJcWdWSWJWZG4wbWhhSk10NGFvTER4LW5YYV9ibjZsTFdKc2NoZHVOTWVpUWtITV9LNUU5c1ZuTjB5aHhlaENQTXJCaUo0WGtNWFNNMmYtR0N6NktqTE9qbFBVaUt1THk2c3RYdnhlelR4bmhoaDRqbzZRZXN1V3lOLU1DMF9VbWpqeTFJcnVkaWfSAewBQVVfeXFMT0tSOWVUOWgzNjhBNWhMNElpVGVTME9UV3RzSE9mSmxvWVlZdnNqU3dDWkVFMVZTY3cyVVE1VkZiZXdrWHRBWGhib2pnbWN6OElDcFVPcGpVNUt5cFJ0SjMxU3UzX0hvZW9hMC1WRUpNZ25jQjB3ajJKcGx5cDk2OVQ2Uldfa3lLUEI3NF9nLW1NcGxiaFkzeTNvNWlsaGJublFLTVBvUHM5bk10ZEVBUFFJdkRkdWxPYy1FZ2F5SXNFN2pVZU56TFdXcGVFc1dFOEgwX29RXzJRcGxpMGNQOWU5Wm5qVTFTQmV5dXQ?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.09,
-    "dolar30": 0.04
-   },
    {
     "hora": "13:01",
     "titulo": "Gol (GOLL4), Neoenergia (NEOE3), Oi (OIBR3) e mais: as empresas que deram adeus à bolsa de valores brasileira neste ano",
@@ -593,19 +664,6 @@
     "dolar30": 0.04
    },
    {
-    "hora": "13:45",
-    "titulo": "Juros futuros oscilam com reforma tributária e expectativa de aumento da inflação no radar",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CRkVEUnN2YURDUU91Vnk4SlpvT3QzdFF6S2w1bWhhemNPZE9sNUYxZ182LVc5MkdrQUgtX19GWFFXdFJpdTU3Q1p3VmRPV0xiRGFhVGVjc3M5Rm90Q1pqSU4tRWpPSVZPTmRuREdHRUk3WnZxazNjZg?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.0,
-    "dolar30": -0.05
-   },
-   {
     "hora": "14:05",
     "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
     "fonte": "CNBC",
@@ -615,47 +673,55 @@
      "DI"
     ],
     "tickers": [],
-    "ibov30": 0.07,
+    "ibov30": 0.05,
     "dolar30": -0.12
+   },
+   {
+    "hora": "14:58",
+    "titulo": "Ibovespa hoje sobe com Focus, exterior e cenário fiscal no radar",
+    "fonte": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": -0.12,
+    "dolar30": 0.04
+   },
+   {
+    "hora": "15:00",
+    "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTV4TW5QQWhPRE1DMDQ2Rk1EM2VtUloxVHZYN2xJcGNWbDlDRnB5UnRjclFWd2VYT2E2RE9JUnVSYnRQX2FMRTFBOVMwVDJVT3hCVHZ5UmEwemRWZlZkRW91VTZEVHZ2UHc3b1B2MkVBQkNRN2VYM2VLSXRGRS0xQ0xYZ0pXdXRfYTU3OWZubVNCeWpVZGU2ZVRvUVBkSkhHR0daQWRVRGtkMm1UckFLdFNJejjSAboBQVVfeXFMTnllLVdpcGQ5eW5EVV9HaHQ1VDkwWkduZ2R4R1l6QlhVZHI4aF81Y2tkQmRId2x1WTdYck1GeC1DY2xNS09PSl9DZVVHdF9QRmo1R3NXNkpWMFBQa19NaXlJT1QtcU04SG90RE52OWQ5Y1VUVmNUNlN2ZGtkTEV5WVdiU1N5UHZnT005ZWZJcnhvLXhBa3l3NFctWWd2eVlvX2xDb3BhRTk4Q2pvNUxWRFYtZ3hLNDkwdHdR?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "ibov30": -0.13,
+    "dolar30": 0.05
+   },
+   {
+    "hora": "15:04",
+    "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo da União em leilão da PPSA",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-da-uniao-em-leilao-da-ppsa.shtml",
+    "impacto": "medio",
+    "ativos": [
+     "WIN",
+     "WDO"
+    ],
+    "tickers": [
+     "PRIO3"
+    ],
+    "ibov30": -0.22,
+    "dolar30": 0.05
    }
   ]
  },
  "hoje": [
-  {
-   "titulo": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-   "publicado": "2026-12-21T12:09-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Smart Fit (SMFT3) sobe até 5% com mercado de olho em expansão na América Latina",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVJoZFZkbTUyMzZMU2lDSkFSZzdXejVEUjJHVkRqRGVvTTdENngzRVhiaXU0dC13d2c0cHI4NW44NWU1OS1iQmtjMWRRdjYyMXpUNGNUeGo0M0Rpdk15NVo0QjdtaDdJWFdyYUk5STJxMUhJZ3hLVHJSZkNzQWh1dDY3TUI3eWNCYVRveDBnY19ZZklxUTRra2pYZF9jQjJMeE1TczFTd3lnUlJTaExrZXl3?oc=5",
-   "publicado": "2026-12-21T12:35-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "SMFT3"
-   ]
-  },
-  {
-   "titulo": "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMW1zWFk1LTRqNGIwUnVfSlI3aFFUYmoxRjVvSEVhaUNFNXU5THNOQ3huMVVZZVFnelVVRlJPNXdnTExIS3ZIaW03aU1vOUFkNzV0S2xuQnpsRW9ZS0dJcWdWSWJWZG4wbWhhSk10NGFvTER4LW5YYV9ibjZsTFdKc2NoZHVOTWVpUWtITV9LNUU5c1ZuTjB5aHhlaENQTXJCaUo0WGtNWFNNMmYtR0N6NktqTE9qbFBVaUt1THk2c3RYdnhlelR4bmhoaDRqbzZRZXN1V3lOLU1DMF9VbWpqeTFJcnVkaWfSAewBQVVfeXFMT0tSOWVUOWgzNjhBNWhMNElpVGVTME9UV3RzSE9mSmxvWVlZdnNqU3dDWkVFMVZTY3cyVVE1VkZiZXdrWHRBWGhib2pnbWN6OElDcFVPcGpVNUt5cFJ0SjMxU3UzX0hvZW9hMC1WRUpNZ25jQjB3ajJKcGx5cDk2OVQ2Uldfa3lLUEI3NF9nLW1NcGxiaFkzeTNvNWlsaGJublFLTVBvUHM5bk10ZEVBUFFJdkRkdWxPYy1FZ2F5SXNFN2pVZU56TFdXcGVFc1dFOEgwX29RXzJRcGxpMGNQOWU5Wm5qVTFTQmV5dXQ?oc=5",
-   "publicado": "2026-12-21T12:50-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
   {
    "titulo": "Gol (GOLL4), Neoenergia (NEOE3), Oi (OIBR3) e mais: as empresas que deram adeus à bolsa de valores brasileira neste ano",
    "fonte": "Money Times",
@@ -683,17 +749,6 @@
    "tickers": []
   },
   {
-   "titulo": "Juros futuros oscilam com reforma tributária e expectativa de aumento da inflação no radar",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CRkVEUnN2YURDUU91Vnk4SlpvT3QzdFF6S2w1bWhhemNPZE9sNUYxZ182LVc5MkdrQUgtX19GWFFXdFJpdTU3Q1p3VmRPV0xiRGFhVGVjc3M5Rm90Q1pqSU4tRWpPSVZPTmRuREdHRUk3WnZxazNjZg?oc=5",
-   "publicado": "2026-12-21T13:45-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
@@ -703,10 +758,47 @@
     "DI"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Ibovespa hoje sobe com Focus, exterior e cenário fiscal no radar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR?oc=5",
+   "publicado": "2026-12-21T14:58-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTV4TW5QQWhPRE1DMDQ2Rk1EM2VtUloxVHZYN2xJcGNWbDlDRnB5UnRjclFWd2VYT2E2RE9JUnVSYnRQX2FMRTFBOVMwVDJVT3hCVHZ5UmEwemRWZlZkRW91VTZEVHZ2UHc3b1B2MkVBQkNRN2VYM2VLSXRGRS0xQ0xYZ0pXdXRfYTU3OWZubVNCeWpVZGU2ZVRvUVBkSkhHR0daQWRVRGtkMm1UckFLdFNJejjSAboBQVVfeXFMTnllLVdpcGQ5eW5EVV9HaHQ1VDkwWkduZ2R4R1l6QlhVZHI4aF81Y2tkQmRId2x1WTdYck1GeC1DY2xNS09PSl9DZVVHdF9QRmo1R3NXNkpWMFBQa19NaXlJT1QtcU04SG90RE52OWQ5Y1VUVmNUNlN2ZGtkTEV5WVdiU1N5UHZnT005ZWZJcnhvLXhBa3l3NFctWWd2eVlvX2xDb3BhRTk4Q2pvNUxWRFYtZ3hLNDkwdHdR?oc=5",
+   "publicado": "2026-12-21T15:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo da União em leilão da PPSA",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-da-uniao-em-leilao-da-ppsa.shtml",
+   "publicado": "2026-12-21T15:04-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": [
+    "PRIO3"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-21T14:48-03:00",
+ "atualizado_em": "2026-12-21T15:57-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -715,25 +807,52 @@
   "CNN Brasil",
   "Estadão",
   "Folha",
+  "InfoMoney",
   "Money Times"
  ],
  "noticias": [
   {
-   "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "publicado": "2026-12-21T14:05-03:00",
+   "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo da União em leilão da PPSA",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-da-uniao-em-leilao-da-ppsa.shtml",
+   "publicado": "2026-12-21T15:04-03:00",
    "impacto": "medio",
    "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": [
+    "PRIO3"
+   ]
+  },
+  {
+   "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTV4TW5QQWhPRE1DMDQ2Rk1EM2VtUloxVHZYN2xJcGNWbDlDRnB5UnRjclFWd2VYT2E2RE9JUnVSYnRQX2FMRTFBOVMwVDJVT3hCVHZ5UmEwemRWZlZkRW91VTZEVHZ2UHc3b1B2MkVBQkNRN2VYM2VLSXRGRS0xQ0xYZ0pXdXRfYTU3OWZubVNCeWpVZGU2ZVRvUVBkSkhHR0daQWRVRGtkMm1UckFLdFNJejjSAboBQVVfeXFMTnllLVdpcGQ5eW5EVV9HaHQ1VDkwWkduZ2R4R1l6QlhVZHI4aF81Y2tkQmRId2x1WTdYck1GeC1DY2xNS09PSl9DZVVHdF9QRmo1R3NXNkpWMFBQa19NaXlJT1QtcU04SG90RE52OWQ5Y1VUVmNUNlN2ZGtkTEV5WVdiU1N5UHZnT005ZWZJcnhvLXhBa3l3NFctWWd2eVlvX2xDb3BhRTk4Q2pvNUxWRFYtZ3hLNDkwdHdR?oc=5",
+   "publicado": "2026-12-21T15:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa hoje sobe com Focus, exterior e cenário fiscal no radar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR?oc=5",
+   "publicado": "2026-12-21T14:58-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Juros futuros oscilam com reforma tributária e expectativa de aumento da inflação no radar",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CRkVEUnN2YURDUU91Vnk4SlpvT3QzdFF6S2w1bWhhemNPZE9sNUYxZ182LVc5MkdrQUgtX19GWFFXdFJpdTU3Q1p3VmRPV0xiRGFhVGVjc3M5Rm90Q1pqSU4tRWpPSVZPTmRuREdHRUk3WnZxazNjZg?oc=5",
-   "publicado": "2026-12-21T13:45-03:00",
+   "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "publicado": "2026-12-21T14:05-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -777,41 +896,6 @@
     "NEOE3",
     "OIBR3"
    ]
-  },
-  {
-   "titulo": "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMW1zWFk1LTRqNGIwUnVfSlI3aFFUYmoxRjVvSEVhaUNFNXU5THNOQ3huMVVZZVFnelVVRlJPNXdnTExIS3ZIaW03aU1vOUFkNzV0S2xuQnpsRW9ZS0dJcWdWSWJWZG4wbWhhSk10NGFvTER4LW5YYV9ibjZsTFdKc2NoZHVOTWVpUWtITV9LNUU5c1ZuTjB5aHhlaENQTXJCaUo0WGtNWFNNMmYtR0N6NktqTE9qbFBVaUt1THk2c3RYdnhlelR4bmhoaDRqbzZRZXN1V3lOLU1DMF9VbWpqeTFJcnVkaWfSAewBQVVfeXFMT0tSOWVUOWgzNjhBNWhMNElpVGVTME9UV3RzSE9mSmxvWVlZdnNqU3dDWkVFMVZTY3cyVVE1VkZiZXdrWHRBWGhib2pnbWN6OElDcFVPcGpVNUt5cFJ0SjMxU3UzX0hvZW9hMC1WRUpNZ25jQjB3ajJKcGx5cDk2OVQ2Uldfa3lLUEI3NF9nLW1NcGxiaFkzeTNvNWlsaGJublFLTVBvUHM5bk10ZEVBUFFJdkRkdWxPYy1FZ2F5SXNFN2pVZU56TFdXcGVFc1dFOEgwX29RXzJRcGxpMGNQOWU5Wm5qVTFTQmV5dXQ?oc=5",
-   "publicado": "2026-12-21T12:50-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Smart Fit (SMFT3) sobe até 5% com mercado de olho em expansão na América Latina",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVJoZFZkbTUyMzZMU2lDSkFSZzdXejVEUjJHVkRqRGVvTTdENngzRVhiaXU0dC13d2c0cHI4NW44NWU1OS1iQmtjMWRRdjYyMXpUNGNUeGo0M0Rpdk15NVo0QjdtaDdJWFdyYUk5STJxMUhJZ3hLVHJSZkNzQWh1dDY3TUI3eWNCYVRveDBnY19ZZklxUTRra2pYZF9jQjJMeE1TczFTd3lnUlJTaExrZXl3?oc=5",
-   "publicado": "2026-12-21T12:35-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "SMFT3"
-   ]
-  },
-  {
-   "titulo": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-   "publicado": "2026-12-21T12:09-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
   }
  ]
 }
