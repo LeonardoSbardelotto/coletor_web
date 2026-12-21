@@ -1,758 +1,11 @@
 {
- "mercado": {
-  "data": "2026-12-21",
-  "atualizado_em": "2026-12-21T15:57-03:00",
-  "ibov": {
-   "anterior": 165061.4,
-   "pontos": [
-    [
-     "10:00",
-     165771.0
-    ],
-    [
-     "10:05",
-     166088.0
-    ],
-    [
-     "10:10",
-     166425.0
-    ],
-    [
-     "10:15",
-     166770.0
-    ],
-    [
-     "10:20",
-     166944.0
-    ],
-    [
-     "10:25",
-     167081.0
-    ],
-    [
-     "10:30",
-     166692.0
-    ],
-    [
-     "10:35",
-     166518.0
-    ],
-    [
-     "10:40",
-     166119.0
-    ],
-    [
-     "10:45",
-     166286.0
-    ],
-    [
-     "10:50",
-     166490.0
-    ],
-    [
-     "10:55",
-     166262.0
-    ],
-    [
-     "11:00",
-     166350.0
-    ],
-    [
-     "11:05",
-     166432.0
-    ],
-    [
-     "11:10",
-     166303.0
-    ],
-    [
-     "11:15",
-     166228.0
-    ],
-    [
-     "11:20",
-     166171.0
-    ],
-    [
-     "11:25",
-     165868.0
-    ],
-    [
-     "11:30",
-     165789.0
-    ],
-    [
-     "11:35",
-     165748.0
-    ],
-    [
-     "11:40",
-     165866.0
-    ],
-    [
-     "11:45",
-     166233.0
-    ],
-    [
-     "11:50",
-     166177.0
-    ],
-    [
-     "11:55",
-     166334.0
-    ],
-    [
-     "12:00",
-     165916.0
-    ],
-    [
-     "12:05",
-     165863.0
-    ],
-    [
-     "12:10",
-     166007.0
-    ],
-    [
-     "12:15",
-     166000.0
-    ],
-    [
-     "12:20",
-     166008.0
-    ],
-    [
-     "12:25",
-     165976.0
-    ],
-    [
-     "12:30",
-     166166.0
-    ],
-    [
-     "12:35",
-     166073.0
-    ],
-    [
-     "12:40",
-     166176.0
-    ],
-    [
-     "12:45",
-     166236.0
-    ],
-    [
-     "12:50",
-     166526.0
-    ],
-    [
-     "12:55",
-     166537.0
-    ],
-    [
-     "13:00",
-     166619.0
-    ],
-    [
-     "13:05",
-     166744.0
-    ],
-    [
-     "13:10",
-     166705.0
-    ],
-    [
-     "13:15",
-     166670.0
-    ],
-    [
-     "13:20",
-     166704.0
-    ],
-    [
-     "13:25",
-     166633.0
-    ],
-    [
-     "13:30",
-     166538.0
-    ],
-    [
-     "13:35",
-     166714.0
-    ],
-    [
-     "13:40",
-     166652.0
-    ],
-    [
-     "13:45",
-     166650.0
-    ],
-    [
-     "13:50",
-     166669.0
-    ],
-    [
-     "13:55",
-     166787.0
-    ],
-    [
-     "14:00",
-     166688.0
-    ],
-    [
-     "14:05",
-     166653.0
-    ],
-    [
-     "14:10",
-     166655.0
-    ],
-    [
-     "14:15",
-     166788.0
-    ],
-    [
-     "14:20",
-     166775.0
-    ],
-    [
-     "14:25",
-     166779.0
-    ],
-    [
-     "14:30",
-     166739.0
-    ],
-    [
-     "14:35",
-     166731.0
-    ],
-    [
-     "14:40",
-     166660.0
-    ],
-    [
-     "14:45",
-     166677.0
-    ],
-    [
-     "14:50",
-     166596.0
-    ],
-    [
-     "14:55",
-     166694.0
-    ],
-    [
-     "15:00",
-     166707.0
-    ],
-    [
-     "15:05",
-     166693.0
-    ],
-    [
-     "15:10",
-     166603.0
-    ],
-    [
-     "15:15",
-     166414.0
-    ],
-    [
-     "15:20",
-     166511.0
-    ],
-    [
-     "15:25",
-     166495.0
-    ],
-    [
-     "15:30",
-     166333.0
-    ],
-    [
-     "15:35",
-     166507.0
-    ],
-    [
-     "15:40",
-     166619.0
-    ],
-    [
-     "15:42",
-     166619.0
-    ]
-   ]
-  },
-  "dolar": {
-   "anterior": 5.6782,
-   "pontos": [
-    [
-     "09:00",
-     5.674
-    ],
-    [
-     "09:05",
-     5.6766
-    ],
-    [
-     "09:10",
-     5.6801
-    ],
-    [
-     "09:15",
-     5.6802
-    ],
-    [
-     "09:20",
-     5.671
-    ],
-    [
-     "09:25",
-     5.6781
-    ],
-    [
-     "09:30",
-     5.6722
-    ],
-    [
-     "09:35",
-     5.6824
-    ],
-    [
-     "09:40",
-     5.6849
-    ],
-    [
-     "09:45",
-     5.6886
-    ],
-    [
-     "09:50",
-     5.6874
-    ],
-    [
-     "09:55",
-     5.6844
-    ],
-    [
-     "10:00",
-     5.6792
-    ],
-    [
-     "10:05",
-     5.6727
-    ],
-    [
-     "10:10",
-     5.6711
-    ],
-    [
-     "10:15",
-     5.6729
-    ],
-    [
-     "10:20",
-     5.6751
-    ],
-    [
-     "10:25",
-     5.6712
-    ],
-    [
-     "10:30",
-     5.6735
-    ],
-    [
-     "10:35",
-     5.6757
-    ],
-    [
-     "10:40",
-     5.6806
-    ],
-    [
-     "10:45",
-     5.67
-    ],
-    [
-     "10:50",
-     5.6676
-    ],
-    [
-     "10:55",
-     5.6663
-    ],
-    [
-     "11:00",
-     5.6656
-    ],
-    [
-     "11:05",
-     5.6647
-    ],
-    [
-     "11:10",
-     5.6696
-    ],
-    [
-     "11:15",
-     5.6652
-    ],
-    [
-     "11:20",
-     5.6687
-    ],
-    [
-     "11:25",
-     5.6736
-    ],
-    [
-     "11:30",
-     5.6722
-    ],
-    [
-     "11:35",
-     5.6746
-    ],
-    [
-     "11:40",
-     5.6747
-    ],
-    [
-     "11:45",
-     5.6693
-    ],
-    [
-     "11:50",
-     5.6692
-    ],
-    [
-     "11:55",
-     5.6692
-    ],
-    [
-     "12:00",
-     5.6752
-    ],
-    [
-     "12:05",
-     5.6802
-    ],
-    [
-     "12:10",
-     5.6805
-    ],
-    [
-     "12:15",
-     5.6775
-    ],
-    [
-     "12:20",
-     5.6774
-    ],
-    [
-     "12:25",
-     5.679
-    ],
-    [
-     "12:30",
-     5.6805
-    ],
-    [
-     "12:35",
-     5.6845
-    ],
-    [
-     "12:40",
-     5.6852
-    ],
-    [
-     "12:45",
-     5.689
-    ],
-    [
-     "12:50",
-     5.678
-    ],
-    [
-     "12:55",
-     5.6753
-    ],
-    [
-     "13:00",
-     5.6775
-    ],
-    [
-     "13:05",
-     5.673
-    ],
-    [
-     "13:10",
-     5.6743
-    ],
-    [
-     "13:15",
-     5.6805
-    ],
-    [
-     "13:20",
-     5.6794
-    ],
-    [
-     "13:25",
-     5.6815
-    ],
-    [
-     "13:30",
-     5.682
-    ],
-    [
-     "13:35",
-     5.682
-    ],
-    [
-     "13:40",
-     5.6827
-    ],
-    [
-     "13:45",
-     5.684
-    ],
-    [
-     "13:50",
-     5.6819
-    ],
-    [
-     "13:55",
-     5.6831
-    ],
-    [
-     "14:00",
-     5.6841
-    ],
-    [
-     "14:05",
-     5.6827
-    ],
-    [
-     "14:10",
-     5.681
-    ],
-    [
-     "14:15",
-     5.682
-    ],
-    [
-     "14:20",
-     5.681
-    ],
-    [
-     "14:25",
-     5.6768
-    ],
-    [
-     "14:30",
-     5.6756
-    ],
-    [
-     "14:35",
-     5.6756
-    ],
-    [
-     "14:40",
-     5.6736
-    ],
-    [
-     "14:45",
-     5.673
-    ],
-    [
-     "14:50",
-     5.6721
-    ],
-    [
-     "14:55",
-     5.672
-    ],
-    [
-     "15:00",
-     5.6712
-    ],
-    [
-     "15:05",
-     5.6726
-    ],
-    [
-     "15:10",
-     5.6725
-    ],
-    [
-     "15:15",
-     5.6765
-    ],
-    [
-     "15:20",
-     5.6741
-    ],
-    [
-     "15:25",
-     5.674
-    ],
-    [
-     "15:30",
-     5.6739
-    ],
-    [
-     "15:35",
-     5.674
-    ],
-    [
-     "15:40",
-     5.6673
-    ],
-    [
-     "15:45",
-     5.672
-    ],
-    [
-     "15:50",
-     5.6653
-    ],
-    [
-     "15:55",
-     5.665
-    ],
-    [
-     "15:57",
-     5.6638
-    ]
-   ]
-  },
-  "marcadores": [
-   {
-    "hora": "13:01",
-    "titulo": "Gol (GOLL4), Neoenergia (NEOE3), Oi (OIBR3) e mais: as empresas que deram adeus à bolsa de valores brasileira neste ano",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUlFOVGlqMUlFdGZXRVpNOEstNnNXVTY3SWNMN29KNTEzZGJwRFpSWU1wQTJzcWM5dDdzS3kwaUV4WGFxYWFLR1B5WHN6OVExVC1TQVg5azNtQi02ZzlHWE1TZlBBNno3YjRtd0htUHFsak5pQXBRN0dfV3dzLS11emNIcFc0aG1DQk10OUdydFp5aDVscFZhaUlpQkZNSEVveV85SWFIMlh6RlFRX21LRUdKamEtSXk3YWIyWVkwWnQxMGpLazV3QldRUGtPcV9xdVpWbE5NM0NZdFFxMno0?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "GOLL4",
-     "NEOE3",
-     "OIBR3"
-    ],
-    "ibov30": -0.05,
-    "dolar30": 0.08
-   },
-   {
-    "hora": "13:15",
-    "titulo": "We're buying more shares of our other 2 financial stocks",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": -0.01,
-    "dolar30": 0.04
-   },
-   {
-    "hora": "14:05",
-    "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.05,
-    "dolar30": -0.12
-   },
-   {
-    "hora": "14:58",
-    "titulo": "Ibovespa hoje sobe com Focus, exterior e cenário fiscal no radar",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": -0.12,
-    "dolar30": 0.04
-   },
-   {
-    "hora": "15:00",
-    "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTV4TW5QQWhPRE1DMDQ2Rk1EM2VtUloxVHZYN2xJcGNWbDlDRnB5UnRjclFWd2VYT2E2RE9JUnVSYnRQX2FMRTFBOVMwVDJVT3hCVHZ5UmEwemRWZlZkRW91VTZEVHZ2UHc3b1B2MkVBQkNRN2VYM2VLSXRGRS0xQ0xYZ0pXdXRfYTU3OWZubVNCeWpVZGU2ZVRvUVBkSkhHR0daQWRVRGtkMm1UckFLdFNJejjSAboBQVVfeXFMTnllLVdpcGQ5eW5EVV9HaHQ1VDkwWkduZ2R4R1l6QlhVZHI4aF81Y2tkQmRId2x1WTdYck1GeC1DY2xNS09PSl9DZVVHdF9QRmo1R3NXNkpWMFBQa19NaXlJT1QtcU04SG90RE52OWQ5Y1VUVmNUNlN2ZGtkTEV5WVdiU1N5UHZnT005ZWZJcnhvLXhBa3l3NFctWWd2eVlvX2xDb3BhRTk4Q2pvNUxWRFYtZ3hLNDkwdHdR?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": -0.13,
-    "dolar30": 0.05
-   },
-   {
-    "hora": "15:04",
-    "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo da União em leilão da PPSA",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-da-uniao-em-leilao-da-ppsa.shtml",
-    "impacto": "medio",
-    "ativos": [
-     "WIN",
-     "WDO"
-    ],
-    "tickers": [
-     "PRIO3"
-    ],
-    "ibov30": -0.22,
-    "dolar30": 0.05
-   }
-  ]
- },
+ "mercado": {},
  "hoje": [
   {
-   "titulo": "Gol (GOLL4), Neoenergia (NEOE3), Oi (OIBR3) e mais: as empresas que deram adeus à bolsa de valores brasileira neste ano",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUlFOVGlqMUlFdGZXRVpNOEstNnNXVTY3SWNMN29KNTEzZGJwRFpSWU1wQTJzcWM5dDdzS3kwaUV4WGFxYWFLR1B5WHN6OVExVC1TQVg5azNtQi02ZzlHWE1TZlBBNno3YjRtd0htUHFsak5pQXBRN0dfV3dzLS11emNIcFc0aG1DQk10OUdydFp5aDVscFZhaUlpQkZNSEVveV85SWFIMlh6RlFRX21LRUdKamEtSXk3YWIyWVkwWnQxMGpLazV3QldRUGtPcV9xdVpWbE5NM0NZdFFxMno0?oc=5",
-   "publicado": "2026-12-21T13:01-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "GOLL4",
-    "NEOE3",
-    "OIBR3"
-   ]
-  },
-  {
-   "titulo": "We're buying more shares of our other 2 financial stocks",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
-   "publicado": "2026-12-21T13:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+   "titulo": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "publicado": "2026-12-21T14:05-03:00",
+   "publicado": "2026-12-21T18:07-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -760,45 +13,43 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa hoje sobe com Focus, exterior e cenário fiscal no radar",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR?oc=5",
-   "publicado": "2026-12-21T14:58-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
+   "titulo": "CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTV4TW5QQWhPRE1DMDQ2Rk1EM2VtUloxVHZYN2xJcGNWbDlDRnB5UnRjclFWd2VYT2E2RE9JUnVSYnRQX2FMRTFBOVMwVDJVT3hCVHZ5UmEwemRWZlZkRW91VTZEVHZ2UHc3b1B2MkVBQkNRN2VYM2VLSXRGRS0xQ0xYZ0pXdXRfYTU3OWZubVNCeWpVZGU2ZVRvUVBkSkhHR0daQWRVRGtkMm1UckFLdFNJejjSAboBQVVfeXFMTnllLVdpcGQ5eW5EVV9HaHQ1VDkwWkduZ2R4R1l6QlhVZHI4aF81Y2tkQmRId2x1WTdYck1GeC1DY2xNS09PSl9DZVVHdF9QRmo1R3NXNkpWMFBQa19NaXlJT1QtcU04SG90RE52OWQ5Y1VUVmNUNlN2ZGtkTEV5WVdiU1N5UHZnT005ZWZJcnhvLXhBa3l3NFctWWd2eVlvX2xDb3BhRTk4Q2pvNUxWRFYtZ3hLNDkwdHdR?oc=5",
-   "publicado": "2026-12-21T15:00-03:00",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWXEzWXE2TkE5YmdOS2xwVGhBRlYtNkR3aldJbjkyYkxMZGhjZVowNGp6UkFfNjJhbExTNE9tN1lWZXBVenFCMnp3RFFIa0gtQzFvQWxEMWpUM3lKVzRrM2VxanNndEtaY2U4Ul9tZkNZamJ5NkdzQUR1UkItV3NYdkVETHNaT1B1T19ta21SVTNxSkFEMHpoeG91cW1mTVFiUk1MakdlQk05TDRYNHRGOXBYY3YyMFllUGR30gHAAUFVX3lxTFBIMTg0akdod1MwQkVONWdtOTBSYXB1d245V3ZzSW1KdGtSU0lkNlRieEYwUXp1V1M3S0ltSmhOU0U4M21TVEtWaHVxV0JTandKcDdrSDczcF9GR29EbVdqMDZWVW5xU3N4RXB1VHhEVEJyaFBzWnY4UlhGOC1iOGswWE5idDd4RFV5ZTBnQUE0WVBTeHE1Qm1mOHh1Z2ViSDBFenpDWGtHZnZEUU8tU01zM05hLXNXdHlFdG8zVUxKNg?oc=5",
+   "publicado": "2026-12-21T18:56-03:00",
    "impacto": "medio",
    "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo da União em leilão da PPSA",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-da-uniao-em-leilao-da-ppsa.shtml",
-   "publicado": "2026-12-21T15:04-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
+    "WIN"
    ],
    "tickers": [
-    "PRIO3"
+    "CSNA3"
    ]
+  },
+  {
+   "titulo": "Bitcoin despenca 3% com dólar forte e aumento das apostas de alta dos juros nos EUA",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkxiYnhhMjJtdnctVXExZ0RtY0xkbW5DNTA5V213OHFQbldEWWVJWVlSeVBxUk5kaXB4Y2ZfMVhnNEpia3ltSkZRZVN3T2ZNaGVPdFJVLVd3d3Q1TU1GdEJpRW1LNU5PMldhQ0tnV21nSjc0dF9jRUFJMFV3aXdNMThBdkVxcnZkdGZXU212WkZzSnRVWnIyckJ3RFVnTk1ubmRPdExYUGdRZmMzdU9KazhqUWw2bm9BUmw3bTQyX0VQZTZSZ0g1Z2k0Wmtid2FGRnlR?oc=5",
+   "publicado": "2026-12-21T19:14-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "publicado": "2026-12-21T20:25-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-21T15:57-03:00",
+ "atualizado_em": "2026-12-21T20:50-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -807,95 +58,90 @@
   "CNN Brasil",
   "Estadão",
   "Folha",
-  "InfoMoney",
-  "Money Times"
+  "InfoMoney"
  ],
  "noticias": [
   {
-   "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo da União em leilão da PPSA",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-da-uniao-em-leilao-da-ppsa.shtml",
-   "publicado": "2026-12-21T15:04-03:00",
+   "titulo": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "publicado": "2026-12-21T20:37-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
    ],
+   "tickers": []
+  },
+  {
+   "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRW95RThwb1hUWEZBR2sxcUxMV0FybHNNa1lZbk9Xa2JvYjlCOXBaWEJxNXpxQ3lfRHAzeUpvbDhQZmdSUEx0WHFqa053aXZPRTRZemZRLTZUZl84MlpTdmpHOUF4d1FqVzhqZGtiM1FpeXJJaXA1R3NiOGlKNUl5ZjNYM3hsalAwZXJWTXplTTRDcncxWW1FdTJ3ZkRqQTVSV0NfXzQ2RGFfVzQ0QjZUUlY0SDRkN0E0b2tLZm5DUjV5Vko4d2RrTEpQeEFybnVadjllSlRqOWhvb0RTV2tNUmp6S29wMDc1UlFZ?oc=5",
+   "publicado": "2026-12-21T20:32-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "publicado": "2026-12-21T20:25-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Câmara dos EUA aprova proibição de apostas sobre guerras e terrorismo",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/camara-dos-eua-aprova-proibicao-de-apostas-sobre-guerras-e-terrorismo.shtml",
+   "publicado": "2026-12-21T19:50-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bitcoin despenca 3% com dólar forte e aumento das apostas de alta dos juros nos EUA",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkxiYnhhMjJtdnctVXExZ0RtY0xkbW5DNTA5V213OHFQbldEWWVJWVlSeVBxUk5kaXB4Y2ZfMVhnNEpia3ltSkZRZVN3T2ZNaGVPdFJVLVd3d3Q1TU1GdEJpRW1LNU5PMldhQ0tnV21nSjc0dF9jRUFJMFV3aXdNMThBdkVxcnZkdGZXU212WkZzSnRVWnIyckJ3RFVnTk1ubmRPdExYUGdRZmMzdU9KazhqUWw2bm9BUmw3bTQyX0VQZTZSZ0g1Z2k0Wmtid2FGRnlR?oc=5",
+   "publicado": "2026-12-21T19:14-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWXEzWXE2TkE5YmdOS2xwVGhBRlYtNkR3aldJbjkyYkxMZGhjZVowNGp6UkFfNjJhbExTNE9tN1lWZXBVenFCMnp3RFFIa0gtQzFvQWxEMWpUM3lKVzRrM2VxanNndEtaY2U4Ul9tZkNZamJ5NkdzQUR1UkItV3NYdkVETHNaT1B1T19ta21SVTNxSkFEMHpoeG91cW1mTVFiUk1MakdlQk05TDRYNHRGOXBYY3YyMFllUGR30gHAAUFVX3lxTFBIMTg0akdod1MwQkVONWdtOTBSYXB1d245V3ZzSW1KdGtSU0lkNlRieEYwUXp1V1M3S0ltSmhOU0U4M21TVEtWaHVxV0JTandKcDdrSDczcF9GR29EbVdqMDZWVW5xU3N4RXB1VHhEVEJyaFBzWnY4UlhGOC1iOGswWE5idDd4RFV5ZTBnQUE0WVBTeHE1Qm1mOHh1Z2ViSDBFenpDWGtHZnZEUU8tU01zM05hLXNXdHlFdG8zVUxKNg?oc=5",
+   "publicado": "2026-12-21T18:56-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
    "tickers": [
-    "PRIO3"
+    "CSNA3"
    ]
   },
   {
-   "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTV4TW5QQWhPRE1DMDQ2Rk1EM2VtUloxVHZYN2xJcGNWbDlDRnB5UnRjclFWd2VYT2E2RE9JUnVSYnRQX2FMRTFBOVMwVDJVT3hCVHZ5UmEwemRWZlZkRW91VTZEVHZ2UHc3b1B2MkVBQkNRN2VYM2VLSXRGRS0xQ0xYZ0pXdXRfYTU3OWZubVNCeWpVZGU2ZVRvUVBkSkhHR0daQWRVRGtkMm1UckFLdFNJejjSAboBQVVfeXFMTnllLVdpcGQ5eW5EVV9HaHQ1VDkwWkduZ2R4R1l6QlhVZHI4aF81Y2tkQmRId2x1WTdYck1GeC1DY2xNS09PSl9DZVVHdF9QRmo1R3NXNkpWMFBQa19NaXlJT1QtcU04SG90RE52OWQ5Y1VUVmNUNlN2ZGtkTEV5WVdiU1N5UHZnT005ZWZJcnhvLXhBa3l3NFctWWd2eVlvX2xDb3BhRTk4Q2pvNUxWRFYtZ3hLNDkwdHdR?oc=5",
-   "publicado": "2026-12-21T15:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa hoje sobe com Focus, exterior e cenário fiscal no radar",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR?oc=5",
-   "publicado": "2026-12-21T14:58-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+   "titulo": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "publicado": "2026-12-21T14:05-03:00",
+   "publicado": "2026-12-21T18:07-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "We're buying more shares of our other 2 financial stocks",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
-   "publicado": "2026-12-21T13:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "publicado": "2026-12-21T13:02-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Gol (GOLL4), Neoenergia (NEOE3), Oi (OIBR3) e mais: as empresas que deram adeus à bolsa de valores brasileira neste ano",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUlFOVGlqMUlFdGZXRVpNOEstNnNXVTY3SWNMN29KNTEzZGJwRFpSWU1wQTJzcWM5dDdzS3kwaUV4WGFxYWFLR1B5WHN6OVExVC1TQVg5azNtQi02ZzlHWE1TZlBBNno3YjRtd0htUHFsak5pQXBRN0dfV3dzLS11emNIcFc0aG1DQk10OUdydFp5aDVscFZhaUlpQkZNSEVveV85SWFIMlh6RlFRX21LRUdKamEtSXk3YWIyWVkwWnQxMGpLazV3QldRUGtPcV9xdVpWbE5NM0NZdFFxMno0?oc=5",
-   "publicado": "2026-12-21T13:01-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "GOLL4",
-    "NEOE3",
-    "OIBR3"
-   ]
   }
  ]
 }
