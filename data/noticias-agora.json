@@ -2,86 +2,6 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Eve, controlada pela Embraer, anuncia conclusão de testes em 'carro voador'",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/eve-controlada-da-embraer-anuncia-conclusao-de-testes-em-carro-voador.shtml",
-   "publicado": "2026-12-22T16:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EMBR3"
-   ]
-  },
-  {
-   "titulo": "Wall Street recua com restrições à exportação de chips, e Nvidia amplia perdas após rebaixamento de nota da S&P",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/wall-street-recua-com-restricoes-a-exportacao-de-chips-e-nvidia-amplia-perdas-apos-rebaixamento-de-nota-da-sp.shtml",
-   "publicado": "2026-12-22T16:46-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Taxas dos DIs recuam de olho em dados de inflação",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUpHVTlmbl8ycEJwNk9ad2VnWGpHdmtVYUMxY0wtOXA0YUlFQlQ1a2g0LUxoSTRiRkF0eWFacXNVb3NzeDBoanp1S2Rpc0s3eGxaTTNmZ1E4WnljM0dYaTVIcUtLS0JwS3QwNlVGbGkzeXA2czdQSFcwR0RPSGgtb2dBR3NTS3V6ckNyTkJXWjRaUdIBlwFBVV95cUxPLW1EazNGbzM3cWRidktDb29RU0hBRzBzWlJCREZhVEJSamZ4cm5qeV9BREpkVTJKcHVablUxeDRLZUs4QlFWMC1vaUJKUXhHWmRrbm51QS1ZWU4yQVEtWU9DRHkwa1U0MlpCSDI2ZW5jaF9GMEcyaHI4SXVzTV9qQzFVTExJLVdVOUxEWUxnMGoxakl2NHQw?oc=5",
-   "publicado": "2026-12-22T17:05-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar tem ligeira queda e fecha a R$ 5,65 à espera de inflação e definições na equipe de Trabuco",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKYXhVOTE2SXVNRVBFOHllS0U2N1VHYkJzdjBXZlZybXF1QVJPeWI4clBxdDQ1VUFRQ0luclBxTlFlSUhRcDEySVRsQkZ5VHBSYjJqbERZaWdPazVqLWZN?oc=5",
-   "publicado": "2026-12-22T17:07-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "publicado": "2026-12-22T17:17-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar à vista ronda estabilidade em dia de baixa liquidez",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEZ0d0hrTVJpWkZ2bzhyUDNuNGVOX183ZGxkajF4VFhtcWZwN1E0NVh0YXI1bEZQeWZCdzFISXFpbkVveWJnSFU0UlJ1ck9xTzczelQzcE90S2FxbGg4aGNUYU9TQVdyZF9WMmpVYVVSeXZNc0ljMkh5VVdGa2lWQUw4dHNjaGlwcXEwSTNmR0VUYzhOd3psQlFqYWJUdjlGZ3I1MU9ROWNROTJUUGdzY1RsMDNyUdIBxAFBVV95cUxNSzktR3F3QzlHX2ZQNzF2YV9JRlZFZlEzcnZ0Z1lBLWZ1RzVtTTF3NXFvclRNQUk0dTBiaXJFMnAyWTFSMXhnY2l3MXl0cnQ5SkdoWGZXTFZoTnVlSi1PZ0Rua3VWVENQS0E2TWRfSDhDZjVTN1V6eTBHUmctVnYzbWxHTm83R1pzekNQWDFRZVh4VG0yWWVmM29pUVQyamg3bFN2LWxOSjJyRnp1ZWExWmd6UmV3SVh3Wl80b202aUthemU5?oc=5",
-   "publicado": "2026-12-22T17:28-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Soja, milho e trigo caem em Chicago enquanto operadores aguardam relatório de inflação dos EUA",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94LUNlVE9RU01DdUQ2REhaMWZIQ0NxaC1RQXAwVXhWSHN0VzNxbi02T0dqVjR2Uk5HYTBtTzBEVHYwZU1YQ05JRG5Sc1FUMURNeVd0cUJLbVdEODY4UzlodnhsSkVyejhYS3c?oc=5",
-   "publicado": "2026-12-22T17:49-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "Weg faz aposta alta no novo negócio de fabricação de baterias para armazenar energia",
    "fonte": "Estadão",
    "url": "https://www.estadao.com.br/economia/weg-novo-negocio-fabricacao-baterias-armazenar-energia/",
@@ -106,10 +26,10 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa recua, mas reduz perdas com possível indicação de Samuel Pessôa à Fazenda",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWmtsWHliWURKV1V2YjNlb1c2c1NWNGktUF9UeHRVclJOazhSVHd5cWgwQnRFX2ZoSnFjbFBZR3RDek1jcHZFNHNRYmxhMHZseTJ0aHdQOWtPbVZRZEtUaWRnaXdoUnVWbjk3dUhfSnFYSDdyb3VJUzAxWlpKUnhRUWdhM05tV0RrRnVLWGFPTFNYVWNHNjV6M1I3UGtkTWgyYnVEenFSdUFXa0k0UUhaTTFKWmJLVmJ4Sjg2ZjlSVnFRTGhRMlE1dlViT1NOLTJBbGNCc3N30gHkAUFVX3lxTFBsb0lVN3d6eV9kOW5KUmF6VlRYVXZQWjM2QVF6RHpRYzBwQklWOVJYUTAxa0pVWDF0NzIzeG9IT0tFeU51VGRqWGk1TmtoWjlUT2kzVlpLOFRreGJiVTlRdnByTlk4V2dXQXJ3VnFET2VISXN0MkdCWE4xbGtqM29nekVDUjdsMGlyLWxyeGUxeFBUS2JJS1ppZmc0QXB0TDM2SldiWTJaQnNWejNzZnd6NUFNTU1UeHZLWi1pb1FwQjdhdjktVV9KOXh3WmQwVjhKT0s4OFpzUjhwUDAxS2twVThQZg?oc=5",
-   "publicado": "2026-12-22T18:20-03:00",
+   "titulo": "Ibovespa chega a cair 1,67%, mas reduz perdas com notícias sobre a equipe de Trabuco",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcWhVdWtvMFkxaHZtQjRxWFJseGtZandUZVZCQ1d0TnRSRnhiSVdpZWNTbzh6UUtMMWM4akZDT21DSGZnbmpEZnhrRGVPNGNNQ1lUWEZJNDJDdnhyVHgzbmVKdlNqby1lRjZZ?oc=5",
+   "publicado": "2026-12-22T18:54-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -117,13 +37,36 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
-   "publicado": "2026-12-22T18:33-03:00",
+   "titulo": "CVM amplia limite de RLP de 15% para 20% em minicontrato de Ibovespa, em caráter experimental",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjB3VzZWYno1N18wVzhYdUhHZFQ0WFFrRkZrM2NLY2NfTHVtWXhXRDFkYlM4WUhKQVhVZW9hQTBhTXVUOE1XSE5GVWxGTDh4VURNdThkLWtyZHNZMFNPRDdDMjlEbDMwT2FRZzJxLXdmQVJaaGgtYTRiaERWYm8wY2liRmJsMkFWUjFSM3EwNXFxb1JUM2FfUGVpNjZSTUJPZ2I5eTVfX3ozbEhPTWxrUHFSd1l0Tzk2REJ0TGZHSnppeXZpalVhNzZQWmhmeXl0Vm10THd3QklDSDZsRm1rbHZoZFMtTFJFN3FUNWdlMEVjU1VO0gGDAkFVX3lxTFBiUm5wX2ZMaVZwa3JKMVZmOV9CS3ZmNTVUSkhuMmlYUkZ1bTUtMC05Um0wekZoUlY1TXdpbTR4cXBsUUpya2FJczNoeHpGUW1LUXVtSkx0QUkxeUpaN3hseEttQ0hRWUNqZ215N0wxZm8yRVluU0Y0RGxFelk4c3RMVE9nTkpQalNLczJsU1U0MHlXOVF2RHNuQ0xiNUY2OUlrS3JqTlc0OGxMdk9sVmkxZ1JXVmxidFRkRG5aZmpyclRpdzRjeVR5Vk5CUXloVHBvaEpBUTlhT3lDN0w5NFNwMTNMNDA5RV9sUWpIeVotR3NJSWJhUWloMHhpT2dRREVQUWs?oc=5",
+   "publicado": "2026-12-22T19:43-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Petrobras descumpre política de preços e estende prazo de ajuste até junho de 2027",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-descumpre-politica-de-precos-e-estende-prazo-de-ajuste-ate-junho-de-2027.shtml",
+   "publicado": "2026-12-22T19:49-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PETR4"
+   ]
+  },
+  {
+   "titulo": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-e-cvm-vao-atuar-em-conjunto-na-supervisao-de-ativos-tokenizados.shtml",
+   "publicado": "2026-12-22T19:58-03:00",
    "impacto": "alto",
    "ativos": [
-    "WIN",
     "WDO",
     "DI"
    ],
@@ -131,38 +74,59 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-22T18:57-03:00",
+ "atualizado_em": "2026-12-22T20:54-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
+  "Exame",
   "Folha",
-  "InfoMoney",
-  "Money Times",
   "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR2RjSmJQUXFybE1TNDJtVkJTTFlyZXNyX2w4STZXOEZwNWxnZUN6ODRCbnc4dmszdUtfcFkwYVdYT1oxT3l0aWo0NWpXOTBXM09NakJDUXE1MUF5VUF2WVlsaw?oc=5",
-   "publicado": "2026-12-22T18:33-03:00",
+   "titulo": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-e-cvm-vao-atuar-em-conjunto-na-supervisao-de-ativos-tokenizados.shtml",
+   "publicado": "2026-12-22T19:58-03:00",
    "impacto": "alto",
    "ativos": [
-    "WIN",
     "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Ibovespa recua, mas reduz perdas com possível indicação de Samuel Pessôa à Fazenda",
+   "titulo": "Petrobras descumpre política de preços e estende prazo de ajuste até junho de 2027",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-descumpre-politica-de-precos-e-estende-prazo-de-ajuste-ate-junho-de-2027.shtml",
+   "publicado": "2026-12-22T19:49-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PETR4"
+   ]
+  },
+  {
+   "titulo": "CVM amplia limite de RLP de 15% para 20% em minicontrato de Ibovespa, em caráter experimental",
    "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWmtsWHliWURKV1V2YjNlb1c2c1NWNGktUF9UeHRVclJOazhSVHd5cWgwQnRFX2ZoSnFjbFBZR3RDek1jcHZFNHNRYmxhMHZseTJ0aHdQOWtPbVZRZEtUaWRnaXdoUnVWbjk3dUhfSnFYSDdyb3VJUzAxWlpKUnhRUWdhM05tV0RrRnVLWGFPTFNYVWNHNjV6M1I3UGtkTWgyYnVEenFSdUFXa0k0UUhaTTFKWmJLVmJ4Sjg2ZjlSVnFRTGhRMlE1dlViT1NOLTJBbGNCc3N30gHkAUFVX3lxTFBsb0lVN3d6eV9kOW5KUmF6VlRYVXZQWjM2QVF6RHpRYzBwQklWOVJYUTAxa0pVWDF0NzIzeG9IT0tFeU51VGRqWGk1TmtoWjlUT2kzVlpLOFRreGJiVTlRdnByTlk4V2dXQXJ3VnFET2VISXN0MkdCWE4xbGtqM29nekVDUjdsMGlyLWxyeGUxeFBUS2JJS1ppZmc0QXB0TDM2SldiWTJaQnNWejNzZnd6NUFNTU1UeHZLWi1pb1FwQjdhdjktVV9KOXh3WmQwVjhKT0s4OFpzUjhwUDAxS2twVThQZg?oc=5",
-   "publicado": "2026-12-22T18:20-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZjB3VzZWYno1N18wVzhYdUhHZFQ0WFFrRkZrM2NLY2NfTHVtWXhXRDFkYlM4WUhKQVhVZW9hQTBhTXVUOE1XSE5GVWxGTDh4VURNdThkLWtyZHNZMFNPRDdDMjlEbDMwT2FRZzJxLXdmQVJaaGgtYTRiaERWYm8wY2liRmJsMkFWUjFSM3EwNXFxb1JUM2FfUGVpNjZSTUJPZ2I5eTVfX3ozbEhPTWxrUHFSd1l0Tzk2REJ0TGZHSnppeXZpalVhNzZQWmhmeXl0Vm10THd3QklDSDZsRm1rbHZoZFMtTFJFN3FUNWdlMEVjU1VO0gGDAkFVX3lxTFBiUm5wX2ZMaVZwa3JKMVZmOV9CS3ZmNTVUSkhuMmlYUkZ1bTUtMC05Um0wekZoUlY1TXdpbTR4cXBsUUpya2FJczNoeHpGUW1LUXVtSkx0QUkxeUpaN3hseEttQ0hRWUNqZ215N0wxZm8yRVluU0Y0RGxFelk4c3RMVE9nTkpQalNLczJsU1U0MHlXOVF2RHNuQ0xiNUY2OUlrS3JqTlc0OGxMdk9sVmkxZ1JXVmxidFRkRG5aZmpyclRpdzRjeVR5Vk5CUXloVHBvaEpBUTlhT3lDN0w5NFNwMTNMNDA5RV9sUWpIeVotR3NJSWJhUWloMHhpT2dRREVQUWs?oc=5",
+   "publicado": "2026-12-22T19:43-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa chega a cair 1,67%, mas reduz perdas com notícias sobre a equipe de Trabuco",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcWhVdWtvMFkxaHZtQjRxWFJseGtZandUZVZCQ1d0TnRSRnhiSVdpZWNTbzh6UUtMMWM4akZDT21DSGZnbmpEZnhrRGVPNGNNQ1lUWEZJNDJDdnhyVHgzbmVKdlNqby1lRjZZ?oc=5",
+   "publicado": "2026-12-22T18:54-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -191,86 +155,6 @@
    ],
    "tickers": [
     "WEGE3"
-   ]
-  },
-  {
-   "titulo": "Soja, milho e trigo caem em Chicago enquanto operadores aguardam relatório de inflação dos EUA",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94LUNlVE9RU01DdUQ2REhaMWZIQ0NxaC1RQXAwVXhWSHN0VzNxbi02T0dqVjR2Uk5HYTBtTzBEVHYwZU1YQ05JRG5Sc1FUMURNeVd0cUJLbVdEODY4UzlodnhsSkVyejhYS3c?oc=5",
-   "publicado": "2026-12-22T17:49-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar à vista ronda estabilidade em dia de baixa liquidez",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEZ0d0hrTVJpWkZ2bzhyUDNuNGVOX183ZGxkajF4VFhtcWZwN1E0NVh0YXI1bEZQeWZCdzFISXFpbkVveWJnSFU0UlJ1ck9xTzczelQzcE90S2FxbGg4aGNUYU9TQVdyZF9WMmpVYVVSeXZNc0ljMkh5VVdGa2lWQUw4dHNjaGlwcXEwSTNmR0VUYzhOd3psQlFqYWJUdjlGZ3I1MU9ROWNROTJUUGdzY1RsMDNyUdIBxAFBVV95cUxNSzktR3F3QzlHX2ZQNzF2YV9JRlZFZlEzcnZ0Z1lBLWZ1RzVtTTF3NXFvclRNQUk0dTBiaXJFMnAyWTFSMXhnY2l3MXl0cnQ5SkdoWGZXTFZoTnVlSi1PZ0Rua3VWVENQS0E2TWRfSDhDZjVTN1V6eTBHUmctVnYzbWxHTm83R1pzekNQWDFRZVh4VG0yWWVmM29pUVQyamg3bFN2LWxOSjJyRnp1ZWExWmd6UmV3SVh3Wl80b202aUthemU5?oc=5",
-   "publicado": "2026-12-22T17:28-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "publicado": "2026-12-22T17:17-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar tem ligeira queda e fecha a R$ 5,65 à espera de inflação e definições na equipe de Trabuco",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKYXhVOTE2SXVNRVBFOHllS0U2N1VHYkJzdjBXZlZybXF1QVJPeWI4clBxdDQ1VUFRQ0luclBxTlFlSUhRcDEySVRsQkZ5VHBSYjJqbERZaWdPazVqLWZN?oc=5",
-   "publicado": "2026-12-22T17:07-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Taxas dos DIs recuam de olho em dados de inflação",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaUpHVTlmbl8ycEJwNk9ad2VnWGpHdmtVYUMxY0wtOXA0YUlFQlQ1a2g0LUxoSTRiRkF0eWFacXNVb3NzeDBoanp1S2Rpc0s3eGxaTTNmZ1E4WnljM0dYaTVIcUtLS0JwS3QwNlVGbGkzeXA2czdQSFcwR0RPSGgtb2dBR3NTS3V6ckNyTkJXWjRaUdIBlwFBVV95cUxPLW1EazNGbzM3cWRidktDb29RU0hBRzBzWlJCREZhVEJSamZ4cm5qeV9BREpkVTJKcHVablUxeDRLZUs4QlFWMC1vaUJKUXhHWmRrbm51QS1ZWU4yQVEtWU9DRHkwa1U0MlpCSDI2ZW5jaF9GMEcyaHI4SXVzTV9qQzFVTExJLVdVOUxEWUxnMGoxakl2NHQw?oc=5",
-   "publicado": "2026-12-22T17:05-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Wall Street recua com restrições à exportação de chips, e Nvidia amplia perdas após rebaixamento de nota da S&P",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/wall-street-recua-com-restricoes-a-exportacao-de-chips-e-nvidia-amplia-perdas-apos-rebaixamento-de-nota-da-sp.shtml",
-   "publicado": "2026-12-22T16:46-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Eve, controlada pela Embraer, anuncia conclusão de testes em 'carro voador'",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/eve-controlada-da-embraer-anuncia-conclusao-de-testes-em-carro-voador.shtml",
-   "publicado": "2026-12-22T16:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EMBR3"
    ]
   }
  ]
