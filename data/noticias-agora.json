@@ -2,82 +2,110 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "publicado": "2026-12-21T20:25-03:00",
+   "titulo": "Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVWEtZjNQcUp3eWtQdzJtRFJvdmhhaVVDY2FVazh3anVIcXdYQ1dTYzRzQ3BLWFc0WEJyWUlDREFVekJDd280dXNEZXliM3RuSjdtT09yeEZGbXM4TUk2OEJQUXQzZGVuV1BQRmVCV2thTHYxYWdYUFpwTXF2NVBTNmlpZXp4X0VjZWpjYkVyU0JndlNGVTEzOEFtYk91MVgxMGpkQzZ0N1k1T19FSXQ5aFFYYjFZTjNMUzhxWWViaHJuX2JiN3kyYndLdktlZnRPYXY5cW42dzkydHdTcVVFZ2cyaw?oc=5",
+   "publicado": "2026-12-22T07:16-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "A Nike vai sair da bolsa? Como a crise ameaça sua vaga no Dow Jones",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTk9kVEZ0MW96eFlnaUVIbFQ1MkJvQm90R2wtR2xRQXRFTllVX1ZBdzRsSFNpTUN1OUt0aExkeThoaG5KT29EVzJuT3lMaFVlZ21DTk9IbzMxbEFSMFp6V1RuVklwMVdSbEJKRGc2NVRHQUdfUHpGaFZjY2NCclJyNGNyazctbEJOeV9iQnpfdjV6VXRhN1ViZEhUUXk2VEV6TDIw?oc=5",
+   "publicado": "2026-12-22T07:36-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Chip stocks fall after House passes bill tightening AI export controls",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "publicado": "2026-12-22T08:09-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar no exterior opera estável antes do PCE nos EUA",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0RxSEVId2dyVVZsSWtub08xZ1dlblBXZDdPMlktM1J4cDRSa1ZpT1M0Z1R5VmpPbGFaODh6S1daaThrSl9JZFJMR1psV0pIQ3A0TTBBZml4QVl5MTN1ZFVfVXJVMTNXWDVKc0w1a0lEQm94WklFeVJBVXZTeWVDWTBXeHdUMVREN0hFT3lteHhUWllKcENRR2g0YVZxVmZJSHQ0azRtVWRzU0pY0gG7AUFVX3lxTE5FOEdrZ05lcUtmUk5fYUV1dXRsX1pEcHJfWS1pYTlDZmZUT2U4WmtXTmc0WHVXWkNtXzk5MnBTZ01wYlk3Qm1VQmdYWEY4S3h5dExRWVZjOW92RHhJNzluOGl0aElMdFMyUkxCclBFbDU3bVR2Z25nY256VUVkSWNqamxsTXpPSWhTdTFFQXRwRjY0VDZnb0RGdmFBdHhhTXMxR2VYaFJyQ0t4OVE1Nlg2WG1GTUgtbnF1bHM?oc=5",
+   "publicado": "2026-12-22T08:15-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Cemig diz que concessões de duas hidrelétricas foram prorrogadas por 30 anos",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cemig-diz-que-concessoes-de-duas-hidreletricas-foram-prorrogadas-por-30-anos.shtml",
+   "publicado": "2026-12-22T09:04-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "CMIG4"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-21T22:25-03:00",
+ "atualizado_em": "2026-12-22T09:06-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
-  "Folha"
+  "Exame",
+  "Folha",
+  "InfoMoney",
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "publicado": "2026-12-21T22:14-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "EUA anunciam sanções contra políticos e empresários do Caribe e da América Central",
+   "titulo": "Cemig diz que concessões de duas hidrelétricas foram prorrogadas por 30 anos",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/eua-anunciam-sancoes-contra-politicos-e-empresarios-do-caribe-e-da-america-central.shtml",
-   "publicado": "2026-12-21T20:56-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cemig-diz-que-concessoes-de-duas-hidreletricas-foram-prorrogadas-por-30-anos.shtml",
+   "publicado": "2026-12-22T09:04-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO"
+    "WIN"
+   ],
+   "tickers": [
+    "CMIG4"
+   ]
+  },
+  {
+   "titulo": "Dólar no exterior opera estável antes do PCE nos EUA",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0RxSEVId2dyVVZsSWtub08xZ1dlblBXZDdPMlktM1J4cDRSa1ZpT1M0Z1R5VmpPbGFaODh6S1daaThrSl9JZFJMR1psV0pIQ3A0TTBBZml4QVl5MTN1ZFVfVXJVMTNXWDVKc0w1a0lEQm94WklFeVJBVXZTeWVDWTBXeHdUMVREN0hFT3lteHhUWllKcENRR2g0YVZxVmZJSHQ0azRtVWRzU0pY0gG7AUFVX3lxTE5FOEdrZ05lcUtmUk5fYUV1dXRsX1pEcHJfWS1pYTlDZmZUT2U4WmtXTmc0WHVXWkNtXzk5MnBTZ01wYlk3Qm1VQmdYWEY4S3h5dExRWVZjOW92RHhJNzluOGl0aElMdFMyUkxCclBFbDU3bVR2Z25nY256VUVkSWNqamxsTXpPSWhTdTFFQXRwRjY0VDZnb0RGdmFBdHhhTXMxR2VYaFJyQ0t4OVE1Nlg2WG1GTUgtbnF1bHM?oc=5",
+   "publicado": "2026-12-22T08:15-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "titulo": "Chip stocks fall after House passes bill tightening AI export controls",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "publicado": "2026-12-21T20:37-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRW95RThwb1hUWEZBR2sxcUxMV0FybHNNa1lZbk9Xa2JvYjlCOXBaWEJxNXpxQ3lfRHAzeUpvbDhQZmdSUEx0WHFqa053aXZPRTRZemZRLTZUZl84MlpTdmpHOUF4d1FqVzhqZGtiM1FpeXJJaXA1R3NiOGlKNUl5ZjNYM3hsalAwZXJWTXplTTRDcncxWW1FdTJ3ZkRqQTVSV0NfXzQ2RGFfVzQ0QjZUUlY0SDRkN0E0b2tLZm5DUjV5Vko4d2RrTEpQeEFybnVadjllSlRqOWhvb0RTV2tNUmp6S29wMDc1UlFZ?oc=5",
-   "publicado": "2026-12-21T20:32-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "publicado": "2026-12-21T20:25-03:00",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "publicado": "2026-12-22T08:09-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -85,11 +113,22 @@
    "tickers": []
   },
   {
-   "titulo": "Câmara dos EUA aprova proibição de apostas sobre guerras e terrorismo",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/camara-dos-eua-aprova-proibicao-de-apostas-sobre-guerras-e-terrorismo.shtml",
-   "publicado": "2026-12-21T19:50-03:00",
+   "titulo": "A Nike vai sair da bolsa? Como a crise ameaça sua vaga no Dow Jones",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTk9kVEZ0MW96eFlnaUVIbFQ1MkJvQm90R2wtR2xRQXRFTllVX1ZBdzRsSFNpTUN1OUt0aExkeThoaG5KT29EVzJuT3lMaFVlZ21DTk9IbzMxbEFSMFp6V1RuVklwMVdSbEJKRGc2NVRHQUdfUHpGaFZjY2NCclJyNGNyazctbEJOeV9iQnpfdjV6VXRhN1ViZEhUUXk2VEV6TDIw?oc=5",
+   "publicado": "2026-12-22T07:36-03:00",
    "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22)",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVWEtZjNQcUp3eWtQdzJtRFJvdmhhaVVDY2FVazh3anVIcXdYQ1dTYzRzQ3BLWFc0WEJyWUlDREFVekJDd280dXNEZXliM3RuSjdtT09yeEZGbXM4TUk2OEJQUXQzZGVuV1BQRmVCV2thTHYxYWdYUFpwTXF2NVBTNmlpZXp4X0VjZWpjYkVyU0JndlNGVTEzOEFtYk91MVgxMGpkQzZ0N1k1T19FSXQ5aFFYYjFZTjNMUzhxWWViaHJuX2JiN3kyYndLdktlZnRPYXY5cW42dzkydHdTcVVFZ2cyaw?oc=5",
+   "publicado": "2026-12-22T07:16-03:00",
+   "impacto": "alto",
    "ativos": [
     "WIN",
     "WDO"
