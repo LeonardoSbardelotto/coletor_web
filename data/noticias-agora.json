@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-22",
-  "atualizado_em": "2026-12-22T13:45-03:00",
+  "atualizado_em": "2026-12-22T16:17-03:00",
   "ibov": {
    "anterior": 167388.4,
    "pontos": [
@@ -175,7 +175,131 @@
     ],
     [
      "13:30",
-     164811.0
+     164829.0
+    ],
+    [
+     "13:35",
+     164842.0
+    ],
+    [
+     "13:40",
+     164616.0
+    ],
+    [
+     "13:45",
+     164675.0
+    ],
+    [
+     "13:50",
+     164735.0
+    ],
+    [
+     "13:55",
+     164795.0
+    ],
+    [
+     "14:00",
+     164697.0
+    ],
+    [
+     "14:05",
+     164727.0
+    ],
+    [
+     "14:10",
+     164889.0
+    ],
+    [
+     "14:15",
+     164855.0
+    ],
+    [
+     "14:20",
+     164780.0
+    ],
+    [
+     "14:25",
+     164812.0
+    ],
+    [
+     "14:30",
+     164816.0
+    ],
+    [
+     "14:35",
+     164796.0
+    ],
+    [
+     "14:40",
+     164832.0
+    ],
+    [
+     "14:45",
+     164852.0
+    ],
+    [
+     "14:50",
+     164793.0
+    ],
+    [
+     "14:55",
+     164788.0
+    ],
+    [
+     "15:00",
+     164848.0
+    ],
+    [
+     "15:05",
+     165127.0
+    ],
+    [
+     "15:10",
+     165478.0
+    ],
+    [
+     "15:15",
+     165321.0
+    ],
+    [
+     "15:20",
+     165290.0
+    ],
+    [
+     "15:25",
+     165238.0
+    ],
+    [
+     "15:30",
+     165252.0
+    ],
+    [
+     "15:35",
+     165447.0
+    ],
+    [
+     "15:40",
+     165511.0
+    ],
+    [
+     "15:45",
+     165447.0
+    ],
+    [
+     "15:50",
+     165499.0
+    ],
+    [
+     "15:55",
+     165539.0
+    ],
+    [
+     "16:00",
+     165545.0
+    ],
+    [
+     "16:02",
+     165564.0
     ]
    ]
   },
@@ -412,140 +536,150 @@
     ],
     [
      "13:45",
-     5.6674
+     5.6668
+    ],
+    [
+     "13:50",
+     5.6669
+    ],
+    [
+     "13:55",
+     5.6675
+    ],
+    [
+     "14:00",
+     5.6667
+    ],
+    [
+     "14:05",
+     5.6695
+    ],
+    [
+     "14:10",
+     5.6695
+    ],
+    [
+     "14:15",
+     5.6685
+    ],
+    [
+     "14:20",
+     5.669
+    ],
+    [
+     "14:25",
+     5.67
+    ],
+    [
+     "14:30",
+     5.6719
+    ],
+    [
+     "14:35",
+     5.6713
+    ],
+    [
+     "14:40",
+     5.6704
+    ],
+    [
+     "14:45",
+     5.6704
+    ],
+    [
+     "14:50",
+     5.6707
+    ],
+    [
+     "14:55",
+     5.6728
+    ],
+    [
+     "15:00",
+     5.6685
+    ],
+    [
+     "15:05",
+     5.6555
+    ],
+    [
+     "15:10",
+     5.646
+    ],
+    [
+     "15:15",
+     5.648
+    ],
+    [
+     "15:20",
+     5.6495
+    ],
+    [
+     "15:25",
+     5.65
+    ],
+    [
+     "15:30",
+     5.6535
+    ],
+    [
+     "15:35",
+     5.651
+    ],
+    [
+     "15:40",
+     5.6527
+    ],
+    [
+     "15:45",
+     5.6523
+    ],
+    [
+     "15:50",
+     5.6495
+    ],
+    [
+     "15:55",
+     5.6507
+    ],
+    [
+     "16:00",
+     5.6539
+    ],
+    [
+     "16:05",
+     5.6532
+    ],
+    [
+     "16:10",
+     5.6552
+    ],
+    [
+     "16:15",
+     5.6539
+    ],
+    [
+     "16:17",
+     5.6542
     ]
    ]
   },
   "marcadores": [
    {
-    "hora": "10:57",
-    "titulo": "Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RBQVdjamN5UHE0RGhORTJxU0JvY2Vsa3E4VVliX19MYllmbXF5dERjWFIxV1llSkVPdWlTb0hjOEt5Nm1UZW9lQnRGQkhXc3pYU01TTGctX3Vkc243NmJRd0gxendFSS1kOFZfWXg5ZlIxeEhKcGxPVFlSNE9nSmRtQkExNjBEcEt2N2RYQmM5MFBVVi1nbFZZU1pzVVU4REpqYzNSVXBnVUhzSHB2TWtzWG1XMDV3V0xucDZJLW9MSGE2Tk9SV3dfOElwaXhaZl9xSGZscFM0QmNlVTlsZmU1TkdqQdIB6wFBVV95cUxOMEdfV2c1enUwNTB3d2hreGhwUDhfb2w1VF9fY3A1RWY4YWVOTUVNSTV5eWFCakVqeVB4aURtRzhCNUhBRGhXdnV3dU8tTEtyQnZuOE1YcG42N1FBTWpUdTY0N0lHYTBVRFdxbG5Wb1Jfb0RSY2dBUnFCYXV1MnVzRGRjOHpaRUpnbC00NGhyVHpITzF0LVRLMTVKQnJtOGp3bkJuLTdsSG9NbHNUenlZdE5zR0ZWRW9PYnNFbFFWMVF3TDVxWjdXWmlhWWpoOU02b3BSWWlxZTlkWVE4NnFGa0JYZU93VXNqYmNJ?oc=5",
-    "impacto": "alto",
+    "hora": "15:18",
+    "titulo": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+    "impacto": "medio",
     "ativos": [
-     "WIN",
-     "WDO",
      "DI"
     ],
     "tickers": [],
-    "ibov30": -0.07,
+    "ibov30": 0.08,
     "dolar30": 0.08
    },
    {
-    "hora": "10:58",
-    "titulo": "O vai e vem dos bilhões estrangeiros na Bolsa brasileira e o que pode trazê-los de volta em 2027",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU3VIRGNxZEZNT1hDSWh2andBTGFGVE9rR2JvRjBFa091ay02NGlIYm5Eb3pBN1JqYVVTa01fM0pDQW13N2dVa09uTGVMWTR4ZWRTMVdNbHpYblRnOGhyb0MxZ1IwUXZlT1daQWJSejlfZXhaRklSNU9JeXhVbF9KSDV1LTZHRFhMSXdCbGV0NVFFaGJVX2lPUkVINkdyVUxtRkQzWk1qaUZreDZVNTFiRm5pV2doUjZjYUcwNC0wOHZXWXJBMWxWOXZqcTk3VjMzcHdUX2ltSnIzUnRBUTZEeVNxUVU1YlFESGFN0gHwAUFVX3lxTE1xdjRpRjFZbXlWUFhERGNsaGRJTDRqNE1wTkJYbW54Rm1Db01zSFI2ZnJjTUdaUVh6REdNd29wWlpQREVaVEdXOTk1a282RTdOdU1jVmVOM2RHMU1VVVRqRS01bFBPVkpEeUk5Vlg1Y3F2ay1NMUtCci1QSldheWdUaFdOYzd1X0p5Rlc0UHp6aVF1eXI2aEdTbnVtYUJ5d2kzUmZURmlHNTJHSXlOQXo0RktCVlVsYXpHRXYyZUhQVGJmOHhzQXpJYkhUNUltZzdDb050TWNxT1RlaWFIRFEyTmt0UHdzMXZnQXhlT2pxbA?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": -0.07,
-    "dolar30": 0.08
-   },
-   {
-    "hora": "11:10",
-    "titulo": "Eve, da Embraer, conclui teste de transição de seu carro voador e espera certificação até 2028",
-    "fonte": "Estadão",
-    "url": "https://www.estadao.com.br/economia/negocios/eve-da-embraer-conclui-teste-de-transicao-de-seu-carro-voador-e-espera-certificacao-ate-2028/",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "EMBR3"
-    ],
-    "ibov30": 0.15,
-    "dolar30": -0.02
-   },
-   {
-    "hora": "11:43",
-    "titulo": "Estrangeiros aportam R$ 2,5 bilhões em ações na B3 na primeira entrada de recursos de dezembro",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSG5EUWp3aXhSMW1hVG9CRW5jNzlhVGxuOFZ1R0VCNnhFOFNVamtDaVJOOXlBQ3JyV0oyZGRBbHF5QXh3cC1DM0ZzNER1VDczT01jRDJCSFEycXJISVBKcEFoaEI1NWxHc1RuR19fWllQVGo4VUFnU293WjRyaFNnSXlZUEpGMXRGdFB4RlkweDZoVFJPbVMxVlVSb21PSHh3OWI5U1l6X2lRUXhRNUU2YU9uYlY0dzUtaHd5OHBsX0otbUxaZE9SUm1yUXBhR2JfaE1jNEZuS0hGbDBrN2Z5WNIB7wFBVV95cUxQeFRxWGQyWHB3RVYxdDVwRkVJdmYyR0xzMUFqTWcxVEJwRFJOVWQ0d2RaZXg0aEU5SThqSnRzS0g4RE1uOUpJY1V3ZUZiVWN0MXVZakRna2lRQUh0NHpZdjkyMlI3VUhuMEdwQkZ2MDhsYzE0NlBtYXh4aWlxb3hvVmRsbHBYRURnVUJSNnQtVDNaNWVDTHdwbkNnV24xenZ1c2dTNHhaUGNTTDFGSFhKSFVWNVlrYmQyZGFWS2Q1YlJic3ZqbVQwNmdaeDFyRXhqMmM4YWcxU1pnWUJxQTVnMW8wQ1hVemVYU29CbHNYaw?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "B3SA3"
-    ],
-    "ibov30": -0.08,
-    "dolar30": 0.12
-   },
-   {
-    "hora": "12:07",
-    "titulo": "Ibovespa recua com tombo das ações de tecnologia e incerteza fiscal",
-    "fonte": "Exame",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcWhVdWtvMFkxaHZtQjRxWFJseGtZandUZVZCQ1d0TnRSRnhiSVdpZWNTbzh6UUtMMWM4akZDT21DSGZnbmpEZnhrRGVPNGNNQ1lUWEZJNDJDdnhyVHgzbmVKdlNqby1lRjZZ?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": 0.06,
-    "dolar30": -0.04
-   },
-   {
-    "hora": "12:53",
-    "titulo": "Dólar hoje sobe ante real com menor liquidez e dados no radar",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2VhTUY5R3VILXIzbENtZEFPa0dOOVpadG14TEE3RTg3cHFaMGI0elY1bXNZamdXU2FubVdTb3hEZEpwWnVsbWpJbXl6WV9mV0hXSmlHREZKazhldEE1MFM5Z19sSWJiRHJ4cFBTYkNYTjhNb1dEQms0NnZodk93TFlFWmVkTDk2OTc5Qzl3TXVGN3l3QjNkdEVnblnSAaIBQVVfeXFMTnJBcXZXcFFmZnE5cmVDNGZCdjdkQzdyMEp4clEzd0hPQS1ROGFlcGh3YWtrcDdBWGxuRVpucFFZckNNbkVZRk9CRWFLR1VDLU1YbDl4ZHBYQXdiSFNNRXBZQUctSXQwWnpxRDF6cjAybHo4amRlcHl1LTRMbzYySnlWajdxcE9rQXVkbF8yU3lvQWU2YkM0b0k3MEFIUXpEN0xn?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": -0.23,
-    "dolar30": 0.05
-   },
-   {
-    "hora": "12:58",
-    "titulo": "Chip stocks fall after House passes bill tightening AI export controls",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": -0.26,
-    "dolar30": 0.14
-   },
-   {
-    "hora": "12:59",
-    "titulo": "Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHJOV1lRYlVUd1V1MlJ3QmtjVTh5UXhsMGRwa29NRERIdERvc0pSZC1oMk92VUYzN25CYTMwQmRJZXVQNm9NVkdKOFk5NnBmZEgtejhDMzkyUHZtaEJ4ck4yWllwMm92VWdZd3JpVzdDOVhNSFhFM2JfNi1aMGU5SFVUTjMyTzhkMWJOamZwWUlPajhrVWdDb1JNeGJfc3YyUmc?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "ITUB4"
-    ],
-    "ibov30": -0.26,
-    "dolar30": 0.14
-   },
-   {
-    "hora": "13:25",
-    "titulo": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": null
-   },
-   {
-    "hora": "13:30",
+    "hora": "15:40",
     "titulo": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "fonte": "CNBC",
     "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
@@ -555,34 +689,46 @@
     ],
     "tickers": [],
     "ibov30": null,
-    "dolar30": null
+    "dolar30": 0.01
    },
    {
-    "hora": "13:31",
-    "titulo": "Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA",
+    "hora": "15:43",
+    "titulo": "Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027",
     "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2lGQnFCSkdXNU42Zl9NdjhaZVVBa3FtMzRYR2YwdXlfNUV5OWhqekd6a3h3ckhwTGRDckQyLXNiOHdKWFk1X0ZfUG56QzZKcDZXa2lxOGVmanh4Uk41TkFidlVnSlZkOFlySXNkVVZhal9Ed3FtVTZaRk9jZm02emFkVk9SaU83UmxaZjNvV3lyYm5sWnZLcFFZS1ZCWnZBTmpZSDJmRUlVbXZrTUFIeFhJQXRld3EyV1lzS0lNczhDZnFtaEhmQ1lmRUFzblZKSGI1UGU0WVVOM0hm?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeG1rRFJOeXZybkJlbE1EekhXS1FjVEJ2eVRfU21pQ2FwbmpsNFVsdkdRLTc2cy13a3lwNDRvOGRiWFc3d3NoSEVqakJoRmtva0haUmR1RzNIS0JWejVtQVp3VGxJajI2cmJCUXFVYUtlQU9iMmNhM2RaeHdRbWNwSnV3aW1CUnlRQnFsQks1c3pnOExWeTFvclJJaWEybHRHVXJ1RTVlUWtYR3lKeXE1clJiYzB2eVBhNmg3NTk1S1VIVFJnN0UtdG9KcF9PV2NPV3ZjV1kySERwZjR2?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": 0.04
+   },
+   {
+    "hora": "16:00",
+    "titulo": "Décimo terceiro salário em dólar: como parte do bônus pode virar reserva internacional",
+    "fonte": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2ZBUjhkeFJoTjZNUEJoTExhSDhDdG5EMW5qSkQtMHJHZ3N6d1ZqenpBLWtXS2F4SUQyekdrcFdIeWVWQzRYalZJUTB0Wl9YeGdoZEJvVHVTQkw1akNGSFdLTC01bmNNOHpnOG5yem1nUDlTVGY0alAyWHprVzFaSnZ4RmlXNk5rTEpsNXI4M2FYQ3oxNFFQUG9WV3lwbEp5S1RaZHg0blI3NXY4b2VzRG1FTDMtejl1UXdTcl8ySUR5Y1pzcV82a1hWaS04S2RLODBISXZ3?oc=5",
     "impacto": "medio",
     "ativos": [
-     "WIN"
+     "WDO"
     ],
-    "tickers": [
-     "ITUB4"
-    ],
+    "tickers": [],
     "ibov30": null,
     "dolar30": null
    },
    {
-    "hora": "13:43",
-    "titulo": "Safra de milho do Brasil pode atingir 147 mi t em 2026/27, estima Itaú BBA",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02UzJscGFTYmpCelAxYVhRdkx4SjI5N2o5SHdMWTVxU3V1cEpDSUh0LTg2dDdPUlpaM19CQVFHd1UwSTVpUWVLRVo4eDhuQkZTdGNsMGpMX3RrdGhhdEN3aUtCNXE?oc=5",
+    "hora": "16:03",
+    "titulo": "Eve, controlada da Embraer, anuncia conclusão de testes em 'carro voador'",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/eve-controlada-da-embraer-anuncia-conclusao-de-testes-em-carro-voador.shtml",
     "impacto": "medio",
     "ativos": [
      "WIN"
     ],
     "tickers": [
-     "ITUB4"
+     "EMBR3"
     ],
     "ibov30": null,
     "dolar30": null
@@ -591,34 +737,81 @@
  },
  "hoje": [
   {
-   "titulo": "Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65",
+   "titulo": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "publicado": "2026-12-22T15:18-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "publicado": "2026-12-22T15:40-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027",
    "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RBQVdjamN5UHE0RGhORTJxU0JvY2Vsa3E4VVliX19MYllmbXF5dERjWFIxV1llSkVPdWlTb0hjOEt5Nm1UZW9lQnRGQkhXc3pYU01TTGctX3Vkc243NmJRd0gxendFSS1kOFZfWXg5ZlIxeEhKcGxPVFlSNE9nSmRtQkExNjBEcEt2N2RYQmM5MFBVVi1nbFZZU1pzVVU4REpqYzNSVXBnVUhzSHB2TWtzWG1XMDV3V0xucDZJLW9MSGE2Tk9SV3dfOElwaXhaZl9xSGZscFM0QmNlVTlsZmU1TkdqQdIB6wFBVV95cUxOMEdfV2c1enUwNTB3d2hreGhwUDhfb2w1VF9fY3A1RWY4YWVOTUVNSTV5eWFCakVqeVB4aURtRzhCNUhBRGhXdnV3dU8tTEtyQnZuOE1YcG42N1FBTWpUdTY0N0lHYTBVRFdxbG5Wb1Jfb0RSY2dBUnFCYXV1MnVzRGRjOHpaRUpnbC00NGhyVHpITzF0LVRLMTVKQnJtOGp3bkJuLTdsSG9NbHNUenlZdE5zR0ZWRW9PYnNFbFFWMVF3TDVxWjdXWmlhWWpoOU02b3BSWWlxZTlkWVE4NnFGa0JYZU93VXNqYmNJ?oc=5",
-   "publicado": "2026-12-22T10:57-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeG1rRFJOeXZybkJlbE1EekhXS1FjVEJ2eVRfU21pQ2FwbmpsNFVsdkdRLTc2cy13a3lwNDRvOGRiWFc3d3NoSEVqakJoRmtva0haUmR1RzNIS0JWejVtQVp3VGxJajI2cmJCUXFVYUtlQU9iMmNhM2RaeHdRbWNwSnV3aW1CUnlRQnFsQks1c3pnOExWeTFvclJJaWEybHRHVXJ1RTVlUWtYR3lKeXE1clJiYzB2eVBhNmg3NTk1S1VIVFJnN0UtdG9KcF9PV2NPV3ZjV1kySERwZjR2?oc=5",
+   "publicado": "2026-12-22T15:43-03:00",
    "impacto": "alto",
    "ativos": [
-    "WIN",
     "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "O vai e vem dos bilhões estrangeiros na Bolsa brasileira e o que pode trazê-los de volta em 2027",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU3VIRGNxZEZNT1hDSWh2andBTGFGVE9rR2JvRjBFa091ay02NGlIYm5Eb3pBN1JqYVVTa01fM0pDQW13N2dVa09uTGVMWTR4ZWRTMVdNbHpYblRnOGhyb0MxZ1IwUXZlT1daQWJSejlfZXhaRklSNU9JeXhVbF9KSDV1LTZHRFhMSXdCbGV0NVFFaGJVX2lPUkVINkdyVUxtRkQzWk1qaUZreDZVNTFiRm5pV2doUjZjYUcwNC0wOHZXWXJBMWxWOXZqcTk3VjMzcHdUX2ltSnIzUnRBUTZEeVNxUVU1YlFESGFN0gHwAUFVX3lxTE1xdjRpRjFZbXlWUFhERGNsaGRJTDRqNE1wTkJYbW54Rm1Db01zSFI2ZnJjTUdaUVh6REdNd29wWlpQREVaVEdXOTk1a282RTdOdU1jVmVOM2RHMU1VVVRqRS01bFBPVkpEeUk5Vlg1Y3F2ay1NMUtCci1QSldheWdUaFdOYzd1X0p5Rlc0UHp6aVF1eXI2aEdTbnVtYUJ5d2kzUmZURmlHNTJHSXlOQXo0RktCVlVsYXpHRXYyZUhQVGJmOHhzQXpJYkhUNUltZzdDb050TWNxT1RlaWFIRFEyTmt0UHdzMXZnQXhlT2pxbA?oc=5",
-   "publicado": "2026-12-22T10:58-03:00",
+   "titulo": "Décimo terceiro salário em dólar: como parte do bônus pode virar reserva internacional",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2ZBUjhkeFJoTjZNUEJoTExhSDhDdG5EMW5qSkQtMHJHZ3N6d1ZqenpBLWtXS2F4SUQyekdrcFdIeWVWQzRYalZJUTB0Wl9YeGdoZEJvVHVTQkw1akNGSFdLTC01bmNNOHpnOG5yem1nUDlTVGY0alAyWHprVzFaSnZ4RmlXNk5rTEpsNXI4M2FYQ3oxNFFQUG9WV3lwbEp5S1RaZHg0blI3NXY4b2VzRG1FTDMtejl1UXdTcl8ySUR5Y1pzcV82a1hWaS04S2RLODBISXZ3?oc=5",
+   "publicado": "2026-12-22T16:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Eve, da Embraer, conclui teste de transição de seu carro voador e espera certificação até 2028",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/eve-da-embraer-conclui-teste-de-transicao-de-seu-carro-voador-e-espera-certificacao-ate-2028/",
-   "publicado": "2026-12-22T11:10-03:00",
+   "titulo": "Eve, controlada da Embraer, anuncia conclusão de testes em 'carro voador'",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/eve-controlada-da-embraer-anuncia-conclusao-de-testes-em-carro-voador.shtml",
+   "publicado": "2026-12-22T16:03-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "EMBR3"
+   ]
+  }
+ ],
+ "enviadas": [],
+ "atualizado_em": "2026-12-22T16:17-03:00",
+ "janela_horas": 3,
+ "fontes_ok": [
+  "Agência Brasil",
+  "Bloomberg Línea",
+  "CNBC",
+  "CNN Brasil",
+  "Estadão",
+  "Folha"
+ ],
+ "noticias": [
+  {
+   "titulo": "Eve, controlada da Embraer, anuncia conclusão de testes em 'carro voador'",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/eve-controlada-da-embraer-anuncia-conclusao-de-testes-em-carro-voador.shtml",
+   "publicado": "2026-12-22T16:03-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -628,176 +821,12 @@
    ]
   },
   {
-   "titulo": "Estrangeiros aportam R$ 2,5 bilhões em ações na B3 na primeira entrada de recursos de dezembro",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSG5EUWp3aXhSMW1hVG9CRW5jNzlhVGxuOFZ1R0VCNnhFOFNVamtDaVJOOXlBQ3JyV0oyZGRBbHF5QXh3cC1DM0ZzNER1VDczT01jRDJCSFEycXJISVBKcEFoaEI1NWxHc1RuR19fWllQVGo4VUFnU293WjRyaFNnSXlZUEpGMXRGdFB4RlkweDZoVFJPbVMxVlVSb21PSHh3OWI5U1l6X2lRUXhRNUU2YU9uYlY0dzUtaHd5OHBsX0otbUxaZE9SUm1yUXBhR2JfaE1jNEZuS0hGbDBrN2Z5WNIB7wFBVV95cUxQeFRxWGQyWHB3RVYxdDVwRkVJdmYyR0xzMUFqTWcxVEJwRFJOVWQ0d2RaZXg0aEU5SThqSnRzS0g4RE1uOUpJY1V3ZUZiVWN0MXVZakRna2lRQUh0NHpZdjkyMlI3VUhuMEdwQkZ2MDhsYzE0NlBtYXh4aWlxb3hvVmRsbHBYRURnVUJSNnQtVDNaNWVDTHdwbkNnV24xenZ1c2dTNHhaUGNTTDFGSFhKSFVWNVlrYmQyZGFWS2Q1YlJic3ZqbVQwNmdaeDFyRXhqMmM4YWcxU1pnWUJxQTVnMW8wQ1hVemVYU29CbHNYaw?oc=5",
-   "publicado": "2026-12-22T11:43-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "B3SA3"
-   ]
-  },
-  {
-   "titulo": "Ibovespa recua com tombo das ações de tecnologia e incerteza fiscal",
-   "fonte": "Exame",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcWhVdWtvMFkxaHZtQjRxWFJseGtZandUZVZCQ1d0TnRSRnhiSVdpZWNTbzh6UUtMMWM4akZDT21DSGZnbmpEZnhrRGVPNGNNQ1lUWEZJNDJDdnhyVHgzbmVKdlNqby1lRjZZ?oc=5",
-   "publicado": "2026-12-22T12:07-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar hoje sobe ante real com menor liquidez e dados no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2VhTUY5R3VILXIzbENtZEFPa0dOOVpadG14TEE3RTg3cHFaMGI0elY1bXNZamdXU2FubVdTb3hEZEpwWnVsbWpJbXl6WV9mV0hXSmlHREZKazhldEE1MFM5Z19sSWJiRHJ4cFBTYkNYTjhNb1dEQms0NnZodk93TFlFWmVkTDk2OTc5Qzl3TXVGN3l3QjNkdEVnblnSAaIBQVVfeXFMTnJBcXZXcFFmZnE5cmVDNGZCdjdkQzdyMEp4clEzd0hPQS1ROGFlcGh3YWtrcDdBWGxuRVpucFFZckNNbkVZRk9CRWFLR1VDLU1YbDl4ZHBYQXdiSFNNRXBZQUctSXQwWnpxRDF6cjAybHo4amRlcHl1LTRMbzYySnlWajdxcE9rQXVkbF8yU3lvQWU2YkM0b0k3MEFIUXpEN0xn?oc=5",
-   "publicado": "2026-12-22T12:53-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Chip stocks fall after House passes bill tightening AI export controls",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "publicado": "2026-12-22T12:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHJOV1lRYlVUd1V1MlJ3QmtjVTh5UXhsMGRwa29NRERIdERvc0pSZC1oMk92VUYzN25CYTMwQmRJZXVQNm9NVkdKOFk5NnBmZEgtejhDMzkyUHZtaEJ4ck4yWllwMm92VWdZd3JpVzdDOVhNSFhFM2JfNi1aMGU5SFVUTjMyTzhkMWJOamZwWUlPajhrVWdDb1JNeGJfc3YyUmc?oc=5",
-   "publicado": "2026-12-22T12:59-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "ITUB4"
-   ]
-  },
-  {
-   "titulo": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-   "publicado": "2026-12-22T13:25-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "publicado": "2026-12-22T13:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2lGQnFCSkdXNU42Zl9NdjhaZVVBa3FtMzRYR2YwdXlfNUV5OWhqekd6a3h3ckhwTGRDckQyLXNiOHdKWFk1X0ZfUG56QzZKcDZXa2lxOGVmanh4Uk41TkFidlVnSlZkOFlySXNkVVZhal9Ed3FtVTZaRk9jZm02emFkVk9SaU83UmxaZjNvV3lyYm5sWnZLcFFZS1ZCWnZBTmpZSDJmRUlVbXZrTUFIeFhJQXRld3EyV1lzS0lNczhDZnFtaEhmQ1lmRUFzblZKSGI1UGU0WVVOM0hm?oc=5",
-   "publicado": "2026-12-22T13:31-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "ITUB4"
-   ]
-  },
-  {
-   "titulo": "Safra de milho do Brasil pode atingir 147 mi t em 2026/27, estima Itaú BBA",
+   "titulo": "Décimo terceiro salário em dólar: como parte do bônus pode virar reserva internacional",
    "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02UzJscGFTYmpCelAxYVhRdkx4SjI5N2o5SHdMWTVxU3V1cEpDSUh0LTg2dDdPUlpaM19CQVFHd1UwSTVpUWVLRVo4eDhuQkZTdGNsMGpMX3RrdGhhdEN3aUtCNXE?oc=5",
-   "publicado": "2026-12-22T13:43-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2ZBUjhkeFJoTjZNUEJoTExhSDhDdG5EMW5qSkQtMHJHZ3N6d1ZqenpBLWtXS2F4SUQyekdrcFdIeWVWQzRYalZJUTB0Wl9YeGdoZEJvVHVTQkw1akNGSFdLTC01bmNNOHpnOG5yem1nUDlTVGY0alAyWHprVzFaSnZ4RmlXNk5rTEpsNXI4M2FYQ3oxNFFQUG9WV3lwbEp5S1RaZHg0blI3NXY4b2VzRG1FTDMtejl1UXdTcl8ySUR5Y1pzcV82a1hWaS04S2RLODBISXZ3?oc=5",
+   "publicado": "2026-12-22T16:00-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "ITUB4"
-   ]
-  }
- ],
- "enviadas": [],
- "atualizado_em": "2026-12-22T13:45-03:00",
- "janela_horas": 3,
- "fontes_ok": [
-  "Agência Brasil",
-  "Bloomberg Línea",
-  "CNBC",
-  "CNN Brasil",
-  "Estadão",
-  "Exame",
-  "Folha",
-  "InfoMoney",
-  "Money Times",
-  "Valor"
- ],
- "noticias": [
-  {
-   "titulo": "Safra de milho do Brasil pode atingir 147 mi t em 2026/27, estima Itaú BBA",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02UzJscGFTYmpCelAxYVhRdkx4SjI5N2o5SHdMWTVxU3V1cEpDSUh0LTg2dDdPUlpaM19CQVFHd1UwSTVpUWVLRVo4eDhuQkZTdGNsMGpMX3RrdGhhdEN3aUtCNXE?oc=5",
-   "publicado": "2026-12-22T13:43-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "ITUB4"
-   ]
-  },
-  {
-   "titulo": "Ibovespa atinge patamar que antecedeu fortes altas no passado, aponta Itaú BBA",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd2lGQnFCSkdXNU42Zl9NdjhaZVVBa3FtMzRYR2YwdXlfNUV5OWhqekd6a3h3ckhwTGRDckQyLXNiOHdKWFk1X0ZfUG56QzZKcDZXa2lxOGVmanh4Uk41TkFidlVnSlZkOFlySXNkVVZhal9Ed3FtVTZaRk9jZm02emFkVk9SaU83UmxaZjNvV3lyYm5sWnZLcFFZS1ZCWnZBTmpZSDJmRUlVbXZrTUFIeFhJQXRld3EyV1lzS0lNczhDZnFtaEhmQ1lmRUFzblZKSGI1UGU0WVVOM0hm?oc=5",
-   "publicado": "2026-12-22T13:31-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "ITUB4"
-   ]
-  },
-  {
-   "titulo": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "publicado": "2026-12-22T13:30-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-   "publicado": "2026-12-22T13:25-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
     "WDO"
    ],
    "tickers": []
@@ -806,7 +835,7 @@
    "titulo": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-   "publicado": "2026-12-22T13:23-03:00",
+   "publicado": "2026-12-22T15:44-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -815,99 +844,48 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHJOV1lRYlVUd1V1MlJ3QmtjVTh5UXhsMGRwa29NRERIdERvc0pSZC1oMk92VUYzN25CYTMwQmRJZXVQNm9NVkdKOFk5NnBmZEgtejhDMzkyUHZtaEJ4ck4yWllwMm92VWdZd3JpVzdDOVhNSFhFM2JfNi1aMGU5SFVUTjMyTzhkMWJOamZwWUlPajhrVWdDb1JNeGJfc3YyUmc?oc=5",
-   "publicado": "2026-12-22T12:59-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "ITUB4"
-   ]
-  },
-  {
-   "titulo": "Chip stocks fall after House passes bill tightening AI export controls",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "publicado": "2026-12-22T12:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar hoje sobe ante real com menor liquidez e dados no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2VhTUY5R3VILXIzbENtZEFPa0dOOVpadG14TEE3RTg3cHFaMGI0elY1bXNZamdXU2FubVdTb3hEZEpwWnVsbWpJbXl6WV9mV0hXSmlHREZKazhldEE1MFM5Z19sSWJiRHJ4cFBTYkNYTjhNb1dEQms0NnZodk93TFlFWmVkTDk2OTc5Qzl3TXVGN3l3QjNkdEVnblnSAaIBQVVfeXFMTnJBcXZXcFFmZnE5cmVDNGZCdjdkQzdyMEp4clEzd0hPQS1ROGFlcGh3YWtrcDdBWGxuRVpucFFZckNNbkVZRk9CRWFLR1VDLU1YbDl4ZHBYQXdiSFNNRXBZQUctSXQwWnpxRDF6cjAybHo4amRlcHl1LTRMbzYySnlWajdxcE9rQXVkbF8yU3lvQWU2YkM0b0k3MEFIUXpEN0xn?oc=5",
-   "publicado": "2026-12-22T12:53-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa recua com tombo das ações de tecnologia e incerteza fiscal",
-   "fonte": "Exame",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcWhVdWtvMFkxaHZtQjRxWFJseGtZandUZVZCQ1d0TnRSRnhiSVdpZWNTbzh6UUtMMWM4akZDT21DSGZnbmpEZnhrRGVPNGNNQ1lUWEZJNDJDdnhyVHgzbmVKdlNqby1lRjZZ?oc=5",
-   "publicado": "2026-12-22T12:07-03:00",
+   "titulo": "Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeG1rRFJOeXZybkJlbE1EekhXS1FjVEJ2eVRfU21pQ2FwbmpsNFVsdkdRLTc2cy13a3lwNDRvOGRiWFc3d3NoSEVqakJoRmtva0haUmR1RzNIS0JWejVtQVp3VGxJajI2cmJCUXFVYUtlQU9iMmNhM2RaeHdRbWNwSnV3aW1CUnlRQnFsQks1c3pnOExWeTFvclJJaWEybHRHVXJ1RTVlUWtYR3lKeXE1clJiYzB2eVBhNmg3NTk1S1VIVFJnN0UtdG9KcF9PV2NPV3ZjV1kySERwZjR2?oc=5",
+   "publicado": "2026-12-22T15:43-03:00",
    "impacto": "alto",
    "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Estrangeiros aportam R$ 2,5 bilhões em ações na B3 na primeira entrada de recursos de dezembro",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSG5EUWp3aXhSMW1hVG9CRW5jNzlhVGxuOFZ1R0VCNnhFOFNVamtDaVJOOXlBQ3JyV0oyZGRBbHF5QXh3cC1DM0ZzNER1VDczT01jRDJCSFEycXJISVBKcEFoaEI1NWxHc1RuR19fWllQVGo4VUFnU293WjRyaFNnSXlZUEpGMXRGdFB4RlkweDZoVFJPbVMxVlVSb21PSHh3OWI5U1l6X2lRUXhRNUU2YU9uYlY0dzUtaHd5OHBsX0otbUxaZE9SUm1yUXBhR2JfaE1jNEZuS0hGbDBrN2Z5WNIB7wFBVV95cUxQeFRxWGQyWHB3RVYxdDVwRkVJdmYyR0xzMUFqTWcxVEJwRFJOVWQ0d2RaZXg0aEU5SThqSnRzS0g4RE1uOUpJY1V3ZUZiVWN0MXVZakRna2lRQUh0NHpZdjkyMlI3VUhuMEdwQkZ2MDhsYzE0NlBtYXh4aWlxb3hvVmRsbHBYRURnVUJSNnQtVDNaNWVDTHdwbkNnV24xenZ1c2dTNHhaUGNTTDFGSFhKSFVWNVlrYmQyZGFWS2Q1YlJic3ZqbVQwNmdaeDFyRXhqMmM4YWcxU1pnWUJxQTVnMW8wQ1hVemVYU29CbHNYaw?oc=5",
-   "publicado": "2026-12-22T11:43-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "B3SA3"
-   ]
-  },
-  {
-   "titulo": "Eve, da Embraer, conclui teste de transição de seu carro voador e espera certificação até 2028",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/negocios/eve-da-embraer-conclui-teste-de-transicao-de-seu-carro-voador-e-espera-certificacao-ate-2028/",
-   "publicado": "2026-12-22T11:10-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EMBR3"
-   ]
-  },
-  {
-   "titulo": "O vai e vem dos bilhões estrangeiros na Bolsa brasileira e o que pode trazê-los de volta em 2027",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU3VIRGNxZEZNT1hDSWh2andBTGFGVE9rR2JvRjBFa091ay02NGlIYm5Eb3pBN1JqYVVTa01fM0pDQW13N2dVa09uTGVMWTR4ZWRTMVdNbHpYblRnOGhyb0MxZ1IwUXZlT1daQWJSejlfZXhaRklSNU9JeXhVbF9KSDV1LTZHRFhMSXdCbGV0NVFFaGJVX2lPUkVINkdyVUxtRkQzWk1qaUZreDZVNTFiRm5pV2doUjZjYUcwNC0wOHZXWXJBMWxWOXZqcTk3VjMzcHdUX2ltSnIzUnRBUTZEeVNxUVU1YlFESGFN0gHwAUFVX3lxTE1xdjRpRjFZbXlWUFhERGNsaGRJTDRqNE1wTkJYbW54Rm1Db01zSFI2ZnJjTUdaUVh6REdNd29wWlpQREVaVEdXOTk1a282RTdOdU1jVmVOM2RHMU1VVVRqRS01bFBPVkpEeUk5Vlg1Y3F2ay1NMUtCci1QSldheWdUaFdOYzd1X0p5Rlc0UHp6aVF1eXI2aEdTbnVtYUJ5d2kzUmZURmlHNTJHSXlOQXo0RktCVlVsYXpHRXYyZUhQVGJmOHhzQXpJYkhUNUltZzdDb050TWNxT1RlaWFIRFEyTmt0UHdzMXZnQXhlT2pxbA?oc=5",
-   "publicado": "2026-12-22T10:58-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa cai 1% com julgamento no STF e cenário fiscal; dólar sobe R$ 5,65",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3RBQVdjamN5UHE0RGhORTJxU0JvY2Vsa3E4VVliX19MYllmbXF5dERjWFIxV1llSkVPdWlTb0hjOEt5Nm1UZW9lQnRGQkhXc3pYU01TTGctX3Vkc243NmJRd0gxendFSS1kOFZfWXg5ZlIxeEhKcGxPVFlSNE9nSmRtQkExNjBEcEt2N2RYQmM5MFBVVi1nbFZZU1pzVVU4REpqYzNSVXBnVUhzSHB2TWtzWG1XMDV3V0xucDZJLW9MSGE2Tk9SV3dfOElwaXhaZl9xSGZscFM0QmNlVTlsZmU1TkdqQdIB6wFBVV95cUxOMEdfV2c1enUwNTB3d2hreGhwUDhfb2w1VF9fY3A1RWY4YWVOTUVNSTV5eWFCakVqeVB4aURtRzhCNUhBRGhXdnV3dU8tTEtyQnZuOE1YcG42N1FBTWpUdTY0N0lHYTBVRFdxbG5Wb1Jfb0RSY2dBUnFCYXV1MnVzRGRjOHpaRUpnbC00NGhyVHpITzF0LVRLMTVKQnJtOGp3bkJuLTdsSG9NbHNUenlZdE5zR0ZWRW9PYnNFbFFWMVF3TDVxWjdXWmlhWWpoOU02b3BSWWlxZTlkWVE4NnFGa0JYZU93VXNqYmNJ?oc=5",
-   "publicado": "2026-12-22T10:57-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
     "WDO",
     "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "publicado": "2026-12-22T15:40-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "publicado": "2026-12-22T15:18-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+   "publicado": "2026-12-22T14:52-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   }
