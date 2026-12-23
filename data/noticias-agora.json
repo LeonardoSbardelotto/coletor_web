@@ -2,10 +2,78 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Por que mulheres no comando do Banco Central Europeu são uma raridade",
+   "titulo": "Treasury yields are little changed ahead of PCE inflation data",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "publicado": "2026-12-23T07:06-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFlHQ1RkV2ZhTW5NYndic21FekI0V3RCVE5xV3UzaWhIcWx5aFluZU9JTnlxMDFNTUhfdjBNcVI2aDQyallLeTVVbXFtb3B1TnJUd0M0QksydnJrZHQtcXhCNGF0dm1aT1g4X2hUQWZrNFcwVzZGUnRhNkZWVGNYV19CNzI0eUQwcU1URU1ta0xnVzFqZGgzcFE5Q2NjZklsY1FCWlVxNDBfZkpnRDk3Nl9GNVkwT3RuVmowZ9IBywFBVV95cUxNbTlTX2lrM3pBQjJwX3VUdUowaEVTb3h6M3dHWWxGS012ZVRBUnRrQTlaZ24yWVE3ai1uSlRTUktmTEhtd3NBOVBVMHJmRjRybWpWSVFZTDZOUl90aGM0UWNLelp5dzVFazFKb1gtQW1kcnRyaWgwLV9RSXBZN1owUmw5Ni0zbmR6RWxKelVMRGVWVDl0Zkx0bTI5TDFZbVVUODFodlNHcGppZkZDRTJNbS1iQVNGbEhiMXI3Sk1HR1JCRXFnS3dYY3Q5Zw?oc=5",
+   "publicado": "2026-12-23T08:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "publicado": "2026-12-23T08:40-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Maior baixa do Ibovespa em 2026, ação da CSN (CSNA3) volta a patamares de 2016",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkltVHgwamdUcmlTcUVCVXd3MVItekFQcHlISUN6WGJ3OF9HQWEwVmtFdU5LbWFhakJySzU5WFl1aTc3TUpONWFYd0poVUoyZlU5R1RJSkNaSnRyYUJuY3FTYTFCM0Z0NlZSLUE3bEZZWHVua1I3MmRaOTRJNDZBVmFnbXJ0S2xJVngyNFE5cFItNVViWGdXbVhCTE04Wkp0MTdqdk8wSm4yS19IQnJwcm5Qb1DSAboBQVVfeXFMTkRvT3hPSi1xR2NpNTF3WTYzeWt3UVNqUFlGMFA2MHFUOEpSM1psMjlHbHZIOU5DYTMtWE9LY1BIN1N0SXlIdTF0SVM5UHhwX0dmVFU0SFlSbXByRmw2V3kxUTMxQWd2Um1BLWZuOUpsX285Wm1EcGtqQzBmMGxrX0V2ekhwWWVIWGs0U3haWE9kSkZKY3VaS0ZWNktNN2FNdUJMclMxNFpzQjVCMmMwV2RkRVpYSmFtajdn?oc=5",
+   "publicado": "2026-12-23T08:50-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "CSNA3"
+   ]
+  },
+  {
+   "titulo": "IPCA-15 acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/por-que-mulheres-no-comando-do-banco-central-europeu-sao-uma-raridade.shtml",
-   "publicado": "2026-12-22T20:53-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ipca-15-acelera-em-dezembro-e-fecha-2026-com-alta-de-508-a-maior-desde-2022.shtml",
+   "publicado": "2026-12-23T09:01-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMTljRzJMUVJ5SHFMSTAyVlN0TGx2MEQ4X3lGZ2VTU0F6WU1HUXJxaGg4YzMtMkY1MUo0azVTY2VUT19OMlQ5VkY2eFNMMHUtcEd1N2pnbi0waE5DQjJRWGpnUDJZUEFKU2tBVjZIOXpVR1JsLWZjdElPRVltMVUyMVlSZ00wUTBHQkswUVlQRWRmOEcyZ1I1X2FsTFBmSFRfaFp4Q3F6NFJDVWRoZk9BRVJ2X3lpbUp5bEFzQTRzVGY1NWJVWHpUM2tKNFRDeFHSAd4BQVVfeXFMTkNmamlwZE9VcWdTanRaOEtZNXhYNE5zWk9xRWdpalVVZ2h2TFdRLW8wcUt6UVZWUXNtMEhiWmc2WEpIZk5VdXJ6RFlWUktRQ3BlZE9rQTVOZk5icEE4YkwtUXJ0cmNOckdRMUdRZWpNMnBHZ1hLRUk0ZDlHWUdwcVdzcUtxbHVhTnUyN29XUENweENUZzk0aHRIVjBkcWxoTkxKYldHZ19BdGh4Q3hpd3piRkY4Z2dTcVVXVEJyckJUTWdEbzJrdkZQemVDMl9rdVYySjdQdzAtWUVfSTBn?oc=5",
+   "publicado": "2026-12-23T09:31-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar recua com inflação nos EUA e no Brasil no radar",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclN6RV9xMjQ2MXlnZ1Z5TzJKQllCY0JWRmVKTjN4ZGVnTDVfTExsMmJUNlJQaU5PNjRCekR3RkZBUTVaMHh0VVAwNUlpeGMwd2UzeVhlZzhvRWk2WG9jWlpkYXl2N3llUVZMbzNJZUJ3NjMtaGI0UzJfRXpCbFkxR2pfbWVvckx6bWxEaFNoZFVvMjdSTzZYbEhVaVZHdk1yMFVwOVRB?oc=5",
+   "publicado": "2026-12-23T09:31-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -14,46 +82,96 @@
    "tickers": []
   },
   {
-   "titulo": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "publicado": "2026-12-22T20:56-03:00",
-   "impacto": "medio",
+   "titulo": "Dólar à vista inicia sessão estável, com investidor à espera de PCE",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQmNxaUJ6UnhnVVN5R2d2Tlg4VmNFQzVOLW5WQjRFY3NsVEJ4Q0V6VGo4REdqODg2a29YQU1EYVNMT0VRUHV2d1FLVnV1LWxiTUF6cHpuc3A5R1pPS3JqaDY4RDdxbGZSd3pnOW00MktUeFI5UVJYYWJQWEM1YXNsVjlxNkJsMmc4dlcyTlp1dWN0dmxQZUd4N2pQNHgxbjdhUFkwTXgzWU1sclNjVDdxLW9ZcWIzZVNwU1N1a3RHMWZwZ9IB0AFBVV95cUxOTFhTV2lCMm84Q3puTHJPTlpWQ0t3Q2NtUFhWT1E1MDRnREoxX1lSZW5XX1NjanB4ejBJbmdfbU9TZWpjakhCX0l4dFlqTjRCTUxpaUpNbkhmcEoyWTJpS2VGZWh0NXJuQ0RVM1VCWGdDdnJzRTdrWll2TElDZ3pNSERvNVkwTXVqNGE1RmhiTDhkc25qLWpXeUpJVDllRFFzWksyaDJuVkFZXzJUQUNjN3VaSGVXOEFucTN6dnh3ejJiN19tZTBsWUVicC03R2w0?oc=5",
+   "publicado": "2026-12-23T09:35-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
+    "WDO",
+    "DI"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/petrobras-estende-prazo-avaliar-defasagem-precos-diesel-gasolina/",
-   "publicado": "2026-12-22T20:57-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-22T23:20-03:00",
+ "atualizado_em": "2026-12-23T09:45-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
-  "Folha"
+  "Folha",
+  "InfoMoney",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Donos de refúgio para 3ª Guerra Mundial compram uma das maiores fazendas da Argentina",
+   "titulo": "Dólar à vista inicia sessão estável, com investidor à espera de PCE",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQmNxaUJ6UnhnVVN5R2d2Tlg4VmNFQzVOLW5WQjRFY3NsVEJ4Q0V6VGo4REdqODg2a29YQU1EYVNMT0VRUHV2d1FLVnV1LWxiTUF6cHpuc3A5R1pPS3JqaDY4RDdxbGZSd3pnOW00MktUeFI5UVJYYWJQWEM1YXNsVjlxNkJsMmc4dlcyTlp1dWN0dmxQZUd4N2pQNHgxbjdhUFkwTXgzWU1sclNjVDdxLW9ZcWIzZVNwU1N1a3RHMWZwZ9IB0AFBVV95cUxOTFhTV2lCMm84Q3puTHJPTlpWQ0t3Q2NtUFhWT1E1MDRnREoxX1lSZW5XX1NjanB4ejBJbmdfbU9TZWpjakhCX0l4dFlqTjRCTUxpaUpNbkhmcEoyWTJpS2VGZWh0NXJuQ0RVM1VCWGdDdnJzRTdrWll2TElDZ3pNSERvNVkwTXVqNGE1RmhiTDhkc25qLWpXeUpJVDllRFFzWksyaDJuVkFZXzJUQUNjN3VaSGVXOEFucTN6dnh3ejJiN19tZTBsWUVicC03R2w0?oc=5",
+   "publicado": "2026-12-23T09:35-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMTljRzJMUVJ5SHFMSTAyVlN0TGx2MEQ4X3lGZ2VTU0F6WU1HUXJxaGg4YzMtMkY1MUo0azVTY2VUT19OMlQ5VkY2eFNMMHUtcEd1N2pnbi0waE5DQjJRWGpnUDJZUEFKU2tBVjZIOXpVR1JsLWZjdElPRVltMVUyMVlSZ00wUTBHQkswUVlQRWRmOEcyZ1I1X2FsTFBmSFRfaFp4Q3F6NFJDVWRoZk9BRVJ2X3lpbUp5bEFzQTRzVGY1NWJVWHpUM2tKNFRDeFHSAd4BQVVfeXFMTkNmamlwZE9VcWdTanRaOEtZNXhYNE5zWk9xRWdpalVVZ2h2TFdRLW8wcUt6UVZWUXNtMEhiWmc2WEpIZk5VdXJ6RFlWUktRQ3BlZE9rQTVOZk5icEE4YkwtUXJ0cmNOckdRMUdRZWpNMnBHZ1hLRUk0ZDlHWUdwcVdzcUtxbHVhTnUyN29XUENweENUZzk0aHRIVjBkcWxoTkxKYldHZ19BdGh4Q3hpd3piRkY4Z2dTcVVXVEJyckJUTWdEbzJrdkZQemVDMl9rdVYySjdQdzAtWUVfSTBn?oc=5",
+   "publicado": "2026-12-23T09:31-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar recua com inflação nos EUA e no Brasil no radar",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclN6RV9xMjQ2MXlnZ1Z5TzJKQllCY0JWRmVKTjN4ZGVnTDVfTExsMmJUNlJQaU5PNjRCekR3RkZBUTVaMHh0VVAwNUlpeGMwd2UzeVhlZzhvRWk2WG9jWlpkYXl2N3llUVZMbzNJZUJ3NjMtaGI0UzJfRXpCbFkxR2pfbWVvckx6bWxEaFNoZFVvMjdSTzZYbEhVaVZHdk1yMFVwOVRB?oc=5",
+   "publicado": "2026-12-23T09:31-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "IPCA-15 acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/donos-de-refugio-para-3a-guerra-mundial-compram-uma-das-maiores-fazendas-da-argentina.shtml",
-   "publicado": "2026-12-22T23:00-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ipca-15-acelera-em-dezembro-e-fecha-2026-com-alta-de-508-a-maior-desde-2022.shtml",
+   "publicado": "2026-12-23T09:01-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Maior baixa do Ibovespa em 2026, ação da CSN (CSNA3) volta a patamares de 2016",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkltVHgwamdUcmlTcUVCVXd3MVItekFQcHlISUN6WGJ3OF9HQWEwVmtFdU5LbWFhakJySzU5WFl1aTc3TUpONWFYd0poVUoyZlU5R1RJSkNaSnRyYUJuY3FTYTFCM0Z0NlZSLUE3bEZZWHVua1I3MmRaOTRJNDZBVmFnbXJ0S2xJVngyNFE5cFItNVViWGdXbVhCTE04Wkp0MTdqdk8wSm4yS19IQnJwcm5Qb1DSAboBQVVfeXFMTkRvT3hPSi1xR2NpNTF3WTYzeWt3UVNqUFlGMFA2MHFUOEpSM1psMjlHbHZIOU5DYTMtWE9LY1BIN1N0SXlIdTF0SVM5UHhwX0dmVFU0SFlSbXByRmw2V3kxUTMxQWd2Um1BLWZuOUpsX285Wm1EcGtqQzBmMGxrX0V2ekhwWWVIWGs0U3haWE9kSkZKY3VaS0ZWNktNN2FNdUJMclMxNFpzQjVCMmMwV2RkRVpYSmFtajdn?oc=5",
+   "publicado": "2026-12-23T08:50-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "CSNA3"
+   ]
+  },
+  {
+   "titulo": "Trump põe em dúvida sanção de lei de restrição a chips e defende venda para China de versões menos modernas",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-poe-em-duvida-sancao-de-lei-de-restricao-a-chips-e-defende-venda-para-china-de-versoes-menos-modernas.shtml",
+   "publicado": "2026-12-23T08:50-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -62,23 +180,10 @@
    "tickers": []
   },
   {
-   "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/petrobras-estende-prazo-avaliar-defasagem-precos-diesel-gasolina/",
-   "publicado": "2026-12-22T20:57-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "titulo": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "publicado": "2026-12-22T20:56-03:00",
+   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "publicado": "2026-12-23T08:40-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -86,13 +191,23 @@
    "tickers": []
   },
   {
-   "titulo": "Por que mulheres no comando do Banco Central Europeu são uma raridade",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/por-que-mulheres-no-comando-do-banco-central-europeu-sao-uma-raridade.shtml",
-   "publicado": "2026-12-22T20:53-03:00",
-   "impacto": "alto",
+   "titulo": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFlHQ1RkV2ZhTW5NYndic21FekI0V3RCVE5xV3UzaWhIcWx5aFluZU9JTnlxMDFNTUhfdjBNcVI2aDQyallLeTVVbXFtb3B1TnJUd0M0QksydnJrZHQtcXhCNGF0dm1aT1g4X2hUQWZrNFcwVzZGUnRhNkZWVGNYV19CNzI0eUQwcU1URU1ta0xnVzFqZGgzcFE5Q2NjZklsY1FCWlVxNDBfZkpnRDk3Nl9GNVkwT3RuVmowZ9IBywFBVV95cUxNbTlTX2lrM3pBQjJwX3VUdUowaEVTb3h6M3dHWWxGS012ZVRBUnRrQTlaZ24yWVE3ai1uSlRTUktmTEhtd3NBOVBVMHJmRjRybWpWSVFZTDZOUl90aGM0UWNLelp5dzVFazFKb1gtQW1kcnRyaWgwLV9RSXBZN1owUmw5Ni0zbmR6RWxKelVMRGVWVDl0Zkx0bTI5TDFZbVVUODFodlNHcGppZkZDRTJNbS1iQVNGbEhiMXI3Sk1HR1JCRXFnS3dYY3Q5Zw?oc=5",
+   "publicado": "2026-12-23T08:00-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WDO",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Treasury yields are little changed ahead of PCE inflation data",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "publicado": "2026-12-23T07:06-03:00",
+   "impacto": "medio",
+   "ativos": [
     "DI"
    ],
    "tickers": []
