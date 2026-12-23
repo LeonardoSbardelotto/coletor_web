@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-23",
-  "atualizado_em": "2026-12-23T16:22-03:00",
+  "atualizado_em": "2026-12-23T18:36-03:00",
   "ibov": {
    "anterior": 165944.88,
    "pontos": [
@@ -299,11 +299,51 @@
     ],
     [
      "16:05",
-     166826.0
+     166857.0
     ],
     [
-     "16:07",
-     166824.0
+     "16:10",
+     166533.0
+    ],
+    [
+     "16:15",
+     166560.0
+    ],
+    [
+     "16:20",
+     166556.0
+    ],
+    [
+     "16:25",
+     166489.0
+    ],
+    [
+     "16:30",
+     166459.0
+    ],
+    [
+     "16:35",
+     166480.0
+    ],
+    [
+     "16:40",
+     166502.0
+    ],
+    [
+     "16:45",
+     166502.0
+    ],
+    [
+     "16:50",
+     166469.0
+    ],
+    [
+     "16:55",
+     166430.0
+    ],
+    [
+     "17:00",
+     166987.0
     ]
    ]
   },
@@ -664,212 +704,169 @@
     ],
     [
      "16:20",
-     5.6499
+     5.6505
     ],
     [
-     "16:22",
-     5.6502
+     "16:25",
+     5.6497
+    ],
+    [
+     "16:30",
+     5.6481
+    ],
+    [
+     "16:35",
+     5.6444
+    ],
+    [
+     "16:40",
+     5.6476
+    ],
+    [
+     "16:45",
+     5.6463
+    ],
+    [
+     "16:50",
+     5.6467
+    ],
+    [
+     "16:55",
+     5.6473
+    ],
+    [
+     "17:00",
+     5.6472
+    ],
+    [
+     "17:05",
+     5.6471
+    ],
+    [
+     "17:10",
+     5.646
+    ],
+    [
+     "17:15",
+     5.6463
+    ],
+    [
+     "17:20",
+     5.6448
+    ],
+    [
+     "17:25",
+     5.646
+    ],
+    [
+     "17:30",
+     5.6463
+    ],
+    [
+     "17:35",
+     5.6479
+    ],
+    [
+     "17:40",
+     5.6498
+    ],
+    [
+     "17:45",
+     5.6503
+    ],
+    [
+     "17:50",
+     5.65
+    ],
+    [
+     "17:55",
+     5.649
+    ],
+    [
+     "18:00",
+     5.6463
+    ],
+    [
+     "18:05",
+     5.6455
+    ],
+    [
+     "18:10",
+     5.6453
+    ],
+    [
+     "18:15",
+     5.6453
+    ],
+    [
+     "18:20",
+     5.646
+    ],
+    [
+     "18:25",
+     5.6463
     ]
    ]
   },
   "marcadores": [
    {
-    "hora": "13:50",
-    "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": 0.17,
-    "dolar30": -0.06
-   },
-   {
-    "hora": "14:26",
-    "titulo": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTF2YlhqNzNnNzNhYV9HMUVBUVVrdTBkNUF2T2tNSDA3dXkzSVhNM0hGUzlYUEVfSHVhUE9hQU14bHc3ajRGR2NzM19aOG9XdG02b0tZbFBMRWZMbWtXcEhvUmJreHJrRGhWcW5hU3RnYmpwT2tYWnhDek9kYVVSNVRxamRISV9wSGhjMjhvV0VQWDk0b0xVTV9LenZmNjZ6dl9ROXFKOWJuYVFmM2hSeEU0THk2REluR1JoX3dodXJaQktqRGNR?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [
-     "CSMG3"
-    ],
-    "ibov30": 0.03,
-    "dolar30": 0.09
-   },
-   {
-    "hora": "14:31",
-    "titulo": "Ibovespa ganha fôlego e vai às máximas com equipe econômica da Fazenda",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnBOMlA0bFdMS19HTWJXR0poOGtHelUxVG9RVXJqTUgwNVk3S1AtbzA2R3JtYkNZcHRqalRoUmdwWHh1Q2dsSzlObXhMUm1uYmo4MnZPdHJXaWhHUWdDWVRxRE1UemtSTmNoTW1OZjdNZlFTVzBrX0pVTEREeTRoVnRwamlvcjkteGRFY0Y2bFlSMkRzcFhpVlBTMTdVVXpJQnNnM2p2N0dBdUpyb2x6TXc4M3Q3cGZad1daOTB2ZHBJR0lyNnpn0gHWAUFVX3lxTE9ZRHMyZFhTeUROMVFmdGpuMWFJZ0dFZEdGVnB5a2Zqbzk4dTE2Mkw5MHduQ09ZOW1KUm5KbTVUTWJZTk51bXktLUF2WGFLeUtLWnk1czRQUXhVZGRHTkV4YlBOYWdCLVI3bFdUeTdqamZmeFBhQXdUTEhXRVBGa05JQS00M3Zkd29fRndJTXlnVEthWTdJSEpRcmJ0b0hMY18ySUJUZmlRaldsLXpLOWwwcjVobnFRbVdRMlVqZFgycXl2cEh2TWk4MnRZNng1Rkt6UmJIV1E?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": 0.03,
-    "dolar30": 0.06
-   },
-   {
-    "hora": "14:32",
-    "titulo": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
+    "hora": "17:10",
+    "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
     "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
-    "impacto": "medio",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
+    "impacto": "alto",
     "ativos": [
      "WIN",
      "WDO"
     ],
-    "tickers": [
-     "ENEV3"
-    ],
-    "ibov30": 0.03,
-    "dolar30": 0.06
-   },
-   {
-    "hora": "14:48",
-    "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
     "tickers": [],
-    "ibov30": -0.21,
-    "dolar30": 0.0
+    "ibov30": null,
+    "dolar30": 0.03
    },
    {
-    "hora": "15:14",
-    "titulo": "Ibovespa hoje supera 167 mil pontos com equipe de Trabuco e IPCA-15 no radar",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": -0.03,
-    "dolar30": -0.02
-   },
-   {
-    "hora": "15:46",
-    "titulo": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "hora": "17:27",
+    "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
     "impacto": "medio",
     "ativos": [
      "DI"
     ],
     "tickers": [],
     "ibov30": null,
-    "dolar30": 0.02
-   },
-   {
-    "hora": "15:50",
-    "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": 0.04
-   },
-   {
-    "hora": "15:59",
-    "titulo": "Ouro fecha em leve alta com inflação dos EUA e dólar no radar",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90dkVRV1VqbG9fVkJPZEhKQWMxdTdieTl2cnRlbDF5LXFLbVN0VGNvWkx0Y1pXTlotTzJvSk8wbWtidlA0Mm16QkVVOFM3dlJaNzZ2NkFrQTBLbWRZS3c?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": null
-   },
-   {
-    "hora": "16:11",
-    "titulo": "Petrobras assina contrato com a Yinson para construção de plataforma P-88",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxGU1FEWVE0VlVpMzNhaFhJWHphWTl6YUozeWFxM3cta2hGbmRQUmxJOXJVQlF2Z3FWQVRFRjZrMVJUbDJtelB6RnM5QVhoek9sV3NaWUlSdzUtejRINHNCN1NTRUR5Q2hSUmlDZ3lRd2V2RkhoOS1ZSTYzeFJTZFg2VnNkaDBjU2NjU2NYY1N6OG1XMnVnckhXaWg2VkFtLWZpNzhsLTViZE90MHc?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "PETR4"
-    ],
-    "ibov30": null,
-    "dolar30": null
+    "dolar30": 0.05
    }
   ]
  },
  "hoje": [
   {
-   "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
-   "publicado": "2026-12-23T13:50-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTF2YlhqNzNnNzNhYV9HMUVBUVVrdTBkNUF2T2tNSDA3dXkzSVhNM0hGUzlYUEVfSHVhUE9hQU14bHc3ajRGR2NzM19aOG9XdG02b0tZbFBMRWZMbWtXcEhvUmJreHJrRGhWcW5hU3RnYmpwT2tYWnhDek9kYVVSNVRxamRISV9wSGhjMjhvV0VQWDk0b0xVTV9LenZmNjZ6dl9ROXFKOWJuYVFmM2hSeEU0THk2REluR1JoX3dodXJaQktqRGNR?oc=5",
-   "publicado": "2026-12-23T14:26-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": [
-    "CSMG3"
-   ]
-  },
-  {
-   "titulo": "Ibovespa ganha fôlego e vai às máximas com equipe econômica da Fazenda",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnBOMlA0bFdMS19HTWJXR0poOGtHelUxVG9RVXJqTUgwNVk3S1AtbzA2R3JtYkNZcHRqalRoUmdwWHh1Q2dsSzlObXhMUm1uYmo4MnZPdHJXaWhHUWdDWVRxRE1UemtSTmNoTW1OZjdNZlFTVzBrX0pVTEREeTRoVnRwamlvcjkteGRFY0Y2bFlSMkRzcFhpVlBTMTdVVXpJQnNnM2p2N0dBdUpyb2x6TXc4M3Q3cGZad1daOTB2ZHBJR0lyNnpn0gHWAUFVX3lxTE9ZRHMyZFhTeUROMVFmdGpuMWFJZ0dFZEdGVnB5a2Zqbzk4dTE2Mkw5MHduQ09ZOW1KUm5KbTVUTWJZTk51bXktLUF2WGFLeUtLWnk1czRQUXhVZGRHTkV4YlBOYWdCLVI3bFdUeTdqamZmeFBhQXdUTEhXRVBGa05JQS00M3Zkd29fRndJTXlnVEthWTdJSEpRcmJ0b0hMY18ySUJUZmlRaldsLXpLOWwwcjVobnFRbVdRMlVqZFgycXl2cEh2TWk4MnRZNng1Rkt6UmJIV1E?oc=5",
-   "publicado": "2026-12-23T14:31-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
+   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
-   "publicado": "2026-12-23T14:32-03:00",
-   "impacto": "medio",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
+   "publicado": "2026-12-23T17:10-03:00",
+   "impacto": "alto",
    "ativos": [
     "WIN",
     "WDO"
    ],
-   "tickers": [
-    "ENEV3"
-   ]
+   "tickers": []
+  },
+  {
+   "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
+   "publicado": "2026-12-23T17:27-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
   },
   {
    "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "publicado": "2026-12-23T14:48-03:00",
+   "publicado": "2026-12-23T18:02-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -878,22 +875,10 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa hoje supera 167 mil pontos com equipe de Trabuco e IPCA-15 no radar",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
-   "publicado": "2026-12-23T15:14-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "titulo": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "publicado": "2026-12-23T15:46-03:00",
+   "publicado": "2026-12-23T18:10-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -904,76 +889,34 @@
    "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "publicado": "2026-12-23T15:50-03:00",
+   "publicado": "2026-12-23T18:17-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "Ouro fecha em leve alta com inflação dos EUA e dólar no radar",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90dkVRV1VqbG9fVkJPZEhKQWMxdTdieTl2cnRlbDF5LXFLbVN0VGNvWkx0Y1pXTlotTzJvSk8wbWtidlA0Mm16QkVVOFM3dlJaNzZ2NkFrQTBLbWRZS3c?oc=5",
-   "publicado": "2026-12-23T15:59-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petrobras assina contrato com a Yinson para construção de plataforma P-88",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxGU1FEWVE0VlVpMzNhaFhJWHphWTl6YUozeWFxM3cta2hGbmRQUmxJOXJVQlF2Z3FWQVRFRjZrMVJUbDJtelB6RnM5QVhoek9sV3NaWUlSdzUtejRINHNCN1NTRUR5Q2hSUmlDZ3lRd2V2RkhoOS1ZSTYzeFJTZFg2VnNkaDBjU2NjU2NYY1N6OG1XMnVnckhXaWg2VkFtLWZpNzhsLTViZE90MHc?oc=5",
-   "publicado": "2026-12-23T16:11-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-23T16:22-03:00",
+ "atualizado_em": "2026-12-23T18:36-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
-  "CNN Brasil",
   "Estadão",
-  "Folha",
-  "InfoMoney",
-  "Money Times",
-  "Valor"
+  "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Petrobras assina contrato com a Yinson para construção de plataforma P-88",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxGU1FEWVE0VlVpMzNhaFhJWHphWTl6YUozeWFxM3cta2hGbmRQUmxJOXJVQlF2Z3FWQVRFRjZrMVJUbDJtelB6RnM5QVhoek9sV3NaWUlSdzUtejRINHNCN1NTRUR5Q2hSUmlDZ3lRd2V2RkhoOS1ZSTYzeFJTZFg2VnNkaDBjU2NjU2NYY1N6OG1XMnVnckhXaWg2VkFtLWZpNzhsLTViZE90MHc?oc=5",
-   "publicado": "2026-12-23T16:11-03:00",
+   "titulo": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "publicado": "2026-12-23T18:27-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Ouro fecha em leve alta com inflação dos EUA e dólar no radar",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90dkVRV1VqbG9fVkJPZEhKQWMxdTdieTl2cnRlbDF5LXFLbVN0VGNvWkx0Y1pXTlotTzJvSk8wbWtidlA0Mm16QkVVOFM3dlJaNzZ2NkFrQTBLbWRZS3c?oc=5",
-   "publicado": "2026-12-23T15:59-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   },
@@ -981,7 +924,7 @@
    "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "publicado": "2026-12-23T15:50-03:00",
+   "publicado": "2026-12-23T18:17-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -989,37 +932,13 @@
    "tickers": []
   },
   {
-   "titulo": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "titulo": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "publicado": "2026-12-23T15:46-03:00",
+   "publicado": "2026-12-23T18:10-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa hoje supera 167 mil pontos com equipe de Trabuco e IPCA-15 no radar",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
-   "publicado": "2026-12-23T15:14-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Brinquedos com IA ganham espaço na China apesar de riscos à segurança",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/brinquedos-com-ia-ganham-espaco-na-china-apesar-de-riscos-a-seguranca.shtml",
-   "publicado": "2026-12-23T15:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
    ],
    "tickers": []
   },
@@ -1027,7 +946,7 @@
    "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "publicado": "2026-12-23T14:48-03:00",
+   "publicado": "2026-12-23T18:02-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -1036,10 +955,10 @@
    "tickers": []
   },
   {
-   "titulo": "As fábricas que estão construindo a nova ordem mundial da China",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/as-fabricas-que-estao-construindo-a-nova-ordem-mundial-da-china.shtml",
-   "publicado": "2026-12-23T14:45-03:00",
+   "titulo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "publicado": "2026-12-23T17:36-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -1048,51 +967,37 @@
    "tickers": []
   },
   {
-   "titulo": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
+   "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
-   "publicado": "2026-12-23T14:32-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
+   "publicado": "2026-12-23T17:27-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": [
-    "ENEV3"
-   ]
-  },
-  {
-   "titulo": "Ibovespa ganha fôlego e vai às máximas com equipe econômica da Fazenda",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnBOMlA0bFdMS19HTWJXR0poOGtHelUxVG9RVXJqTUgwNVk3S1AtbzA2R3JtYkNZcHRqalRoUmdwWHh1Q2dsSzlObXhMUm1uYmo4MnZPdHJXaWhHUWdDWVRxRE1UemtSTmNoTW1OZjdNZlFTVzBrX0pVTEREeTRoVnRwamlvcjkteGRFY0Y2bFlSMkRzcFhpVlBTMTdVVXpJQnNnM2p2N0dBdUpyb2x6TXc4M3Q3cGZad1daOTB2ZHBJR0lyNnpn0gHWAUFVX3lxTE9ZRHMyZFhTeUROMVFmdGpuMWFJZ0dFZEdGVnB5a2Zqbzk4dTE2Mkw5MHduQ09ZOW1KUm5KbTVUTWJZTk51bXktLUF2WGFLeUtLWnk1czRQUXhVZGRHTkV4YlBOYWdCLVI3bFdUeTdqamZmeFBhQXdUTEhXRVBGa05JQS00M3Zkd29fRndJTXlnVEthWTdJSEpRcmJ0b0hMY18ySUJUZmlRaldsLXpLOWwwcjVobnFRbVdRMlVqZFgycXl2cEh2TWk4MnRZNng1Rkt6UmJIV1E?oc=5",
-   "publicado": "2026-12-23T14:31-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTF2YlhqNzNnNzNhYV9HMUVBUVVrdTBkNUF2T2tNSDA3dXkzSVhNM0hGUzlYUEVfSHVhUE9hQU14bHc3ajRGR2NzM19aOG9XdG02b0tZbFBMRWZMbWtXcEhvUmJreHJrRGhWcW5hU3RnYmpwT2tYWnhDek9kYVVSNVRxamRISV9wSGhjMjhvV0VQWDk0b0xVTV9LenZmNjZ6dl9ROXFKOWJuYVFmM2hSeEU0THk2REluR1JoX3dodXJaQktqRGNR?oc=5",
-   "publicado": "2026-12-23T14:26-03:00",
-   "impacto": "medio",
+   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
+   "publicado": "2026-12-23T17:10-03:00",
+   "impacto": "alto",
    "ativos": [
+    "WIN",
     "WDO"
    ],
-   "tickers": [
-    "CSMG3"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
-   "publicado": "2026-12-23T13:50-03:00",
+   "titulo": "Operários que protestaram em obra da BYD encerram contratos e voltam à China",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/operarios-que-protestaram-em-obra-da-byd-encerram-contratos-e-voltam-para-china.shtml",
+   "publicado": "2026-12-23T16:52-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   }
