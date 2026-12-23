@@ -1,867 +1,6 @@
 {
- "mercado": {
-  "data": "2026-12-23",
-  "atualizado_em": "2026-12-23T18:36-03:00",
-  "ibov": {
-   "anterior": 165944.88,
-   "pontos": [
-    [
-     "10:00",
-     165639.0
-    ],
-    [
-     "10:05",
-     165613.0
-    ],
-    [
-     "10:10",
-     165650.0
-    ],
-    [
-     "10:15",
-     165550.0
-    ],
-    [
-     "10:20",
-     165419.0
-    ],
-    [
-     "10:25",
-     165534.0
-    ],
-    [
-     "10:30",
-     165613.0
-    ],
-    [
-     "10:35",
-     165862.0
-    ],
-    [
-     "10:40",
-     165781.0
-    ],
-    [
-     "10:45",
-     165736.0
-    ],
-    [
-     "10:50",
-     165694.0
-    ],
-    [
-     "10:55",
-     165717.0
-    ],
-    [
-     "11:00",
-     165747.0
-    ],
-    [
-     "11:05",
-     165821.0
-    ],
-    [
-     "11:10",
-     165797.0
-    ],
-    [
-     "11:15",
-     165629.0
-    ],
-    [
-     "11:20",
-     165574.0
-    ],
-    [
-     "11:25",
-     165509.0
-    ],
-    [
-     "11:30",
-     165448.0
-    ],
-    [
-     "11:35",
-     165624.0
-    ],
-    [
-     "11:40",
-     165791.0
-    ],
-    [
-     "11:45",
-     165960.0
-    ],
-    [
-     "11:50",
-     165762.0
-    ],
-    [
-     "11:55",
-     165669.0
-    ],
-    [
-     "12:00",
-     165590.0
-    ],
-    [
-     "12:05",
-     165924.0
-    ],
-    [
-     "12:10",
-     165947.0
-    ],
-    [
-     "12:15",
-     165776.0
-    ],
-    [
-     "12:20",
-     165736.0
-    ],
-    [
-     "12:25",
-     165760.0
-    ],
-    [
-     "12:30",
-     165901.0
-    ],
-    [
-     "12:35",
-     165919.0
-    ],
-    [
-     "12:40",
-     165919.0
-    ],
-    [
-     "12:45",
-     166070.0
-    ],
-    [
-     "12:50",
-     166170.0
-    ],
-    [
-     "12:55",
-     166263.0
-    ],
-    [
-     "13:00",
-     166314.0
-    ],
-    [
-     "13:05",
-     166636.0
-    ],
-    [
-     "13:10",
-     166487.0
-    ],
-    [
-     "13:15",
-     166486.0
-    ],
-    [
-     "13:20",
-     166496.0
-    ],
-    [
-     "13:25",
-     166625.0
-    ],
-    [
-     "13:30",
-     166607.0
-    ],
-    [
-     "13:35",
-     166689.0
-    ],
-    [
-     "13:40",
-     166753.0
-    ],
-    [
-     "13:45",
-     166718.0
-    ],
-    [
-     "13:50",
-     166700.0
-    ],
-    [
-     "13:55",
-     166676.0
-    ],
-    [
-     "14:00",
-     166899.0
-    ],
-    [
-     "14:05",
-     167048.0
-    ],
-    [
-     "14:10",
-     166954.0
-    ],
-    [
-     "14:15",
-     166989.0
-    ],
-    [
-     "14:20",
-     167068.0
-    ],
-    [
-     "14:25",
-     166987.0
-    ],
-    [
-     "14:30",
-     166900.0
-    ],
-    [
-     "14:35",
-     166890.0
-    ],
-    [
-     "14:40",
-     167019.0
-    ],
-    [
-     "14:45",
-     167072.0
-    ],
-    [
-     "14:50",
-     167040.0
-    ],
-    [
-     "14:55",
-     167032.0
-    ],
-    [
-     "15:00",
-     166957.0
-    ],
-    [
-     "15:05",
-     166924.0
-    ],
-    [
-     "15:10",
-     166750.0
-    ],
-    [
-     "15:15",
-     166727.0
-    ],
-    [
-     "15:20",
-     166659.0
-    ],
-    [
-     "15:25",
-     166674.0
-    ],
-    [
-     "15:30",
-     166685.0
-    ],
-    [
-     "15:35",
-     166678.0
-    ],
-    [
-     "15:40",
-     166692.0
-    ],
-    [
-     "15:45",
-     166686.0
-    ],
-    [
-     "15:50",
-     166745.0
-    ],
-    [
-     "15:55",
-     166785.0
-    ],
-    [
-     "16:00",
-     166869.0
-    ],
-    [
-     "16:05",
-     166857.0
-    ],
-    [
-     "16:10",
-     166533.0
-    ],
-    [
-     "16:15",
-     166560.0
-    ],
-    [
-     "16:20",
-     166556.0
-    ],
-    [
-     "16:25",
-     166489.0
-    ],
-    [
-     "16:30",
-     166459.0
-    ],
-    [
-     "16:35",
-     166480.0
-    ],
-    [
-     "16:40",
-     166502.0
-    ],
-    [
-     "16:45",
-     166502.0
-    ],
-    [
-     "16:50",
-     166469.0
-    ],
-    [
-     "16:55",
-     166430.0
-    ],
-    [
-     "17:00",
-     166987.0
-    ]
-   ]
-  },
-  "dolar": {
-   "anterior": 5.6423,
-   "pontos": [
-    [
-     "09:00",
-     5.6564
-    ],
-    [
-     "09:05",
-     5.6588
-    ],
-    [
-     "09:10",
-     5.6638
-    ],
-    [
-     "09:15",
-     5.6592
-    ],
-    [
-     "09:20",
-     5.6569
-    ],
-    [
-     "09:25",
-     5.6582
-    ],
-    [
-     "09:30",
-     5.6536
-    ],
-    [
-     "09:35",
-     5.6495
-    ],
-    [
-     "09:40",
-     5.6455
-    ],
-    [
-     "09:45",
-     5.6405
-    ],
-    [
-     "09:50",
-     5.6417
-    ],
-    [
-     "09:55",
-     5.6415
-    ],
-    [
-     "10:00",
-     5.6552
-    ],
-    [
-     "10:05",
-     5.6511
-    ],
-    [
-     "10:10",
-     5.651
-    ],
-    [
-     "10:15",
-     5.6569
-    ],
-    [
-     "10:20",
-     5.657
-    ],
-    [
-     "10:25",
-     5.6542
-    ],
-    [
-     "10:30",
-     5.6569
-    ],
-    [
-     "10:35",
-     5.6555
-    ],
-    [
-     "10:40",
-     5.6605
-    ],
-    [
-     "10:45",
-     5.6614
-    ],
-    [
-     "10:50",
-     5.6629
-    ],
-    [
-     "10:55",
-     5.6627
-    ],
-    [
-     "11:00",
-     5.6681
-    ],
-    [
-     "11:05",
-     5.6651
-    ],
-    [
-     "11:10",
-     5.6604
-    ],
-    [
-     "11:15",
-     5.6646
-    ],
-    [
-     "11:20",
-     5.6636
-    ],
-    [
-     "11:25",
-     5.6617
-    ],
-    [
-     "11:30",
-     5.658
-    ],
-    [
-     "11:35",
-     5.6546
-    ],
-    [
-     "11:40",
-     5.6541
-    ],
-    [
-     "11:45",
-     5.6505
-    ],
-    [
-     "11:50",
-     5.6579
-    ],
-    [
-     "11:55",
-     5.6577
-    ],
-    [
-     "12:00",
-     5.6561
-    ],
-    [
-     "12:05",
-     5.6568
-    ],
-    [
-     "12:10",
-     5.654
-    ],
-    [
-     "12:15",
-     5.6594
-    ],
-    [
-     "12:20",
-     5.6602
-    ],
-    [
-     "12:25",
-     5.6601
-    ],
-    [
-     "12:30",
-     5.6622
-    ],
-    [
-     "12:35",
-     5.6591
-    ],
-    [
-     "12:40",
-     5.6577
-    ],
-    [
-     "12:45",
-     5.6575
-    ],
-    [
-     "12:50",
-     5.6587
-    ],
-    [
-     "12:55",
-     5.6562
-    ],
-    [
-     "13:00",
-     5.6502
-    ],
-    [
-     "13:05",
-     5.648
-    ],
-    [
-     "13:10",
-     5.6482
-    ],
-    [
-     "13:15",
-     5.6491
-    ],
-    [
-     "13:20",
-     5.6506
-    ],
-    [
-     "13:25",
-     5.6471
-    ],
-    [
-     "13:30",
-     5.6461
-    ],
-    [
-     "13:35",
-     5.6472
-    ],
-    [
-     "13:40",
-     5.6479
-    ],
-    [
-     "13:45",
-     5.6517
-    ],
-    [
-     "13:50",
-     5.6505
-    ],
-    [
-     "13:55",
-     5.6537
-    ],
-    [
-     "14:00",
-     5.6464
-    ],
-    [
-     "14:05",
-     5.6466
-    ],
-    [
-     "14:10",
-     5.6427
-    ],
-    [
-     "14:15",
-     5.647
-    ],
-    [
-     "14:20",
-     5.6444
-    ],
-    [
-     "14:25",
-     5.6424
-    ],
-    [
-     "14:30",
-     5.6445
-    ],
-    [
-     "14:35",
-     5.6479
-    ],
-    [
-     "14:40",
-     5.6455
-    ],
-    [
-     "14:45",
-     5.6482
-    ],
-    [
-     "14:50",
-     5.6489
-    ],
-    [
-     "14:55",
-     5.6477
-    ],
-    [
-     "15:00",
-     5.6477
-    ],
-    [
-     "15:05",
-     5.6452
-    ],
-    [
-     "15:10",
-     5.6492
-    ],
-    [
-     "15:15",
-     5.6482
-    ],
-    [
-     "15:20",
-     5.6491
-    ],
-    [
-     "15:25",
-     5.6466
-    ],
-    [
-     "15:30",
-     5.6472
-    ],
-    [
-     "15:35",
-     5.6469
-    ],
-    [
-     "15:40",
-     5.6482
-    ],
-    [
-     "15:45",
-     5.6485
-    ],
-    [
-     "15:50",
-     5.6471
-    ],
-    [
-     "15:55",
-     5.6457
-    ],
-    [
-     "16:00",
-     5.6465
-    ],
-    [
-     "16:05",
-     5.6467
-    ],
-    [
-     "16:10",
-     5.6459
-    ],
-    [
-     "16:15",
-     5.6494
-    ],
-    [
-     "16:20",
-     5.6505
-    ],
-    [
-     "16:25",
-     5.6497
-    ],
-    [
-     "16:30",
-     5.6481
-    ],
-    [
-     "16:35",
-     5.6444
-    ],
-    [
-     "16:40",
-     5.6476
-    ],
-    [
-     "16:45",
-     5.6463
-    ],
-    [
-     "16:50",
-     5.6467
-    ],
-    [
-     "16:55",
-     5.6473
-    ],
-    [
-     "17:00",
-     5.6472
-    ],
-    [
-     "17:05",
-     5.6471
-    ],
-    [
-     "17:10",
-     5.646
-    ],
-    [
-     "17:15",
-     5.6463
-    ],
-    [
-     "17:20",
-     5.6448
-    ],
-    [
-     "17:25",
-     5.646
-    ],
-    [
-     "17:30",
-     5.6463
-    ],
-    [
-     "17:35",
-     5.6479
-    ],
-    [
-     "17:40",
-     5.6498
-    ],
-    [
-     "17:45",
-     5.6503
-    ],
-    [
-     "17:50",
-     5.65
-    ],
-    [
-     "17:55",
-     5.649
-    ],
-    [
-     "18:00",
-     5.6463
-    ],
-    [
-     "18:05",
-     5.6455
-    ],
-    [
-     "18:10",
-     5.6453
-    ],
-    [
-     "18:15",
-     5.6453
-    ],
-    [
-     "18:20",
-     5.646
-    ],
-    [
-     "18:25",
-     5.6463
-    ]
-   ]
-  },
-  "marcadores": [
-   {
-    "hora": "17:10",
-    "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": 0.03
-   },
-   {
-    "hora": "17:27",
-    "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": 0.05
-   }
-  ]
- },
+ "mercado": {},
  "hoje": [
-  {
-   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
-   "publicado": "2026-12-23T17:10-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
-   "publicado": "2026-12-23T17:27-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
   {
    "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "fonte": "CNBC",
@@ -886,71 +25,120 @@
    "tickers": []
   },
   {
-   "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "publicado": "2026-12-23T18:17-03:00",
+   "titulo": "Ibovespa sobe após anúncio de membros da equipe econômica e avança 1,2% na semana",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
+   "publicado": "2026-12-23T18:18-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "publicado": "2026-12-23T18:37-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa sobe 0,63% no último pregão antes do Natal com equipe de Trabuco e NY",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVk9KZlZJci1YbHJoX0VseWpSY2N5MTlkY3VGQldOZk1INXlzOUIxUlpMNnFMZUxENjYtYVFaXzBydFBJbGtsUk1femY4LTA4emI5d3E0c0pqVmJCUnFqSy0zM0JTSE9jRkxr?oc=5",
+   "publicado": "2026-12-23T18:49-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "EUA: núcleo da inflação atinge maior nível em 3 anos e reforça aposta em juro maior",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/eua-nucleo-inflacao-maior-nivel-3-anos-aposta-juro-maior/",
+   "publicado": "2026-12-23T19:22-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Para ter sucesso na questão fiscal, Trabuco terá que seguir a trinca Pessôa, Salto e Borges",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/alvaro-gribel/trabuco-seguir-trinca-pessoa-salto-borges-sucesso-questao-fiscal/",
+   "publicado": "2026-12-23T20:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+   "publicado": "2026-12-23T20:13-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Petrobras volta à energia eólica com usina de R$ 1,2 bilhão na Bahia",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/petrobras-volta-a-energia-eolica-com-usina-de-r-12-bilhao-na-bahia.shtml",
+   "publicado": "2026-12-23T20:29-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PETR4"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-23T18:36-03:00",
+ "atualizado_em": "2026-12-23T20:47-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
-  "Folha"
+  "Exame",
+  "Folha",
+  "InfoMoney"
  ],
  "noticias": [
   {
-   "titulo": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "publicado": "2026-12-23T18:27-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "publicado": "2026-12-23T18:17-03:00",
+   "titulo": "Petrobras volta à energia eólica com usina de R$ 1,2 bilhão na Bahia",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/petrobras-volta-a-energia-eolica-com-usina-de-r-12-bilhao-na-bahia.shtml",
+   "publicado": "2026-12-23T20:29-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
-   "tickers": []
+   "tickers": [
+    "PETR4"
+   ]
   },
   {
-   "titulo": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "publicado": "2026-12-23T18:10-03:00",
+   "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+   "publicado": "2026-12-23T20:13-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "publicado": "2026-12-23T18:02-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
+    "WDO"
    ],
    "tickers": []
   },
@@ -958,7 +146,7 @@
    "titulo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "publicado": "2026-12-23T17:36-03:00",
+   "publicado": "2026-12-23T20:02-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
@@ -967,10 +155,10 @@
    "tickers": []
   },
   {
-   "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
-   "publicado": "2026-12-23T17:27-03:00",
+   "titulo": "Para ter sucesso na questão fiscal, Trabuco terá que seguir a trinca Pessôa, Salto e Borges",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/alvaro-gribel/trabuco-seguir-trinca-pessoa-salto-borges-sucesso-questao-fiscal/",
+   "publicado": "2026-12-23T20:00-03:00",
    "impacto": "medio",
    "ativos": [
     "DI"
@@ -978,11 +166,22 @@
    "tickers": []
   },
   {
-   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
-   "publicado": "2026-12-23T17:10-03:00",
-   "impacto": "alto",
+   "titulo": "EUA: núcleo da inflação atinge maior nível em 3 anos e reforça aposta em juro maior",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/eua-nucleo-inflacao-maior-nivel-3-anos-aposta-juro-maior/",
+   "publicado": "2026-12-23T19:22-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "publicado": "2026-12-23T19:12-03:00",
+   "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
@@ -990,14 +189,58 @@
    "tickers": []
   },
   {
-   "titulo": "Operários que protestaram em obra da BYD encerram contratos e voltam à China",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/operarios-que-protestaram-em-obra-da-byd-encerram-contratos-e-voltam-para-china.shtml",
-   "publicado": "2026-12-23T16:52-03:00",
+   "titulo": "Ibovespa sobe 0,63% no último pregão antes do Natal com equipe de Trabuco e NY",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVk9KZlZJci1YbHJoX0VseWpSY2N5MTlkY3VGQldOZk1INXlzOUIxUlpMNnFMZUxENjYtYVFaXzBydFBJbGtsUk1femY4LTA4emI5d3E0c0pqVmJCUnFqSy0zM0JTSE9jRkxr?oc=5",
+   "publicado": "2026-12-23T18:49-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO"
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "publicado": "2026-12-23T18:37-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa sobe após anúncio de membros da equipe econômica e avança 1,2% na semana",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
+   "publicado": "2026-12-23T18:18-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "publicado": "2026-12-23T18:10-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "publicado": "2026-12-23T18:02-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
    ],
    "tickers": []
   }
