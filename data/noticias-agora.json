@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-23",
-  "atualizado_em": "2026-12-23T13:38-03:00",
+  "atualizado_em": "2026-12-23T16:22-03:00",
   "ibov": {
    "anterior": 165944.88,
    "pontos": [
@@ -167,11 +167,143 @@
     ],
     [
      "13:20",
-     166461.0
+     166496.0
     ],
     [
-     "13:23",
-     166458.0
+     "13:25",
+     166625.0
+    ],
+    [
+     "13:30",
+     166607.0
+    ],
+    [
+     "13:35",
+     166689.0
+    ],
+    [
+     "13:40",
+     166753.0
+    ],
+    [
+     "13:45",
+     166718.0
+    ],
+    [
+     "13:50",
+     166700.0
+    ],
+    [
+     "13:55",
+     166676.0
+    ],
+    [
+     "14:00",
+     166899.0
+    ],
+    [
+     "14:05",
+     167048.0
+    ],
+    [
+     "14:10",
+     166954.0
+    ],
+    [
+     "14:15",
+     166989.0
+    ],
+    [
+     "14:20",
+     167068.0
+    ],
+    [
+     "14:25",
+     166987.0
+    ],
+    [
+     "14:30",
+     166900.0
+    ],
+    [
+     "14:35",
+     166890.0
+    ],
+    [
+     "14:40",
+     167019.0
+    ],
+    [
+     "14:45",
+     167072.0
+    ],
+    [
+     "14:50",
+     167040.0
+    ],
+    [
+     "14:55",
+     167032.0
+    ],
+    [
+     "15:00",
+     166957.0
+    ],
+    [
+     "15:05",
+     166924.0
+    ],
+    [
+     "15:10",
+     166750.0
+    ],
+    [
+     "15:15",
+     166727.0
+    ],
+    [
+     "15:20",
+     166659.0
+    ],
+    [
+     "15:25",
+     166674.0
+    ],
+    [
+     "15:30",
+     166685.0
+    ],
+    [
+     "15:35",
+     166678.0
+    ],
+    [
+     "15:40",
+     166692.0
+    ],
+    [
+     "15:45",
+     166686.0
+    ],
+    [
+     "15:50",
+     166745.0
+    ],
+    [
+     "15:55",
+     166785.0
+    ],
+    [
+     "16:00",
+     166869.0
+    ],
+    [
+     "16:05",
+     166826.0
+    ],
+    [
+     "16:07",
+     166824.0
     ]
    ]
   },
@@ -400,62 +532,221 @@
     ],
     [
      "13:35",
+     5.6472
+    ],
+    [
+     "13:40",
+     5.6479
+    ],
+    [
+     "13:45",
+     5.6517
+    ],
+    [
+     "13:50",
+     5.6505
+    ],
+    [
+     "13:55",
+     5.6537
+    ],
+    [
+     "14:00",
+     5.6464
+    ],
+    [
+     "14:05",
+     5.6466
+    ],
+    [
+     "14:10",
+     5.6427
+    ],
+    [
+     "14:15",
+     5.647
+    ],
+    [
+     "14:20",
+     5.6444
+    ],
+    [
+     "14:25",
+     5.6424
+    ],
+    [
+     "14:30",
+     5.6445
+    ],
+    [
+     "14:35",
+     5.6479
+    ],
+    [
+     "14:40",
+     5.6455
+    ],
+    [
+     "14:45",
+     5.6482
+    ],
+    [
+     "14:50",
+     5.6489
+    ],
+    [
+     "14:55",
+     5.6477
+    ],
+    [
+     "15:00",
+     5.6477
+    ],
+    [
+     "15:05",
+     5.6452
+    ],
+    [
+     "15:10",
+     5.6492
+    ],
+    [
+     "15:15",
+     5.6482
+    ],
+    [
+     "15:20",
+     5.6491
+    ],
+    [
+     "15:25",
+     5.6466
+    ],
+    [
+     "15:30",
+     5.6472
+    ],
+    [
+     "15:35",
+     5.6469
+    ],
+    [
+     "15:40",
+     5.6482
+    ],
+    [
+     "15:45",
+     5.6485
+    ],
+    [
+     "15:50",
      5.6471
     ],
     [
-     "13:38",
-     5.6471
+     "15:55",
+     5.6457
+    ],
+    [
+     "16:00",
+     5.6465
+    ],
+    [
+     "16:05",
+     5.6467
+    ],
+    [
+     "16:10",
+     5.6459
+    ],
+    [
+     "16:15",
+     5.6494
+    ],
+    [
+     "16:20",
+     5.6499
+    ],
+    [
+     "16:22",
+     5.6502
     ]
    ]
   },
   "marcadores": [
    {
-    "hora": "11:29",
-    "titulo": "Aurora renova parceria com a Azul para brindes em voos no Natal e no Ano Novo",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/aurora-renova-parceria-com-a-azul-para-brindes-em-voos-no-natal-e-no-ano-novo.shtml",
+    "hora": "13:50",
+    "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
     "impacto": "medio",
     "ativos": [
      "WIN"
     ],
-    "tickers": [
-     "AZUL4"
-    ],
-    "ibov30": 0.1,
-    "dolar30": -0.07
+    "tickers": [],
+    "ibov30": 0.17,
+    "dolar30": -0.06
    },
    {
-    "hora": "11:34",
-    "titulo": "Inflação nos EUA desacelera em novembro, mas sobe a 3,8% em 12 meses",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-desacelera-em-novembro-mas-sobe-a-38-em-12-meses.shtml",
+    "hora": "14:26",
+    "titulo": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
+    "fonte": "Money Times",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTF2YlhqNzNnNzNhYV9HMUVBUVVrdTBkNUF2T2tNSDA3dXkzSVhNM0hGUzlYUEVfSHVhUE9hQU14bHc3ajRGR2NzM19aOG9XdG02b0tZbFBMRWZMbWtXcEhvUmJreHJrRGhWcW5hU3RnYmpwT2tYWnhDek9kYVVSNVRxamRISV9wSGhjMjhvV0VQWDk0b0xVTV9LenZmNjZ6dl9ROXFKOWJuYVFmM2hSeEU0THk2REluR1JoX3dodXJaQktqRGNR?oc=5",
     "impacto": "medio",
     "ativos": [
+     "WDO"
+    ],
+    "tickers": [
+     "CSMG3"
+    ],
+    "ibov30": 0.03,
+    "dolar30": 0.09
+   },
+   {
+    "hora": "14:31",
+    "titulo": "Ibovespa ganha fôlego e vai às máximas com equipe econômica da Fazenda",
+    "fonte": "Valor",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnBOMlA0bFdMS19HTWJXR0poOGtHelUxVG9RVXJqTUgwNVk3S1AtbzA2R3JtYkNZcHRqalRoUmdwWHh1Q2dsSzlObXhMUm1uYmo4MnZPdHJXaWhHUWdDWVRxRE1UemtSTmNoTW1OZjdNZlFTVzBrX0pVTEREeTRoVnRwamlvcjkteGRFY0Y2bFlSMkRzcFhpVlBTMTdVVXpJQnNnM2p2N0dBdUpyb2x6TXc4M3Q3cGZad1daOTB2ZHBJR0lyNnpn0gHWAUFVX3lxTE9ZRHMyZFhTeUROMVFmdGpuMWFJZ0dFZEdGVnB5a2Zqbzk4dTE2Mkw5MHduQ09ZOW1KUm5KbTVUTWJZTk51bXktLUF2WGFLeUtLWnk1czRQUXhVZGRHTkV4YlBOYWdCLVI3bFdUeTdqamZmeFBhQXdUTEhXRVBGa05JQS00M3Zkd29fRndJTXlnVEthWTdJSEpRcmJ0b0hMY18ySUJUZmlRaldsLXpLOWwwcjVobnFRbVdRMlVqZFgycXl2cEh2TWk4MnRZNng1Rkt6UmJIV1E?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "ibov30": 0.03,
+    "dolar30": 0.06
+   },
+   {
+    "hora": "14:32",
+    "titulo": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
+    "impacto": "medio",
+    "ativos": [
+     "WIN",
+     "WDO"
+    ],
+    "tickers": [
+     "ENEV3"
+    ],
+    "ibov30": 0.03,
+    "dolar30": 0.06
+   },
+   {
+    "hora": "14:48",
+    "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
      "DI"
     ],
     "tickers": [],
-    "ibov30": 0.09,
-    "dolar30": -0.03
+    "ibov30": -0.21,
+    "dolar30": 0.0
    },
    {
-    "hora": "11:40",
-    "titulo": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "DI"
-    ],
-    "tickers": [
-     "PETR4"
-    ],
-    "ibov30": 0.08,
-    "dolar30": 0.05
-   },
-   {
-    "hora": "11:48",
-    "titulo": "Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas",
+    "hora": "15:14",
+    "titulo": "Ibovespa hoje supera 167 mil pontos com equipe de Trabuco e IPCA-15 no radar",
     "fonte": "Estadão",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
     "impacto": "alto",
@@ -463,57 +754,13 @@
      "WIN",
      "DI"
     ],
-    "tickers": [
-     "PETR4"
-    ],
-    "ibov30": -0.11,
-    "dolar30": 0.16
-   },
-   {
-    "hora": "12:16",
-    "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
     "tickers": [],
-    "ibov30": 0.18,
-    "dolar30": -0.03
+    "ibov30": -0.03,
+    "dolar30": -0.02
    },
    {
-    "hora": "12:24",
-    "titulo": "Petrobras anuncia compra de campos de petróleo e parceria com empresa da Malásia para construção de plataforma",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-anuncia-compra-de-campos-de-petroleo-e-parceria-com-empresa-da-malasia-para-construcao-de-plataforma.shtml",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO"
-    ],
-    "tickers": [
-     "PETR4"
-    ],
-    "ibov30": 0.26,
-    "dolar30": -0.03
-   },
-   {
-    "hora": "12:55",
-    "titulo": "CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0ZUWTFFd0hrenViQVlFNVhKek5mUnhYa1ZmSk0wU3RYRXlHdmZjc1lmUU93NXBZeHI2VHVXOVFJbmR3Z2ZIemdMNjJBcjhMd3JxOXRhZ0lDeVpGZWdTZm5XWjhna1l4MVZXUWlkWk1HaGNRaWQ5akJBVG1hRmZfVHgyVWFRNWE3LThxSWxheE9PNUlsU0lRaS12MnEzZzNfbHZxTVdaZ1fSAa4BQVVfeXFMTnc4U2FaWm90WjFQamxLYXRvUWxHcXZ4OEV3TWNyU3dKZEo5VmkzQUtFcVk5UWp5Q3RzdlBaQkRHdkp0RGozUnVPdEZ6N01RZWFmNEcwUy01SUZyOXlZLUNEZ2YwUkUtN1pkWUYwSDZMSzk2SnB0NjRocktYam5CdUgzNDEzUU4wZ1BaYkhDY0dyNl9SVjRRcXYyMF9faDhRNkxrdnBFRThHX19ub1l3?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": 0.12,
-    "dolar30": -0.1
-   },
-   {
-    "hora": "13:05",
-    "titulo": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+    "hora": "15:46",
+    "titulo": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
     "fonte": "CNBC",
     "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
     "impacto": "medio",
@@ -522,32 +769,47 @@
     ],
     "tickers": [],
     "ibov30": null,
-    "dolar30": -0.03
+    "dolar30": 0.02
    },
    {
-    "hora": "13:13",
-    "titulo": "Wall Street abre sem direção definida após dados de inflação, enquanto preocupações com IA persistem",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYXZyQS1vOW9SMHVWNjNKcnZMV3l6U1VBbDBINEFzZHNUblNqdDhGOTZxUEc3T1YwRVA3NGlwQWJCUEhhc3NWR1ZoX3duMm5vTDNYcVQwS3NfRTBWSGtlWnFsWWpGNkhtWnJaVVRtZGlnazIwb3ljenV6RlktVENjbHhVV2hfdklybnF5UE1vamZyUnVpRnYxbEtVQUZjSkVxQkMtSlhXTVJEWkktQkNzYzJ3aVNXN1Q4bm0yWEVzNmM3MjhLcGxMWk5YU3BtQXloaGY1UmN2ajFhLTFfcUNHYVVuQXBlZ0U?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": null,
-    "dolar30": -0.02
-   },
-   {
-    "hora": "13:15",
-    "titulo": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjBtTEg3X1VxdHlpdGoxaHJwYVEySVhSUnc5YXE4RlNaUHp2ZWhUU0ZPdUZPUmlHQnNPVTVCR2dZbW4yTHgtOHpkQjhlVDAydXpRVmthMDlnaDNab2NpV3Fzc3dRVDdaQU9ibDNXay1hWHJoMTZTQ0RmRS15bktfLTNwRFB1V0tTSlJrck5jMmtBQWxvU2R3Q0Y4M0x1eDNqTzhkMzdpS3VEcHpZcVR6WnFmOTBpZ3fSAbwBQVVfeXFMUFVVSUw4WWFIQVBTdkRlb0QwbjlUWXhyQndEVTgxSTNyREpIYWZEM2NZV3BKUUxfUlA1Q25neVJOajdCN0hhT281QWh5QVEtUjNualhCNWFCY0dIQWxVLUhqeUgwZmFITFdPMkdHS2pGQU0tOHBGd0YxRFV6UnBCVHFNUmMzRUhHNVZNaEdLRkozTzdBb2VVWjFiZ2NFUGJyQ3FPdm42WjM1RW84X3hZaEVIOEpYaDVhbkt3YzI?oc=5",
+    "hora": "15:50",
+    "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
     "impacto": "medio",
     "ativos": [
      "WIN"
     ],
     "tickers": [],
+    "ibov30": null,
+    "dolar30": 0.04
+   },
+   {
+    "hora": "15:59",
+    "titulo": "Ouro fecha em leve alta com inflação dos EUA e dólar no radar",
+    "fonte": "Money Times",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90dkVRV1VqbG9fVkJPZEhKQWMxdTdieTl2cnRlbDF5LXFLbVN0VGNvWkx0Y1pXTlotTzJvSk8wbWtidlA0Mm16QkVVOFM3dlJaNzZ2NkFrQTBLbWRZS3c?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": null,
+    "dolar30": null
+   },
+   {
+    "hora": "16:11",
+    "titulo": "Petrobras assina contrato com a Yinson para construção de plataforma P-88",
+    "fonte": "CNN Brasil",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxGU1FEWVE0VlVpMzNhaFhJWHphWTl6YUozeWFxM3cta2hGbmRQUmxJOXJVQlF2Z3FWQVRFRjZrMVJUbDJtelB6RnM5QVhoek9sV3NaWUlSdzUtejRINHNCN1NTRUR5Q2hSUmlDZ3lRd2V2RkhoOS1ZSTYzeFJTZFg2VnNkaDBjU2NjU2NYY1N6OG1XMnVnckhXaWg2VkFtLWZpNzhsLTViZE90MHc?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [
+     "PETR4"
+    ],
     "ibov30": null,
     "dolar30": null
    }
@@ -555,109 +817,71 @@
  },
  "hoje": [
   {
-   "titulo": "Aurora renova parceria com a Azul para brindes em voos no Natal e no Ano Novo",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/aurora-renova-parceria-com-a-azul-para-brindes-em-voos-no-natal-e-no-ano-novo.shtml",
-   "publicado": "2026-12-23T11:29-03:00",
+   "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
+   "publicado": "2026-12-23T13:50-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
+   "tickers": []
+  },
+  {
+   "titulo": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTF2YlhqNzNnNzNhYV9HMUVBUVVrdTBkNUF2T2tNSDA3dXkzSVhNM0hGUzlYUEVfSHVhUE9hQU14bHc3ajRGR2NzM19aOG9XdG02b0tZbFBMRWZMbWtXcEhvUmJreHJrRGhWcW5hU3RnYmpwT2tYWnhDek9kYVVSNVRxamRISV9wSGhjMjhvV0VQWDk0b0xVTV9LenZmNjZ6dl9ROXFKOWJuYVFmM2hSeEU0THk2REluR1JoX3dodXJaQktqRGNR?oc=5",
+   "publicado": "2026-12-23T14:26-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
    "tickers": [
-    "AZUL4"
+    "CSMG3"
    ]
   },
   {
-   "titulo": "Inflação nos EUA desacelera em novembro, mas sobe a 3,8% em 12 meses",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-desacelera-em-novembro-mas-sobe-a-38-em-12-meses.shtml",
-   "publicado": "2026-12-23T11:34-03:00",
+   "titulo": "Ibovespa ganha fôlego e vai às máximas com equipe econômica da Fazenda",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnBOMlA0bFdMS19HTWJXR0poOGtHelUxVG9RVXJqTUgwNVk3S1AtbzA2R3JtYkNZcHRqalRoUmdwWHh1Q2dsSzlObXhMUm1uYmo4MnZPdHJXaWhHUWdDWVRxRE1UemtSTmNoTW1OZjdNZlFTVzBrX0pVTEREeTRoVnRwamlvcjkteGRFY0Y2bFlSMkRzcFhpVlBTMTdVVXpJQnNnM2p2N0dBdUpyb2x6TXc4M3Q3cGZad1daOTB2ZHBJR0lyNnpn0gHWAUFVX3lxTE9ZRHMyZFhTeUROMVFmdGpuMWFJZ0dFZEdGVnB5a2Zqbzk4dTE2Mkw5MHduQ09ZOW1KUm5KbTVUTWJZTk51bXktLUF2WGFLeUtLWnk1czRQUXhVZGRHTkV4YlBOYWdCLVI3bFdUeTdqamZmeFBhQXdUTEhXRVBGa05JQS00M3Zkd29fRndJTXlnVEthWTdJSEpRcmJ0b0hMY18ySUJUZmlRaldsLXpLOWwwcjVobnFRbVdRMlVqZFgycXl2cEh2TWk4MnRZNng1Rkt6UmJIV1E?oc=5",
+   "publicado": "2026-12-23T14:31-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN"
    ],
    "tickers": []
   },
   {
-   "titulo": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
-   "publicado": "2026-12-23T11:40-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
-   "publicado": "2026-12-23T11:48-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "publicado": "2026-12-23T12:16-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petrobras anuncia compra de campos de petróleo e parceria com empresa da Malásia para construção de plataforma",
+   "titulo": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-anuncia-compra-de-campos-de-petroleo-e-parceria-com-empresa-da-malasia-para-construcao-de-plataforma.shtml",
-   "publicado": "2026-12-23T12:24-03:00",
-   "impacto": "alto",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
+   "publicado": "2026-12-23T14:32-03:00",
+   "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
    ],
    "tickers": [
-    "PETR4"
+    "ENEV3"
    ]
   },
   {
-   "titulo": "CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0ZUWTFFd0hrenViQVlFNVhKek5mUnhYa1ZmSk0wU3RYRXlHdmZjc1lmUU93NXBZeHI2VHVXOVFJbmR3Z2ZIemdMNjJBcjhMd3JxOXRhZ0lDeVpGZWdTZm5XWjhna1l4MVZXUWlkWk1HaGNRaWQ5akJBVG1hRmZfVHgyVWFRNWE3LThxSWxheE9PNUlsU0lRaS12MnEzZzNfbHZxTVdaZ1fSAa4BQVVfeXFMTnc4U2FaWm90WjFQamxLYXRvUWxHcXZ4OEV3TWNyU3dKZEo5VmkzQUtFcVk5UWp5Q3RzdlBaQkRHdkp0RGozUnVPdEZ6N01RZWFmNEcwUy01SUZyOXlZLUNEZ2YwUkUtN1pkWUYwSDZMSzk2SnB0NjRocktYam5CdUgzNDEzUU4wZ1BaYkhDY0dyNl9SVjRRcXYyMF9faDhRNkxrdnBFRThHX19ub1l3?oc=5",
-   "publicado": "2026-12-23T12:55-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "publicado": "2026-12-23T13:05-03:00",
-   "impacto": "medio",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "publicado": "2026-12-23T14:48-03:00",
+   "impacto": "alto",
    "ativos": [
+    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Wall Street abre sem direção definida após dados de inflação, enquanto preocupações com IA persistem",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYXZyQS1vOW9SMHVWNjNKcnZMV3l6U1VBbDBINEFzZHNUblNqdDhGOTZxUEc3T1YwRVA3NGlwQWJCUEhhc3NWR1ZoX3duMm5vTDNYcVQwS3NfRTBWSGtlWnFsWWpGNkhtWnJaVVRtZGlnazIwb3ljenV6RlktVENjbHhVV2hfdklybnF5UE1vamZyUnVpRnYxbEtVQUZjSkVxQkMtSlhXTVJEWkktQkNzYzJ3aVNXN1Q4bm0yWEVzNmM3MjhLcGxMWk5YU3BtQXloaGY1UmN2ajFhLTFfcUNHYVVuQXBlZ0U?oc=5",
-   "publicado": "2026-12-23T13:13-03:00",
+   "titulo": "Ibovespa hoje supera 167 mil pontos com equipe de Trabuco e IPCA-15 no radar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+   "publicado": "2026-12-23T15:14-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -666,19 +890,55 @@
    "tickers": []
   },
   {
-   "titulo": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjBtTEg3X1VxdHlpdGoxaHJwYVEySVhSUnc5YXE4RlNaUHp2ZWhUU0ZPdUZPUmlHQnNPVTVCR2dZbW4yTHgtOHpkQjhlVDAydXpRVmthMDlnaDNab2NpV3Fzc3dRVDdaQU9ibDNXay1hWHJoMTZTQ0RmRS15bktfLTNwRFB1V0tTSlJrck5jMmtBQWxvU2R3Q0Y4M0x1eDNqTzhkMzdpS3VEcHpZcVR6WnFmOTBpZ3fSAbwBQVVfeXFMUFVVSUw4WWFIQVBTdkRlb0QwbjlUWXhyQndEVTgxSTNyREpIYWZEM2NZV3BKUUxfUlA1Q25neVJOajdCN0hhT281QWh5QVEtUjNualhCNWFCY0dIQWxVLUhqeUgwZmFITFdPMkdHS2pGQU0tOHBGd0YxRFV6UnBCVHFNUmMzRUhHNVZNaEdLRkozTzdBb2VVWjFiZ2NFUGJyQ3FPdm42WjM1RW84X3hZaEVIOEpYaDVhbkt3YzI?oc=5",
-   "publicado": "2026-12-23T13:15-03:00",
+   "titulo": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "publicado": "2026-12-23T15:46-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "publicado": "2026-12-23T15:50-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Ouro fecha em leve alta com inflação dos EUA e dólar no radar",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90dkVRV1VqbG9fVkJPZEhKQWMxdTdieTl2cnRlbDF5LXFLbVN0VGNvWkx0Y1pXTlotTzJvSk8wbWtidlA0Mm16QkVVOFM3dlJaNzZ2NkFrQTBLbWRZS3c?oc=5",
+   "publicado": "2026-12-23T15:59-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Petrobras assina contrato com a Yinson para construção de plataforma P-88",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxGU1FEWVE0VlVpMzNhaFhJWHphWTl6YUozeWFxM3cta2hGbmRQUmxJOXJVQlF2Z3FWQVRFRjZrMVJUbDJtelB6RnM5QVhoek9sV3NaWUlSdzUtejRINHNCN1NTRUR5Q2hSUmlDZ3lRd2V2RkhoOS1ZSTYzeFJTZFg2VnNkaDBjU2NjU2NYY1N6OG1XMnVnckhXaWg2VkFtLWZpNzhsLTViZE90MHc?oc=5",
+   "publicado": "2026-12-23T16:11-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PETR4"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-23T13:38-03:00",
+ "atualizado_em": "2026-12-23T16:22-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -687,14 +947,41 @@
   "CNN Brasil",
   "Estadão",
   "Folha",
-  "InfoMoney"
+  "InfoMoney",
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjBtTEg3X1VxdHlpdGoxaHJwYVEySVhSUnc5YXE4RlNaUHp2ZWhUU0ZPdUZPUmlHQnNPVTVCR2dZbW4yTHgtOHpkQjhlVDAydXpRVmthMDlnaDNab2NpV3Fzc3dRVDdaQU9ibDNXay1hWHJoMTZTQ0RmRS15bktfLTNwRFB1V0tTSlJrck5jMmtBQWxvU2R3Q0Y4M0x1eDNqTzhkMzdpS3VEcHpZcVR6WnFmOTBpZ3fSAbwBQVVfeXFMUFVVSUw4WWFIQVBTdkRlb0QwbjlUWXhyQndEVTgxSTNyREpIYWZEM2NZV3BKUUxfUlA1Q25neVJOajdCN0hhT281QWh5QVEtUjNualhCNWFCY0dIQWxVLUhqeUgwZmFITFdPMkdHS2pGQU0tOHBGd0YxRFV6UnBCVHFNUmMzRUhHNVZNaEdLRkozTzdBb2VVWjFiZ2NFUGJyQ3FPdm42WjM1RW84X3hZaEVIOEpYaDVhbkt3YzI?oc=5",
-   "publicado": "2026-12-23T13:15-03:00",
+   "titulo": "Petrobras assina contrato com a Yinson para construção de plataforma P-88",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxGU1FEWVE0VlVpMzNhaFhJWHphWTl6YUozeWFxM3cta2hGbmRQUmxJOXJVQlF2Z3FWQVRFRjZrMVJUbDJtelB6RnM5QVhoek9sV3NaWUlSdzUtejRINHNCN1NTRUR5Q2hSUmlDZ3lRd2V2RkhoOS1ZSTYzeFJTZFg2VnNkaDBjU2NjU2NYY1N6OG1XMnVnckhXaWg2VkFtLWZpNzhsLTViZE90MHc?oc=5",
+   "publicado": "2026-12-23T16:11-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PETR4"
+   ]
+  },
+  {
+   "titulo": "Ouro fecha em leve alta com inflação dos EUA e dólar no radar",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90dkVRV1VqbG9fVkJPZEhKQWMxdTdieTl2cnRlbDF5LXFLbVN0VGNvWkx0Y1pXTlotTzJvSk8wbWtidlA0Mm16QkVVOFM3dlJaNzZ2NkFrQTBLbWRZS3c?oc=5",
+   "publicado": "2026-12-23T15:59-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "publicado": "2026-12-23T15:50-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -702,10 +989,21 @@
    "tickers": []
   },
   {
-   "titulo": "Wall Street abre sem direção definida após dados de inflação, enquanto preocupações com IA persistem",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYXZyQS1vOW9SMHVWNjNKcnZMV3l6U1VBbDBINEFzZHNUblNqdDhGOTZxUEc3T1YwRVA3NGlwQWJCUEhhc3NWR1ZoX3duMm5vTDNYcVQwS3NfRTBWSGtlWnFsWWpGNkhtWnJaVVRtZGlnazIwb3ljenV6RlktVENjbHhVV2hfdklybnF5UE1vamZyUnVpRnYxbEtVQUZjSkVxQkMtSlhXTVJEWkktQkNzYzJ3aVNXN1Q4bm0yWEVzNmM3MjhLcGxMWk5YU3BtQXloaGY1UmN2ajFhLTFfcUNHYVVuQXBlZ0U?oc=5",
-   "publicado": "2026-12-23T13:13-03:00",
+   "titulo": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "publicado": "2026-12-23T15:46-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa hoje supera 167 mil pontos com equipe de Trabuco e IPCA-15 no radar",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
+   "publicado": "2026-12-23T15:14-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -714,103 +1012,89 @@
    "tickers": []
   },
   {
-   "titulo": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "publicado": "2026-12-23T13:05-03:00",
+   "titulo": "Brinquedos com IA ganham espaço na China apesar de riscos à segurança",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/brinquedos-com-ia-ganham-espaco-na-china-apesar-de-riscos-a-seguranca.shtml",
+   "publicado": "2026-12-23T15:00-03:00",
    "impacto": "medio",
    "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "publicado": "2026-12-23T14:48-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0ZUWTFFd0hrenViQVlFNVhKek5mUnhYa1ZmSk0wU3RYRXlHdmZjc1lmUU93NXBZeHI2VHVXOVFJbmR3Z2ZIemdMNjJBcjhMd3JxOXRhZ0lDeVpGZWdTZm5XWjhna1l4MVZXUWlkWk1HaGNRaWQ5akJBVG1hRmZfVHgyVWFRNWE3LThxSWxheE9PNUlsU0lRaS12MnEzZzNfbHZxTVdaZ1fSAa4BQVVfeXFMTnc4U2FaWm90WjFQamxLYXRvUWxHcXZ4OEV3TWNyU3dKZEo5VmkzQUtFcVk5UWp5Q3RzdlBaQkRHdkp0RGozUnVPdEZ6N01RZWFmNEcwUy01SUZyOXlZLUNEZ2YwUkUtN1pkWUYwSDZMSzk2SnB0NjRocktYam5CdUgzNDEzUU4wZ1BaYkhDY0dyNl9SVjRRcXYyMF9faDhRNkxrdnBFRThHX19ub1l3?oc=5",
-   "publicado": "2026-12-23T12:55-03:00",
+   "titulo": "As fábricas que estão construindo a nova ordem mundial da China",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/as-fabricas-que-estao-construindo-a-nova-ordem-mundial-da-china.shtml",
+   "publicado": "2026-12-23T14:45-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Petrobras anuncia compra de campos de petróleo e parceria com empresa da Malásia para construção de plataforma",
+   "titulo": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-anuncia-compra-de-campos-de-petroleo-e-parceria-com-empresa-da-malasia-para-construcao-de-plataforma.shtml",
-   "publicado": "2026-12-23T12:24-03:00",
-   "impacto": "alto",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
+   "publicado": "2026-12-23T14:32-03:00",
+   "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
    ],
    "tickers": [
-    "PETR4"
+    "ENEV3"
    ]
   },
   {
-   "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "publicado": "2026-12-23T12:16-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa hoje cai após IPCA-15 e PCE; Petrobras pesa e bancos seguram perdas",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
-   "publicado": "2026-12-23T11:48-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
-   "publicado": "2026-12-23T11:40-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "DI"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Inflação nos EUA desacelera em novembro, mas sobe a 3,8% em 12 meses",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-desacelera-em-novembro-mas-sobe-a-38-em-12-meses.shtml",
-   "publicado": "2026-12-23T11:34-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Aurora renova parceria com a Azul para brindes em voos no Natal e no Ano Novo",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/aurora-renova-parceria-com-a-azul-para-brindes-em-voos-no-natal-e-no-ano-novo.shtml",
-   "publicado": "2026-12-23T11:29-03:00",
+   "titulo": "Ibovespa ganha fôlego e vai às máximas com equipe econômica da Fazenda",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWnBOMlA0bFdMS19HTWJXR0poOGtHelUxVG9RVXJqTUgwNVk3S1AtbzA2R3JtYkNZcHRqalRoUmdwWHh1Q2dsSzlObXhMUm1uYmo4MnZPdHJXaWhHUWdDWVRxRE1UemtSTmNoTW1OZjdNZlFTVzBrX0pVTEREeTRoVnRwamlvcjkteGRFY0Y2bFlSMkRzcFhpVlBTMTdVVXpJQnNnM2p2N0dBdUpyb2x6TXc4M3Q3cGZad1daOTB2ZHBJR0lyNnpn0gHWAUFVX3lxTE9ZRHMyZFhTeUROMVFmdGpuMWFJZ0dFZEdGVnB5a2Zqbzk4dTE2Mkw5MHduQ09ZOW1KUm5KbTVUTWJZTk51bXktLUF2WGFLeUtLWnk1czRQUXhVZGRHTkV4YlBOYWdCLVI3bFdUeTdqamZmeFBhQXdUTEhXRVBGa05JQS00M3Zkd29fRndJTXlnVEthWTdJSEpRcmJ0b0hMY18ySUJUZmlRaldsLXpLOWwwcjVobnFRbVdRMlVqZFgycXl2cEh2TWk4MnRZNng1Rkt6UmJIV1E?oc=5",
+   "publicado": "2026-12-23T14:31-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
+   "tickers": []
+  },
+  {
+   "titulo": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTF2YlhqNzNnNzNhYV9HMUVBUVVrdTBkNUF2T2tNSDA3dXkzSVhNM0hGUzlYUEVfSHVhUE9hQU14bHc3ajRGR2NzM19aOG9XdG02b0tZbFBMRWZMbWtXcEhvUmJreHJrRGhWcW5hU3RnYmpwT2tYWnhDek9kYVVSNVRxamRISV9wSGhjMjhvV0VQWDk0b0xVTV9LenZmNjZ6dl9ROXFKOWJuYVFmM2hSeEU0THk2REluR1JoX3dodXJaQktqRGNR?oc=5",
+   "publicado": "2026-12-23T14:26-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
    "tickers": [
-    "AZUL4"
+    "CSMG3"
    ]
+  },
+  {
+   "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
+   "publicado": "2026-12-23T13:50-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
   }
  ]
 }
