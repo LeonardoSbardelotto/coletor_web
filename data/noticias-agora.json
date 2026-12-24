@@ -1,36 +1,232 @@
 {
- "mercado": {},
+ "mercado": {
+  "data": "2026-12-24",
+  "atualizado_em": "2026-12-24T13:29-03:00",
+  "dolar": {
+   "anterior": 5.6463,
+   "pontos": [
+    [
+     "09:00",
+     5.6474
+    ],
+    [
+     "09:05",
+     5.6496
+    ],
+    [
+     "09:10",
+     5.652
+    ],
+    [
+     "09:15",
+     5.6544
+    ],
+    [
+     "09:20",
+     5.6552
+    ],
+    [
+     "09:25",
+     5.6483
+    ],
+    [
+     "09:30",
+     5.6474
+    ],
+    [
+     "09:50",
+     5.6474
+    ],
+    [
+     "12:20",
+     5.6487
+    ],
+    [
+     "13:10",
+     5.6487
+    ],
+    [
+     "13:14",
+     5.6487
+    ]
+   ]
+  },
+  "marcadores": [
+   {
+    "hora": "11:54",
+    "titulo": "Conselho da Equatorial (EQTL3) aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
+    "fonte": "Money Times",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUdYMzl4R3pEMHNKZzdxM2l4NXZ2Rlc2Y2lmYTVIUnRjUl9CdkJEdDk0MWY4c2FPMTl2N2RfYlhxcnhhOWVMNkFmSXpJQ2hzUDh6akl2RFNSVTZNR2dISkh5cG1uUXQ1OS1uZ01YQWVFR3BJWXl4ckVuVzVrQWxINmRNbXZqMEdlMEt0dEhVWWowSThxZl9VbkpRMzlRd192M1E0VkFYcHEwekpYSkp6dFY4cjc0NFFKMHlIOWhsWQ?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [
+     "EQTL3",
+     "ITUB4"
+    ],
+    "dolar30": 0.02
+   },
+   {
+    "hora": "12:46",
+    "titulo": "Ajuste fiscal que faz o PIB crescer não é mito",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/ajuste-fiscal-que-faz-o-pib-crescer-nao-e-mito.shtml",
+    "impacto": "alto",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "dolar30": 0.0
+   },
+   {
+    "hora": "13:00",
+    "titulo": "Milei admite queda do PIB, mas descarta recessão da Argentina",
+    "fonte": "Estadão",
+    "url": "https://www.estadao.com.br/economia/milei-admite-queda-pib-descarta-recessao-argentina/",
+    "impacto": "alto",
+    "ativos": [
+     "WIN",
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "dolar30": null
+   },
+   {
+    "hora": "13:11",
+    "titulo": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "dolar30": null
+   }
+  ]
+ },
  "hoje": [
   {
-   "titulo": "Bitcoin despenca 3% com dólar forte e aumento das apostas de alta dos juros nos EUA",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkxiYnhhMjJtdnctVXExZ0RtY0xkbW5DNTA5V213OHFQbldEWWVJWVlSeVBxUk5kaXB4Y2ZfMVhnNEpia3ltSkZRZVN3T2ZNaGVPdFJVLVd3d3Q1TU1GdEJpRW1LNU5PMldhQ0tnV21nSjc0dF9jRUFJMFV3aXdNMThBdkVxcnZkdGZXU212WkZzSnRVWnIyckJ3RFVnTk1ubmRPdExYUGdRZmMzdU9KazhqUWw2bm9BUmw3bTQyX0VQZTZSZ0g1Z2k0Wmtid2FGRnlR?oc=5",
-   "publicado": "2026-12-24T06:06-03:00",
+   "titulo": "Conselho da Equatorial (EQTL3) aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUdYMzl4R3pEMHNKZzdxM2l4NXZ2Rlc2Y2lmYTVIUnRjUl9CdkJEdDk0MWY4c2FPMTl2N2RfYlhxcnhhOWVMNkFmSXpJQ2hzUDh6akl2RFNSVTZNR2dISkh5cG1uUXQ1OS1uZ01YQWVFR3BJWXl4ckVuVzVrQWxINmRNbXZqMEdlMEt0dEhVWWowSThxZl9VbkpRMzlRd192M1E0VkFYcHEwekpYSkp6dFY4cjc0NFFKMHlIOWhsWQ?oc=5",
+   "publicado": "2026-12-24T11:54-03:00",
    "impacto": "medio",
    "ativos": [
-    "WDO"
+    "WIN"
+   ],
+   "tickers": [
+    "EQTL3",
+    "ITUB4"
+   ]
+  },
+  {
+   "titulo": "Ajuste fiscal que faz o PIB crescer não é mito",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/ajuste-fiscal-que-faz-o-pib-crescer-nao-e-mito.shtml",
+   "publicado": "2026-12-24T12:46-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Milei admite queda do PIB, mas descarta recessão da Argentina",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/milei-admite-queda-pib-descarta-recessao-argentina/",
+   "publicado": "2026-12-24T13:00-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "publicado": "2026-12-24T13:11-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-24T07:58-03:00",
+ "atualizado_em": "2026-12-24T13:29-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha"
+  "Folha",
+  "Money Times"
  ],
  "noticias": [
   {
-   "titulo": "Bitcoin despenca 3% com dólar forte e aumento das apostas de alta dos juros nos EUA",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkxiYnhhMjJtdnctVXExZ0RtY0xkbW5DNTA5V213OHFQbldEWWVJWVlSeVBxUk5kaXB4Y2ZfMVhnNEpia3ltSkZRZVN3T2ZNaGVPdFJVLVd3d3Q1TU1GdEJpRW1LNU5PMldhQ0tnV21nSjc0dF9jRUFJMFV3aXdNMThBdkVxcnZkdGZXU212WkZzSnRVWnIyckJ3RFVnTk1ubmRPdExYUGdRZmMzdU9KazhqUWw2bm9BUmw3bTQyX0VQZTZSZ0g1Z2k0Wmtid2FGRnlR?oc=5",
-   "publicado": "2026-12-24T06:06-03:00",
+   "titulo": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "publicado": "2026-12-24T13:11-03:00",
    "impacto": "medio",
    "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Milei admite queda do PIB, mas descarta recessão da Argentina",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/milei-admite-queda-pib-descarta-recessao-argentina/",
+   "publicado": "2026-12-24T13:00-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ajuste fiscal que faz o PIB crescer não é mito",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/ajuste-fiscal-que-faz-o-pib-crescer-nao-e-mito.shtml",
+   "publicado": "2026-12-24T12:46-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Conselho da Equatorial (EQTL3) aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUdYMzl4R3pEMHNKZzdxM2l4NXZ2Rlc2Y2lmYTVIUnRjUl9CdkJEdDk0MWY4c2FPMTl2N2RfYlhxcnhhOWVMNkFmSXpJQ2hzUDh6akl2RFNSVTZNR2dISkh5cG1uUXQ1OS1uZ01YQWVFR3BJWXl4ckVuVzVrQWxINmRNbXZqMEdlMEt0dEhVWWowSThxZl9VbkpRMzlRd192M1E0VkFYcHEwekpYSkp6dFY4cjc0NFFKMHlIOWhsWQ?oc=5",
+   "publicado": "2026-12-24T11:54-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "EQTL3",
+    "ITUB4"
+   ]
+  },
+  {
+   "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml",
+   "publicado": "2026-12-24T11:23-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
     "WDO"
    ],
    "tickers": []
