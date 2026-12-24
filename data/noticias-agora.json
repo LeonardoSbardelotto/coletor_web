@@ -2,47 +2,10 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-   "publicado": "2026-12-23T20:13-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petrobras volta à energia eólica com usina de R$ 1,2 bilhão na Bahia",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/petrobras-volta-a-energia-eolica-com-usina-de-r-12-bilhao-na-bahia.shtml",
-   "publicado": "2026-12-23T20:29-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "EUA e China concordam em prorrogar trégua comercial por seis meses, diz secretário do Tesouro americano",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml",
-   "publicado": "2026-12-23T20:45-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "titulo": "Bitcoin despenca 3% com dólar forte e aumento das apostas de alta dos juros nos EUA",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/aneel-janeiro-bandeira-tarifaria-verde-sem-custo-extra-conta-luz/",
-   "publicado": "2026-12-23T22:20-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkxiYnhhMjJtdnctVXExZ0RtY0xkbW5DNTA5V213OHFQbldEWWVJWVlSeVBxUk5kaXB4Y2ZfMVhnNEpia3ltSkZRZVN3T2ZNaGVPdFJVLVd3d3Q1TU1GdEJpRW1LNU5PMldhQ0tnV21nSjc0dF9jRUFJMFV3aXdNMThBdkVxcnZkdGZXU212WkZzSnRVWnIyckJ3RFVnTk1ubmRPdExYUGdRZmMzdU9KazhqUWw2bm9BUmw3bTQyX0VQZTZSZ0g1Z2k0Wmtid2FGRnlR?oc=5",
+   "publicado": "2026-12-24T06:06-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -51,7 +14,7 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-23T22:56-03:00",
+ "atualizado_em": "2026-12-24T07:58-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -62,59 +25,10 @@
  ],
  "noticias": [
   {
-   "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+   "titulo": "Bitcoin despenca 3% com dólar forte e aumento das apostas de alta dos juros nos EUA",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/aneel-janeiro-bandeira-tarifaria-verde-sem-custo-extra-conta-luz/",
-   "publicado": "2026-12-23T22:20-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "publicado": "2026-12-23T21:27-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "EUA e China concordam em prorrogar trégua comercial por seis meses, diz secretário do Tesouro americano",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml",
-   "publicado": "2026-12-23T20:45-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Petrobras volta à energia eólica com usina de R$ 1,2 bilhão na Bahia",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/petrobras-volta-a-energia-eolica-com-usina-de-r-12-bilhao-na-bahia.shtml",
-   "publicado": "2026-12-23T20:29-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-   "publicado": "2026-12-23T20:13-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkxiYnhhMjJtdnctVXExZ0RtY0xkbW5DNTA5V213OHFQbldEWWVJWVlSeVBxUk5kaXB4Y2ZfMVhnNEpia3ltSkZRZVN3T2ZNaGVPdFJVLVd3d3Q1TU1GdEJpRW1LNU5PMldhQ0tnV21nSjc0dF9jRUFJMFV3aXdNMThBdkVxcnZkdGZXU212WkZzSnRVWnIyckJ3RFVnTk1ubmRPdExYUGdRZmMzdU9KazhqUWw2bm9BUmw3bTQyX0VQZTZSZ0g1Z2k0Wmtid2FGRnlR?oc=5",
+   "publicado": "2026-12-24T06:06-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
