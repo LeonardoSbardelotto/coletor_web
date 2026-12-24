@@ -1,79 +1,5 @@
 {
- "mercado": {
-  "data": "2026-12-24",
-  "atualizado_em": "2026-12-24T18:34-03:00",
-  "dolar": {
-   "anterior": 5.6463,
-   "pontos": [
-    [
-     "09:00",
-     5.6474
-    ],
-    [
-     "09:05",
-     5.6496
-    ],
-    [
-     "09:10",
-     5.652
-    ],
-    [
-     "09:15",
-     5.6544
-    ],
-    [
-     "09:20",
-     5.6552
-    ],
-    [
-     "09:25",
-     5.6483
-    ],
-    [
-     "09:30",
-     5.6474
-    ],
-    [
-     "09:50",
-     5.6474
-    ],
-    [
-     "12:20",
-     5.6487
-    ],
-    [
-     "13:10",
-     5.6487
-    ],
-    [
-     "13:30",
-     5.6487
-    ],
-    [
-     "13:35",
-     5.6474
-    ],
-    [
-     "14:00",
-     5.6474
-    ]
-   ]
-  },
-  "marcadores": [
-   {
-    "hora": "18:00",
-    "titulo": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/seus-investimentos-superam-a-inflacao-mas-sera-que-preservam-seu-poder-de-compra.shtml",
-    "impacto": "medio",
-    "ativos": [
-     "DI"
-    ],
-    "tickers": [],
-    "dolar30": null
-   }
-  ]
- },
+ "mercado": {},
  "hoje": [
   {
    "titulo": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
@@ -88,7 +14,7 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-24T18:34-03:00",
+ "atualizado_em": "2026-12-24T19:11-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
