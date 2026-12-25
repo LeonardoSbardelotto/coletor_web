@@ -2,47 +2,62 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
+   "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/seus-investimentos-superam-a-inflacao-mas-sera-que-preservam-seu-poder-de-compra.shtml",
-   "publicado": "2026-12-24T18:00-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+   "publicado": "2026-12-24T20:37-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WDO"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Bradesco testa tecnologia para integrar informações de contas a assistentes de IA",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/coluna-da-broad/bradesco-testa-tecnologia-para-integrar-informacoes-de-contas-a-assistentes-de-ia/",
+   "publicado": "2026-12-24T21:48-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BBDC4"
+   ]
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-24T19:11-03:00",
+ "atualizado_em": "2026-12-24T22:51-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
   "Folha"
  ],
  "noticias": [
   {
-   "titulo": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/seus-investimentos-superam-a-inflacao-mas-sera-que-preservam-seu-poder-de-compra.shtml",
-   "publicado": "2026-12-24T18:00-03:00",
+   "titulo": "Bradesco testa tecnologia para integrar informações de contas a assistentes de IA",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/coluna-da-broad/bradesco-testa-tecnologia-para-integrar-informacoes-de-contas-a-assistentes-de-ia/",
+   "publicado": "2026-12-24T21:48-03:00",
    "impacto": "medio",
    "ativos": [
-    "DI"
+    "WIN"
    ],
-   "tickers": []
+   "tickers": [
+    "BBDC4"
+   ]
   },
   {
-   "titulo": "Trump diz que vai sancionar restrições à exportação de chips para a China",
+   "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
    "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml",
-   "publicado": "2026-12-24T17:00-03:00",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+   "publicado": "2026-12-24T20:37-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
     "WDO"
    ],
    "tickers": []
