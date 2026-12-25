@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-25",
-  "atualizado_em": "2026-12-25T13:35-03:00",
+  "atualizado_em": "2026-12-25T13:48-03:00",
   "dolar": {
    "anterior": 5.642,
    "pontos": [
@@ -19,7 +19,7 @@
  },
  "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-25T13:35-03:00",
+ "atualizado_em": "2026-12-25T13:48-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
