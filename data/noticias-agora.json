@@ -2,7 +2,7 @@
  "mercado": {},
  "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-26T12:42-03:00",
+ "atualizado_em": "2026-12-26T16:06-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -11,5 +11,18 @@
   "Estadão",
   "Folha"
  ],
- "noticias": []
+ "noticias": [
+  {
+   "titulo": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "publicado": "2026-12-26T14:15-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  }
+ ]
 }
