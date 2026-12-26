@@ -2,18 +2,6 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Gestores de FIIs apontam risco fiscal e Selic como principais preocupações para 2027",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeG1rRFJOeXZybkJlbE1EekhXS1FjVEJ2eVRfU21pQ2FwbmpsNFVsdkdRLTc2cy13a3lwNDRvOGRiWFc3d3NoSEVqakJoRmtva0haUmR1RzNIS0JWejVtQVp3VGxJajI2cmJCUXFVYUtlQU9iMmNhM2RaeHdRbWNwSnV3aW1CUnlRQnFsQks1c3pnOExWeTFvclJJaWEybHRHVXJ1RTVlUWtYR3lKeXE1clJiYzB2eVBhNmg3NTk1S1VIVFJnN0UtdG9KcF9PV2NPV3ZjV1kySERwZjR2?oc=5",
-   "publicado": "2026-12-26T17:48-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "No ano novo de 2027, a Europa se prepara para um novo tipo de guerra",
    "fonte": "Folha",
    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/no-ano-novo-de-2027-a-europa-se-prepara-para-um-novo-tipo-de-guerra.shtml",
@@ -27,7 +15,7 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-26T19:46-03:00",
+ "atualizado_em": "2026-12-26T20:05-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -58,18 +46,6 @@
    "ativos": [
     "WIN",
     "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Gestores de FIIs apontam risco fiscal e Selic como principais preocupações para 2027",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeG1rRFJOeXZybkJlbE1EekhXS1FjVEJ2eVRfU21pQ2FwbmpsNFVsdkdRLTc2cy13a3lwNDRvOGRiWFc3d3NoSEVqakJoRmtva0haUmR1RzNIS0JWejVtQVp3VGxJajI2cmJCUXFVYUtlQU9iMmNhM2RaeHdRbWNwSnV3aW1CUnlRQnFsQks1c3pnOExWeTFvclJJaWEybHRHVXJ1RTVlUWtYR3lKeXE1clJiYzB2eVBhNmg3NTk1S1VIVFJnN0UtdG9KcF9PV2NPV3ZjV1kySERwZjR2?oc=5",
-   "publicado": "2026-12-26T17:48-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
    ],
    "tickers": []
   }
