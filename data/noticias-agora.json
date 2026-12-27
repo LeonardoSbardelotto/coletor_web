@@ -1,35 +1,8 @@
 {
  "mercado": {},
- "hoje": [
-  {
-   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-   "publicado": "2026-12-27T11:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "BBAS3"
-   ]
-  },
-  {
-   "titulo": "Aérea japonesa terá Wi-Fi gratuito e de alta velocidade em todos os aviões da Embraer",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/aerea-japonesa-tera-wi-fi-gratuito-e-de-alta-velocidade-em-todos-os-avioes-da-embraer.shtml",
-   "publicado": "2026-12-27T11:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EMBR3"
-   ]
-  }
- ],
+ "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-27T12:40-03:00",
+ "atualizado_em": "2026-12-27T17:03-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -38,44 +11,5 @@
   "Estadão",
   "Folha"
  ],
- "noticias": [
-  {
-   "titulo": "Aérea japonesa terá Wi-Fi gratuito e de alta velocidade em todos os aviões da Embraer",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/aerea-japonesa-tera-wi-fi-gratuito-e-de-alta-velocidade-em-todos-os-avioes-da-embraer.shtml",
-   "publicado": "2026-12-27T11:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "EMBR3"
-   ]
-  },
-  {
-   "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-   "publicado": "2026-12-27T11:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "BBAS3"
-   ]
-  },
-  {
-   "titulo": "China conclui investigações comerciais sobre EUA, mas não divulga resultado",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/china-conclui-investigacoes-comerciais-sobre-eua-mas-nao-divulga-resultado.shtml",
-   "publicado": "2026-12-27T10:37-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  }
- ]
+ "noticias": []
 }
