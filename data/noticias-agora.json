@@ -1,21 +1,8 @@
 {
  "mercado": {},
- "hoje": [
-  {
-   "titulo": "No ano novo de 2027, a Europa se prepara para um novo tipo de guerra",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/no-ano-novo-de-2027-a-europa-se-prepara-para-um-novo-tipo-de-guerra.shtml",
-   "publicado": "2026-12-26T17:51-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  }
- ],
+ "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-26T20:05-03:00",
+ "atualizado_em": "2026-12-26T23:00-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -24,30 +11,5 @@
   "Estadão",
   "Folha"
  ],
- "noticias": [
-  {
-   "titulo": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "publicado": "2026-12-26T18:04-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "No ano novo de 2027, a Europa se prepara para um novo tipo de guerra",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/no-ano-novo-de-2027-a-europa-se-prepara-para-um-novo-tipo-de-guerra.shtml",
-   "publicado": "2026-12-26T17:51-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  }
- ]
+ "noticias": []
 }
