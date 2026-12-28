@@ -2,51 +2,207 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Trump chama o Fed de 'maior' inimigo dos EUA, à frente da China ou da Rússia",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
-   "publicado": "2026-12-27T20:53-03:00",
+   "titulo": "Dólar se valoriza e futuros de ações caem após ataques dos EUA contra Cuba",
+   "fonte": "Bloomberg Línea",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVBNRWZnQWpSOXVkZ1VSZTJhQjQ1SWREQi1WZkVMQUpUQ1J4a2gtVWhlOHNZS2ppU1R2TE9mNE8xTzlqeHBYX0UxZU01NElmWmRaXzZiYmRHOEljd1o0Qjl1dVRTMnFWRUJCdHhJOWt5N3VFZGhiYUtxUkhUSmw5X3R4OFdRTG5pSXRuMlh6RjRldGxPOVRKNEdFQm1RaEFTYTltZXFHMzh5VC1uZks0YVZYT0hsajJtaHfSAc4BQVVfeXFMT1ktU2FUUHhDYmtEWFJRX0JfUXByaWRGQ1JSNHBYM19TY2lvOEtjYnVxc0VSaGFFOUE5dXRzSFlaRS1rNmFuTndVdHRkOHlfdXpORjNFMVpmUzBET2hLZGFNX1ppakFPckxuc0s0cGh1V1o3X2V3MW50d3YzM2gzZE51UElNQ1BaRGN6bS16SjQ2bnVUcGJabkNHOUtXclNBTGFlTElpM19SVmc0ZzFmNjlDbGN1eGgzaVZ1b2JDMk54TEEwNDFBdUpGLVJuMFE?oc=5",
+   "publicado": "2026-12-28T07:22-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dow Jones hoje recua enquanto tensão entre EUA e Cuba impulsiona petróleo",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSl9JTVVwSmp6TXM0QnlmY0JCN2I4WWtISFkwaTVMdnNUQXJ2NGw0ZllqS0kzdUhyb1k2NmhObVFWTlZIVzg2c1NWLVZ4bTNIeExfQ0stQ1FVTTZZYTB0VEVQNVZQc3NkZmdRRkxqbWU0Y0ZBNTNxYjlQcVZWQ3hSak1BVjZUbkN5TVd3TEdhckFrTUFfTjdIUUNNVDdUZXdWTWwzZHVpWHN6aGJJMEltQWUzalFGZUVRam1xdFJZdExNOTJ1NVg1MHc2MUfSAdIBQVVfeXFMTWRmakxnMGptM0NFYVFlSnpOR2VJNlRDRjJQdXYtemdfSmt3QVVmY0EzNmJUZkM2MWd0SkhNZzhRR0lBXzAwVm9DQllpeXUwTlNVZVlkUEV2RVZwcGtTcUZ1QzZXRzZndjJvalFwaDMyOG1JRWZ4RFo4RzgxTWhKT0lKanBTaXZNOUZhSkxVcmNwWFgyVm55SzIzVWRFR1F6dWhhWWNQM1FsUG1KQVBCbVVqRFg1Z2RHNFNnU01UZXE4T0NOMUJmS1JTLWt1X1B3eGhn?oc=5",
+   "publicado": "2026-12-28T07:53-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
-    "WDO",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ações globais recuam com preocupações sobre chips de IA; ataque dos EUA a Cuba impulsiona dólar",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/acoes-globais-recuam-com-preocupacoes-sobre-chips-de-ia-ataque-dos-eua-a-cuba-impulsiona-dolar.shtml",
+   "publicado": "2026-12-28T07:56-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa hoje: ataque a Cuba, lei dos chips e último Focus movem os mercados",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ockdpLWVLd2ItSjQ3TUt1NnJkVURGck5tMkN1QlZHSmpjU0RsX1VGX3dhQkFlakhabmRzOU9UN0g4OE9CQmR0UVhsU1huTlFKdHJfSFlFMFktYjNQeE1nVEE4eVprRnQwajZj?oc=5",
+   "publicado": "2026-12-28T07:57-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
     "DI"
    ],
    "tickers": []
-  }
- ],
- "enviadas": [],
- "atualizado_em": "2026-12-27T21:18-03:00",
- "janela_horas": 3,
- "fontes_ok": [
-  "Agência Brasil",
-  "Bloomberg Línea",
-  "CNBC",
-  "Estadão",
-  "Folha"
- ],
- "noticias": [
+  },
   {
-   "titulo": "Trump chama o Fed de 'maior' inimigo dos EUA, à frente da China ou da Rússia",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
-   "publicado": "2026-12-27T20:53-03:00",
+   "titulo": "Juros em 2027: o que a Selic pode indicar para comprar um apartamento",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0VzeGU0Y1pyQWt0Y0hkRW5uUDFDb2QweUxiWnpPNTkycFQ0N2lONnNjTnhuRTM0MnQzdTFzbnB1dFlibEtjS1lMMW9MQkdMQlA5eFVtV1U1SmE4Ny0xTlBXcXRKc0lBYjEzdmFQU3RRN1QyRmk3X1hGSV81OEw0Nm9CQ3NKXzdiUmhsakRiVnBwR0lVa0NHV2gySVdlRXJ2WU4yM3g4TXlfWVY5ZHVydG9jT2p4UmNZTExnQ0FFdw?oc=5",
+   "publicado": "2026-12-28T08:00-03:00",
    "impacto": "alto",
    "ativos": [
-    "WIN",
     "WDO",
     "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-   "publicado": "2026-12-27T19:45-03:00",
-   "impacto": "medio",
+   "titulo": "Como o ataque dos EUA a Cuba afeta dólar, bolsa e petróleo na última semana do ano",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzSkIxZjUtT0dLRTBnM3dyMFNIUlYyUmhtZHVXamlKODEzMi01X0RhdUtCZU1Cc05PcGVlOW50THBHS3dvNTFhcnpHWGZXOWp1MGpUOFVYS2tZTXRhbl9jSndsMmx3VWdCZENsQ3RMcw?oc=5",
+   "publicado": "2026-12-28T08:05-03:00",
+   "impacto": "alto",
    "ativos": [
     "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Tempo real: Ibovespa reage ao último Boletim Focus de 2026 e ataque dos EUA a Cuba",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOU21pU280S2dDWlJrVE9jUlpuU19jMVFPeHdmTmFmNG05WDJvMnNKcGNPekVrZk42ai1RRUJ3Um9aMzJkOXpKbUJ0TFBEYk00M0pkVEVfazI0NkF0bGNGeTQ3V1MxYld6RG9ZT095MTZvQQ?oc=5",
+   "publicado": "2026-12-28T08:12-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Santander, PRIO, CSN e mais ações para acompanhar hoje",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3N1UTZwOUJndi1rRTc1aE54UjNEbkUtbDRsblJqaTR1VExaZWZVS3p4UjB0N0x5enJNekdDMTIwN19HUUQ5Ty1jUFFad01tVHpib1RJY3p5UjYtQXVONmYtZDF0VnFyNFByUlBZY1UyYnhQNWZac1BwQ1lVM1NTR3hsaTg5US1DZFpiWElJdHpkc0N6c3fSAZsBQVVfeXFMTmFBV2dsTFE5SFZreW45ajZxeFhPSDEzb3dfajIyUHk2MkQwOUJoS0k2RmZlcUJQOWp5UXA5VVMzRm9NYnNYdFRFX2tBMUYxcTRfQUZ2RWstTU8xR05fV0h4d2hZNEtqTVlBeWpINmVubkdaMlBjNVZsZkFlb3JuUDBtbEt3Mm9oT1V5NmVHSEd5dFY4LXViNFExeW8?oc=5",
+   "publicado": "2026-12-28T08:48-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PRIO3"
+   ]
+  }
+ ],
+ "enviadas": [],
+ "atualizado_em": "2026-12-28T09:17-03:00",
+ "janela_horas": 3,
+ "fontes_ok": [
+  "Agência Brasil",
+  "Bloomberg Línea",
+  "CNBC",
+  "CNN Brasil",
+  "Estadão",
+  "Exame",
+  "Folha",
+  "InfoMoney",
+  "Money Times"
+ ],
+ "noticias": [
+  {
+   "titulo": "Santander, PRIO, CSN e mais ações para acompanhar hoje",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3N1UTZwOUJndi1rRTc1aE54UjNEbkUtbDRsblJqaTR1VExaZWZVS3p4UjB0N0x5enJNekdDMTIwN19HUUQ5Ty1jUFFad01tVHpib1RJY3p5UjYtQXVONmYtZDF0VnFyNFByUlBZY1UyYnhQNWZac1BwQ1lVM1NTR3hsaTg5US1DZFpiWElJdHpkc0N6c3fSAZsBQVVfeXFMTmFBV2dsTFE5SFZreW45ajZxeFhPSDEzb3dfajIyUHk2MkQwOUJoS0k2RmZlcUJQOWp5UXA5VVMzRm9NYnNYdFRFX2tBMUYxcTRfQUZ2RWstTU8xR05fV0h4d2hZNEtqTVlBeWpINmVubkdaMlBjNVZsZkFlb3JuUDBtbEt3Mm9oT1V5NmVHSEd5dFY4LXViNFExeW8?oc=5",
+   "publicado": "2026-12-28T08:48-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "PRIO3"
+   ]
+  },
+  {
+   "titulo": "Tempo real: Ibovespa reage ao último Boletim Focus de 2026 e ataque dos EUA a Cuba",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOU21pU280S2dDWlJrVE9jUlpuU19jMVFPeHdmTmFmNG05WDJvMnNKcGNPekVrZk42ai1RRUJ3Um9aMzJkOXpKbUJ0TFBEYk00M0pkVEVfazI0NkF0bGNGeTQ3V1MxYld6RG9ZT095MTZvQQ?oc=5",
+   "publicado": "2026-12-28T08:12-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Como o ataque dos EUA a Cuba afeta dólar, bolsa e petróleo na última semana do ano",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzSkIxZjUtT0dLRTBnM3dyMFNIUlYyUmhtZHVXamlKODEzMi01X0RhdUtCZU1Cc05PcGVlOW50THBHS3dvNTFhcnpHWGZXOWp1MGpUOFVYS2tZTXRhbl9jSndsMmx3VWdCZENsQ3RMcw?oc=5",
+   "publicado": "2026-12-28T08:05-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Juros em 2027: o que a Selic pode indicar para comprar um apartamento",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU0VzeGU0Y1pyQWt0Y0hkRW5uUDFDb2QweUxiWnpPNTkycFQ0N2lONnNjTnhuRTM0MnQzdTFzbnB1dFlibEtjS1lMMW9MQkdMQlA5eFVtV1U1SmE4Ny0xTlBXcXRKc0lBYjEzdmFQU3RRN1QyRmk3X1hGSV81OEw0Nm9CQ3NKXzdiUmhsakRiVnBwR0lVa0NHV2gySVdlRXJ2WU4yM3g4TXlfWVY5ZHVydG9jT2p4UmNZTExnQ0FFdw?oc=5",
+   "publicado": "2026-12-28T08:00-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa hoje: ataque a Cuba, lei dos chips e último Focus movem os mercados",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ockdpLWVLd2ItSjQ3TUt1NnJkVURGck5tMkN1QlZHSmpjU0RsX1VGX3dhQkFlakhabmRzOU9UN0g4OE9CQmR0UVhsU1huTlFKdHJfSFlFMFktYjNQeE1nVEE4eVprRnQwajZj?oc=5",
+   "publicado": "2026-12-28T07:57-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ações globais recuam com preocupações sobre chips de IA; ataque dos EUA a Cuba impulsiona dólar",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/acoes-globais-recuam-com-preocupacoes-sobre-chips-de-ia-ataque-dos-eua-a-cuba-impulsiona-dolar.shtml",
+   "publicado": "2026-12-28T07:56-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dow Jones hoje recua enquanto tensão entre EUA e Cuba impulsiona petróleo",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSl9JTVVwSmp6TXM0QnlmY0JCN2I4WWtISFkwaTVMdnNUQXJ2NGw0ZllqS0kzdUhyb1k2NmhObVFWTlZIVzg2c1NWLVZ4bTNIeExfQ0stQ1FVTTZZYTB0VEVQNVZQc3NkZmdRRkxqbWU0Y0ZBNTNxYjlQcVZWQ3hSak1BVjZUbkN5TVd3TEdhckFrTUFfTjdIUUNNVDdUZXdWTWwzZHVpWHN6aGJJMEltQWUzalFGZUVRam1xdFJZdExNOTJ1NVg1MHc2MUfSAdIBQVVfeXFMTWRmakxnMGptM0NFYVFlSnpOR2VJNlRDRjJQdXYtemdfSmt3QVVmY0EzNmJUZkM2MWd0SkhNZzhRR0lBXzAwVm9DQllpeXUwTlNVZVlkUEV2RVZwcGtTcUZ1QzZXRzZndjJvalFwaDMyOG1JRWZ4RFo4RzgxTWhKT0lKanBTaXZNOUZhSkxVcmNwWFgyVm55SzIzVWRFR1F6dWhhWWNQM1FsUG1KQVBCbVVqRFg1Z2RHNFNnU01UZXE4T0NOMUJmS1JTLWt1X1B3eGhn?oc=5",
+   "publicado": "2026-12-28T07:53-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar se valoriza e futuros de ações caem após ataques dos EUA contra Cuba",
+   "fonte": "Bloomberg Línea",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUVBNRWZnQWpSOXVkZ1VSZTJhQjQ1SWREQi1WZkVMQUpUQ1J4a2gtVWhlOHNZS2ppU1R2TE9mNE8xTzlqeHBYX0UxZU01NElmWmRaXzZiYmRHOEljd1o0Qjl1dVRTMnFWRUJCdHhJOWt5N3VFZGhiYUtxUkhUSmw5X3R4OFdRTG5pSXRuMlh6RjRldGxPOVRKNEdFQm1RaEFTYTltZXFHMzh5VC1uZks0YVZYT0hsajJtaHfSAc4BQVVfeXFMT1ktU2FUUHhDYmtEWFJRX0JfUXByaWRGQ1JSNHBYM19TY2lvOEtjYnVxc0VSaGFFOUE5dXRzSFlaRS1rNmFuTndVdHRkOHlfdXpORjNFMVpmUzBET2hLZGFNX1ppakFPckxuc0s0cGh1V1o3X2V3MW50d3YzM2gzZE51UElNQ1BaRGN6bS16SjQ2bnVUcGJabkNHOUtXclNBTGFlTElpM19SVmc0ZzFmNjlDbGN1eGgzaVZ1b2JDMk54TEEwNDFBdUpGLVJuMFE?oc=5",
+   "publicado": "2026-12-28T07:22-03:00",
+   "impacto": "medio",
+   "ativos": [
     "WDO"
    ],
    "tickers": []
