@@ -1,7 +1,208 @@
 {
  "mercado": {
   "data": "2026-12-29",
-  "atualizado_em": "2026-12-29T09:58-03:00",
+  "atualizado_em": "2026-12-29T14:15-03:00",
+  "ibov": {
+   "anterior": 166996.88,
+   "pontos": [
+    [
+     "10:00",
+     167353.0
+    ],
+    [
+     "10:05",
+     167559.0
+    ],
+    [
+     "10:10",
+     167518.0
+    ],
+    [
+     "10:15",
+     167637.0
+    ],
+    [
+     "10:20",
+     167532.0
+    ],
+    [
+     "10:25",
+     167584.0
+    ],
+    [
+     "10:30",
+     167452.0
+    ],
+    [
+     "10:35",
+     167741.0
+    ],
+    [
+     "10:40",
+     167782.0
+    ],
+    [
+     "10:45",
+     167963.0
+    ],
+    [
+     "10:50",
+     167849.0
+    ],
+    [
+     "10:55",
+     168009.0
+    ],
+    [
+     "11:00",
+     167937.0
+    ],
+    [
+     "11:05",
+     168073.0
+    ],
+    [
+     "11:10",
+     168038.0
+    ],
+    [
+     "11:15",
+     168019.0
+    ],
+    [
+     "11:20",
+     168166.0
+    ],
+    [
+     "11:25",
+     167589.0
+    ],
+    [
+     "11:30",
+     167658.0
+    ],
+    [
+     "11:35",
+     167531.0
+    ],
+    [
+     "11:40",
+     167803.0
+    ],
+    [
+     "11:45",
+     167811.0
+    ],
+    [
+     "11:50",
+     168153.0
+    ],
+    [
+     "11:55",
+     168272.0
+    ],
+    [
+     "12:00",
+     168312.0
+    ],
+    [
+     "12:05",
+     168315.0
+    ],
+    [
+     "12:10",
+     168167.0
+    ],
+    [
+     "12:15",
+     168056.0
+    ],
+    [
+     "12:20",
+     168025.0
+    ],
+    [
+     "12:25",
+     167986.0
+    ],
+    [
+     "12:30",
+     167940.0
+    ],
+    [
+     "12:35",
+     167856.0
+    ],
+    [
+     "12:40",
+     167980.0
+    ],
+    [
+     "12:45",
+     168063.0
+    ],
+    [
+     "12:50",
+     168186.0
+    ],
+    [
+     "12:55",
+     168104.0
+    ],
+    [
+     "13:00",
+     168096.0
+    ],
+    [
+     "13:05",
+     168110.0
+    ],
+    [
+     "13:10",
+     168144.0
+    ],
+    [
+     "13:15",
+     168377.0
+    ],
+    [
+     "13:20",
+     168331.0
+    ],
+    [
+     "13:25",
+     168099.0
+    ],
+    [
+     "13:30",
+     168181.0
+    ],
+    [
+     "13:35",
+     168161.0
+    ],
+    [
+     "13:40",
+     168275.0
+    ],
+    [
+     "13:45",
+     168215.0
+    ],
+    [
+     "13:50",
+     168229.0
+    ],
+    [
+     "13:55",
+     168325.0
+    ],
+    [
+     "14:00",
+     168337.0
+    ]
+   ]
+  },
   "dolar": {
    "anterior": 5.678,
    "pontos": [
@@ -51,55 +252,322 @@
     ],
     [
      "09:55",
+     5.6769
+    ],
+    [
+     "10:00",
+     5.6754
+    ],
+    [
+     "10:05",
+     5.6794
+    ],
+    [
+     "10:10",
+     5.6778
+    ],
+    [
+     "10:15",
+     5.6755
+    ],
+    [
+     "10:20",
+     5.675
+    ],
+    [
+     "10:25",
+     5.6765
+    ],
+    [
+     "10:30",
+     5.6733
+    ],
+    [
+     "10:35",
+     5.6763
+    ],
+    [
+     "10:40",
+     5.6715
+    ],
+    [
+     "10:45",
+     5.6738
+    ],
+    [
+     "10:50",
+     5.6785
+    ],
+    [
+     "10:55",
+     5.6795
+    ],
+    [
+     "11:00",
+     5.6808
+    ],
+    [
+     "11:05",
+     5.6833
+    ],
+    [
+     "11:10",
+     5.6798
+    ],
+    [
+     "11:15",
+     5.6862
+    ],
+    [
+     "11:20",
+     5.6825
+    ],
+    [
+     "11:25",
+     5.6841
+    ],
+    [
+     "11:30",
+     5.683
+    ],
+    [
+     "11:35",
+     5.6847
+    ],
+    [
+     "11:40",
+     5.6835
+    ],
+    [
+     "11:45",
+     5.6805
+    ],
+    [
+     "11:50",
      5.6815
     ],
     [
-     "09:58",
-     5.6759
+     "11:55",
+     5.6841
+    ],
+    [
+     "12:00",
+     5.6849
+    ],
+    [
+     "12:05",
+     5.6829
+    ],
+    [
+     "12:10",
+     5.679
+    ],
+    [
+     "12:15",
+     5.6818
+    ],
+    [
+     "12:20",
+     5.6848
+    ],
+    [
+     "12:25",
+     5.6823
+    ],
+    [
+     "12:30",
+     5.6843
+    ],
+    [
+     "12:35",
+     5.677
+    ],
+    [
+     "12:40",
+     5.6778
+    ],
+    [
+     "12:45",
+     5.6768
+    ],
+    [
+     "12:50",
+     5.6763
+    ],
+    [
+     "12:55",
+     5.6758
+    ],
+    [
+     "13:00",
+     5.6768
+    ],
+    [
+     "13:05",
+     5.6743
+    ],
+    [
+     "13:10",
+     5.6748
+    ],
+    [
+     "13:15",
+     5.6748
+    ],
+    [
+     "13:20",
+     5.6771
+    ],
+    [
+     "13:25",
+     5.6811
+    ],
+    [
+     "13:30",
+     5.6801
+    ],
+    [
+     "13:35",
+     5.6807
+    ],
+    [
+     "13:40",
+     5.6782
+    ],
+    [
+     "13:45",
+     5.6791
+    ],
+    [
+     "13:50",
+     5.6785
+    ],
+    [
+     "13:55",
+     5.678
+    ],
+    [
+     "14:00",
+     5.6772
+    ],
+    [
+     "14:05",
+     5.6792
+    ],
+    [
+     "14:10",
+     5.6782
+    ],
+    [
+     "14:15",
+     5.6782
     ]
    ]
   },
   "marcadores": [
    {
-    "hora": "09:15",
-    "titulo": "Ibovespa futuro segue em queda com pressão exterior e novas projeções econômicas",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRG5MQmh2ZVhmeVhvODdEbF8wemhrQkszQWJoTkJBTDI5OXNabVpMdmV5UnZIRjFFaUpZSXJuTUFDbHpMNS1jTHVpSjh1UVlxZVZGU2FkbUsyTFFhR3BkdVFScU5FUlZKS295ckpPb3pQdUlDOTh3R2NjdmZPV2VmTTQzLTJTaC1nSUxOZkZjNDhTZ3BWSkhBT3JDOWhHUEdUWDlKck84LXNfN3h3aUlJWUJqWGF5NWhka0dv0gHAAUFVX3lxTE5FcHZsTWRJN0ozTjFMc0xrbDduVFpYLTJHNF9MQ0pfSHp0YXhabW9oSTllTGRad3RQVDZZVExWMjNGU2JyM0tGMU1DVWpXa0o1Z3ZNcUZ6RjB2Y2RXbHcxYWJYcHpZeXF6cFhkajh2TFJwLUhPTXktNTVFcjRBVk1ZRlR0NUVvWHRqV29MTl9HWXc1RE9ONG1GQ3lVR1I0VmJQLTZkbmN2NFd5V3FNYTFpOVRYYW1UT2tfVEJBNGR6Rw?oc=5",
+    "hora": "11:23",
+    "titulo": "Desemprego recua a 5% em novembro e mantém pressão sobre o BC no combate à inflação",
+    "fonte": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com.br/brasil/desemprego-recua-a-5-em-novembro-e-mantem-pressao-sobre-o-bc-no-combate-a-inflacao/",
+    "impacto": "alto",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": -0.01,
+    "dolar30": -0.02
+   },
+   {
+    "hora": "11:34",
+    "titulo": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
     "impacto": "medio",
     "ativos": [
      "WIN"
     ],
-    "tickers": [],
-    "dolar30": 0.08
+    "tickers": [
+     "BBAS3"
+    ],
+    "ibov30": 0.39,
+    "dolar30": 0.03
    },
    {
-    "hora": "09:25",
-    "titulo": "Dólar ronda estabilidade ante o real e se alinha ao exterior",
-    "fonte": "Valor",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWpMQV9XQVN4VURSR19HR21GRk1iNDQ1aUFMTGJHcWQxdzVlZGpxWFpOQkgxVHhOVGR1SXUwblVmVXBFZnh1Tmh0bDhZZGd3LW1reGxVWXliYlg2Sm9vdXNCaFFMZUw0NFRjODhYWU1IRWZkV1I0OS1uR3BfODFFNEZiV3pyem9CaFJLSTA1MHUtYl85aGZTay1ERGJjTV9DUlZrNzlBZnJjTlpLTmxXNjNLRUZpOEI0cnfSAcgBQVVfeXFMTnhScFdhQzFENFc5Y0R3elFKaWpjVUJZWF9hb25XOFhhZjVMdDNiMHJvejlVOExTYWdpd1JYTUU5WVFrYWt3dEdQMnRzZmpfT3A0bWF2RnM0cEdzQU8yQXJQLWFpZnVDVkc1UDlFbkROWTZrNHphNlRuMGd1T0d2UjFOMjgwa01sWXYxUVZKdUFNbzR2SjVXNjlRd1VBYW5HOG1HMjZvNVNmZjNVbHVhVzNTLUlkdUoxM3FCZFRsWVlwRzNyajJGVlE?oc=5",
+    "hora": "11:38",
+    "titulo": "Magazine Luiza nega acordo com JD.com, e ações recuam até 12,5%",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/magazine-luiza-nega-acordo-com-jdcom-e-acoes-recuam-ate-98.shtml",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [
+     "MGLU3"
+    ],
+    "ibov30": 0.47,
+    "dolar30": -0.03
+   },
+   {
+    "hora": "11:55",
+    "titulo": "Donos de franquias de restaurantes nos EUA vão à falência em meio a inflação e dívidas",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/donos-de-franquias-de-restaurantes-nos-eua-vao-a-falencia-em-meio-a-inflacao-e-dividas.shtml",
+    "impacto": "medio",
+    "ativos": [
+     "DI"
+    ],
+    "tickers": [],
+    "ibov30": -0.15,
+    "dolar30": 0.01
+   },
+   {
+    "hora": "11:59",
+    "titulo": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
     "impacto": "medio",
     "ativos": [
      "WDO"
     ],
     "tickers": [],
-    "dolar30": 0.02
+    "ibov30": -0.17,
+    "dolar30": -0.03
    },
    {
-    "hora": "09:34",
-    "titulo": "Dólar opera estável ante o real com exterior no radar e dados de emprego no Brasil",
-    "fonte": "CNN Brasil",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1BMNWMyZ3l3V3prOXlNSzhPcXlCbWtkbW40ZDVwSXJha00zUk4za0JjNEw4WVpGWExKdUZLckl2bS1QZFN3aGgybWw5LS04ZTgtREI2SXlqelRsaXhONkNqaEozaWU3cm1WNnF5ME9IZ0hKX2ZlcmlMM0xwOThwdnVuczRoNzBxcmFGYnI0MjRoVkdHWkhQSVZDbEs0d3UwZGFBZjlR?oc=5",
+    "hora": "12:24",
+    "titulo": "Ibovespa ganha força com Petrobras e bancos; dólar fica parado no penúltimo pregão do ano",
+    "fonte": "Exame",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5",
     "impacto": "alto",
     "ativos": [
-     "WDO",
-     "DI"
+     "WIN",
+     "WDO"
     ],
-    "tickers": [],
-    "dolar30": null
+    "tickers": [
+     "PETR4"
+    ],
+    "ibov30": 0.1,
+    "dolar30": -0.15
    },
    {
-    "hora": "09:36",
-    "titulo": "Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba",
+    "hora": "12:58",
+    "titulo": "Banco do Brasil (BBAS3): ações sobem mais de 1% com notícia sobre novo CEO",
+    "fonte": "InfoMoney",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVms0Z29iaTZGeG1oQlE0RUpVcHJtNTkybE8zRmRCdHZ3RzBfdktnT3ZXQkRzcHJVdzB6bTdZakRmNnRBSHp4b1p5SHZUUnJ3OVZrRTZNaXJfOVJNWVo2MFh1Q21RZXhZTEZIdm9rRVVOMkVxTERqVGEzeGZrNjlXetIBhgFBVV95cUxNOUM4S3djRnBFNlEtbmMyMk1hT0lMWTJ4bFFyc0hnc1NFZml4LUlndnQ5eXQxZ3duMjM2eF81OG9UYjJjTEpGRndMTGtyOXhnWFJMaEJLc1IyVlVydm5hczI5UFZuNU9RRUY3RFgtUGZ2dFp1QXF6ZEo5RkZRU3l5OERSU0pDdw?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [
+     "BBAS3"
+    ],
+    "ibov30": -0.0,
+    "dolar30": 0.09
+   },
+   {
+    "hora": "13:01",
+    "titulo": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
     "fonte": "InfoMoney",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1dsMV9qd01FUFYtVl9UWEtxci1pTk9OcVp3RHpYeFlMbEM0UDBjV2t3RlBxTXp2TjVwTG9QeXloRVFyN1VUWGk5bnJLaXp5Q3NDZ3hqT3FmeUplMFd1UlVLNnFqTlY0R25yMkJwRUM3aVJrQW9JYl80TERLeGtUMFBVcFlJWl83WVNoWXIyLWF1anZyZlVfUmRsRUFDYWdXekxNdzlMRTJadXB3M0tGOTFoT3JpQdIBuwFBVV95cUxOYXhpbm9uWW90eEd5eXRReVNVcWl1cGI5anlmM0UzS3NoYlpVTW1iQzBFd2FzcDc5VG43YUZKQmdZME5ZdFp5RmI1VFdjdGRMM3I2anBFS2hCSmhjU25Gb3VsXzVOckJ2Nk5rbnNPZlQ2a1FPSUhxOTJrbGRlZmJYaDNkVjYteEVLdUN2RzdOazZ1aFEzcVJMZWJlSU9HNkNIaW41bUxGclBLanUyc0ctek40ZkNjMkZzdGlr?oc=5",
     "impacto": "medio",
@@ -107,52 +575,41 @@
      "WDO"
     ],
     "tickers": [],
-    "dolar30": null
+    "ibov30": 0.05,
+    "dolar30": 0.06
    },
    {
-    "hora": "09:40",
-    "titulo": "Dólar abre perto da estabilidade com investidores atentos ao cenário internacional",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml",
+    "hora": "13:16",
+    "titulo": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
     "impacto": "medio",
     "ativos": [
-     "WDO"
+     "WIN"
     ],
     "tickers": [],
-    "dolar30": null
-   },
-   {
-    "hora": "09:46",
-    "titulo": "Treasury yields rise as investors await Fed Minutes",
-    "fonte": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "dolar30": null
+    "ibov30": -0.1,
+    "dolar30": 0.08
    }
   ]
  },
  "hoje": [
   {
-   "titulo": "Para 2027, vale a pena reavaliar os gostos e preferências",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/para-2027-vale-a-pena-reavaliar-os-gostos-e-preferencias.shtml",
-   "publicado": "2026-12-29T07:00-03:00",
-   "impacto": "medio",
+   "titulo": "Desemprego recua a 5% em novembro e mantém pressão sobre o BC no combate à inflação",
+   "fonte": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com.br/brasil/desemprego-recua-a-5-em-novembro-e-mantem-pressao-sobre-o-bc-no-combate-a-inflacao/",
+   "publicado": "2026-12-29T11:23-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "BBAS3 está barata ou ainda pode cair? O que dizem os fundamentos e os gráficos",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeWphOUt1SVJuSHFCb2poUVU5Ui1xWGF5NWVGQWgzZ1NjVDk0RzF2OXBWcXVJdWRaV3RJX1k0akg0UC1vQ2I0UTk3bnpYRGRTNEZZaTl5VG5PYk9pZzB0LW5wS05TXzh5OWhtRDg1LXM3WFhVSzYyVUN2RUlqNGFzWUkzbmJuX1hEYTFRVkNqZGtCbS1aYVl3bNIBngFBVV95cUxQdHJGRVhqMzQ3WWR2NVpaOTBVRW9XalU1NE40T3duV1JGTjNPSTRyYUxYS1EzV0pFUmMtS3dwR1JJRkF5RVY1aHJ1MUFYLVJja2laT3lGVDZDUDJHNzRBMi1lZGFqSG1mZHZyTWZ3UEFWUlEzMDByN21PTFpQaDF2by1SMjRsTjhucDFtM0FYVHZzMzhxNnhoODYxZUh4QQ?oc=5",
-   "publicado": "2026-12-29T07:00-03:00",
+   "titulo": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
+   "publicado": "2026-12-29T11:34-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -162,10 +619,34 @@
    ]
   },
   {
-   "titulo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026?",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcGVNaEUzOGdLOXJQWDdyVHpyUWdSNUFYaXd2NlVwUGE4YjJnOU4xUjk3empUR1Vac3M2Tk5oZnU5THFUem1NTEsxaXZKaDRXLUg1a005TzBEbmgxS2V1ZG45WV9nSlJjS1hoNkxrSlFFclhEM2pBSzFEZmlWYjRwRXRzZXk2VkZTOURKZGF0YkczX2Q2VlEzNkRZdGM4QTctN0l6bzdMQ3A5c09NVzNwMEQ3eGUya215ZElmSExueHg2ZEVRRTFaVkxaUzhXd1hrMTNlSXN2WDlhLWxrTzg4R2ZZdw?oc=5",
-   "publicado": "2026-12-29T08:24-03:00",
+   "titulo": "Magazine Luiza nega acordo com JD.com, e ações recuam até 12,5%",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/magazine-luiza-nega-acordo-com-jdcom-e-acoes-recuam-ate-98.shtml",
+   "publicado": "2026-12-29T11:38-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "MGLU3"
+   ]
+  },
+  {
+   "titulo": "Donos de franquias de restaurantes nos EUA vão à falência em meio a inflação e dívidas",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/donos-de-franquias-de-restaurantes-nos-eua-vao-a-falencia-em-meio-a-inflacao-e-dividas.shtml",
+   "publicado": "2026-12-29T11:55-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "publicado": "2026-12-29T11:59-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -173,76 +654,57 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa futuro segue em queda com pressão exterior e novas projeções econômicas",
+   "titulo": "Ibovespa ganha força com Petrobras e bancos; dólar fica parado no penúltimo pregão do ano",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5",
+   "publicado": "2026-12-29T12:24-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": [
+    "PETR4"
+   ]
+  },
+  {
+   "titulo": "Banco do Brasil (BBAS3): ações sobem mais de 1% com notícia sobre novo CEO",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRG5MQmh2ZVhmeVhvODdEbF8wemhrQkszQWJoTkJBTDI5OXNabVpMdmV5UnZIRjFFaUpZSXJuTUFDbHpMNS1jTHVpSjh1UVlxZVZGU2FkbUsyTFFhR3BkdVFScU5FUlZKS295ckpPb3pQdUlDOTh3R2NjdmZPV2VmTTQzLTJTaC1nSUxOZkZjNDhTZ3BWSkhBT3JDOWhHUEdUWDlKck84LXNfN3h3aUlJWUJqWGF5NWhka0dv0gHAAUFVX3lxTE5FcHZsTWRJN0ozTjFMc0xrbDduVFpYLTJHNF9MQ0pfSHp0YXhabW9oSTllTGRad3RQVDZZVExWMjNGU2JyM0tGMU1DVWpXa0o1Z3ZNcUZ6RjB2Y2RXbHcxYWJYcHpZeXF6cFhkajh2TFJwLUhPTXktNTVFcjRBVk1ZRlR0NUVvWHRqV29MTl9HWXc1RE9ONG1GQ3lVR1I0VmJQLTZkbmN2NFd5V3FNYTFpOVRYYW1UT2tfVEJBNGR6Rw?oc=5",
-   "publicado": "2026-12-29T09:15-03:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVms0Z29iaTZGeG1oQlE0RUpVcHJtNTkybE8zRmRCdHZ3RzBfdktnT3ZXQkRzcHJVdzB6bTdZakRmNnRBSHp4b1p5SHZUUnJ3OVZrRTZNaXJfOVJNWVo2MFh1Q21RZXhZTEZIdm9rRVVOMkVxTERqVGEzeGZrNjlXetIBhgFBVV95cUxNOUM4S3djRnBFNlEtbmMyMk1hT0lMWTJ4bFFyc0hnc1NFZml4LUlndnQ5eXQxZ3duMjM2eF81OG9UYjJjTEpGRndMTGtyOXhnWFJMaEJLc1IyVlVydm5hczI5UFZuNU9RRUY3RFgtUGZ2dFp1QXF6ZEo5RkZRU3l5OERSU0pDdw?oc=5",
+   "publicado": "2026-12-29T12:58-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BBAS3"
+   ]
+  },
+  {
+   "titulo": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
+   "fonte": "InfoMoney",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1dsMV9qd01FUFYtVl9UWEtxci1pTk9OcVp3RHpYeFlMbEM0UDBjV2t3RlBxTXp2TjVwTG9QeXloRVFyN1VUWGk5bnJLaXp5Q3NDZ3hqT3FmeUplMFd1UlVLNnFqTlY0R25yMkJwRUM3aVJrQW9JYl80TERLeGtUMFBVcFlJWl83WVNoWXIyLWF1anZyZlVfUmRsRUFDYWdXekxNdzlMRTJadXB3M0tGOTFoT3JpQdIBuwFBVV95cUxOYXhpbm9uWW90eEd5eXRReVNVcWl1cGI5anlmM0UzS3NoYlpVTW1iQzBFd2FzcDc5VG43YUZKQmdZME5ZdFp5RmI1VFdjdGRMM3I2anBFS2hCSmhjU25Gb3VsXzVOckJ2Nk5rbnNPZlQ2a1FPSUhxOTJrbGRlZmJYaDNkVjYteEVLdUN2RzdOazZ1aFEzcVJMZWJlSU9HNkNIaW41bUxGclBLanUyc0ctek40ZkNjMkZzdGlr?oc=5",
+   "publicado": "2026-12-29T13:01-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "publicado": "2026-12-29T13:16-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "Dólar ronda estabilidade ante o real e se alinha ao exterior",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWpMQV9XQVN4VURSR19HR21GRk1iNDQ1aUFMTGJHcWQxdzVlZGpxWFpOQkgxVHhOVGR1SXUwblVmVXBFZnh1Tmh0bDhZZGd3LW1reGxVWXliYlg2Sm9vdXNCaFFMZUw0NFRjODhYWU1IRWZkV1I0OS1uR3BfODFFNEZiV3pyem9CaFJLSTA1MHUtYl85aGZTay1ERGJjTV9DUlZrNzlBZnJjTlpLTmxXNjNLRUZpOEI0cnfSAcgBQVVfeXFMTnhScFdhQzFENFc5Y0R3elFKaWpjVUJZWF9hb25XOFhhZjVMdDNiMHJvejlVOExTYWdpd1JYTUU5WVFrYWt3dEdQMnRzZmpfT3A0bWF2RnM0cEdzQU8yQXJQLWFpZnVDVkc1UDlFbkROWTZrNHphNlRuMGd1T0d2UjFOMjgwa01sWXYxUVZKdUFNbzR2SjVXNjlRd1VBYW5HOG1HMjZvNVNmZjNVbHVhVzNTLUlkdUoxM3FCZFRsWVlwRzNyajJGVlE?oc=5",
-   "publicado": "2026-12-29T09:25-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar opera estável ante o real com exterior no radar e dados de emprego no Brasil",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1BMNWMyZ3l3V3prOXlNSzhPcXlCbWtkbW40ZDVwSXJha00zUk4za0JjNEw4WVpGWExKdUZLckl2bS1QZFN3aGgybWw5LS04ZTgtREI2SXlqelRsaXhONkNqaEozaWU3cm1WNnF5ME9IZ0hKX2ZlcmlMM0xwOThwdnVuczRoNzBxcmFGYnI0MjRoVkdHWkhQSVZDbEs0d3UwZGFBZjlR?oc=5",
-   "publicado": "2026-12-29T09:34-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1dsMV9qd01FUFYtVl9UWEtxci1pTk9OcVp3RHpYeFlMbEM0UDBjV2t3RlBxTXp2TjVwTG9QeXloRVFyN1VUWGk5bnJLaXp5Q3NDZ3hqT3FmeUplMFd1UlVLNnFqTlY0R25yMkJwRUM3aVJrQW9JYl80TERLeGtUMFBVcFlJWl83WVNoWXIyLWF1anZyZlVfUmRsRUFDYWdXekxNdzlMRTJadXB3M0tGOTFoT3JpQdIBuwFBVV95cUxOYXhpbm9uWW90eEd5eXRReVNVcWl1cGI5anlmM0UzS3NoYlpVTW1iQzBFd2FzcDc5VG43YUZKQmdZME5ZdFp5RmI1VFdjdGRMM3I2anBFS2hCSmhjU25Gb3VsXzVOckJ2Nk5rbnNPZlQ2a1FPSUhxOTJrbGRlZmJYaDNkVjYteEVLdUN2RzdOazZ1aFEzcVJMZWJlSU9HNkNIaW41bUxGclBLanUyc0ctek40ZkNjMkZzdGlr?oc=5",
-   "publicado": "2026-12-29T09:36-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar abre perto da estabilidade com investidores atentos ao cenário internacional",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml",
-   "publicado": "2026-12-29T09:40-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Treasury yields rise as investors await Fed Minutes",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "publicado": "2026-12-29T09:46-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-29T09:58-03:00",
+ "atualizado_em": "2026-12-29T14:15-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -250,40 +712,27 @@
   "CNBC",
   "CNN Brasil",
   "Estadão",
+  "Exame",
   "Folha",
-  "InfoMoney",
-  "Money Times",
-  "Valor"
+  "InfoMoney"
  ],
  "noticias": [
   {
-   "titulo": "Treasury yields rise as investors await Fed Minutes",
+   "titulo": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-   "publicado": "2026-12-29T09:46-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar abre perto da estabilidade com investidores atentos ao cenário internacional",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-atentos-ao-cenario-internacional.shtml",
-   "publicado": "2026-12-29T09:40-03:00",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+   "publicado": "2026-12-29T13:16-03:00",
    "impacto": "medio",
    "ativos": [
-    "WDO"
+    "WIN"
    ],
    "tickers": []
   },
   {
-   "titulo": "Dólar hoje abre estável ainda refletindo tensões entre Estados Unidos e Cuba",
+   "titulo": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
    "fonte": "InfoMoney",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1dsMV9qd01FUFYtVl9UWEtxci1pTk9OcVp3RHpYeFlMbEM0UDBjV2t3RlBxTXp2TjVwTG9QeXloRVFyN1VUWGk5bnJLaXp5Q3NDZ3hqT3FmeUplMFd1UlVLNnFqTlY0R25yMkJwRUM3aVJrQW9JYl80TERLeGtUMFBVcFlJWl83WVNoWXIyLWF1anZyZlVfUmRsRUFDYWdXekxNdzlMRTJadXB3M0tGOTFoT3JpQdIBuwFBVV95cUxOYXhpbm9uWW90eEd5eXRReVNVcWl1cGI5anlmM0UzS3NoYlpVTW1iQzBFd2FzcDc5VG43YUZKQmdZME5ZdFp5RmI1VFdjdGRMM3I2anBFS2hCSmhjU25Gb3VsXzVOckJ2Nk5rbnNPZlQ2a1FPSUhxOTJrbGRlZmJYaDNkVjYteEVLdUN2RzdOazZ1aFEzcVJMZWJlSU9HNkNIaW41bUxGclBLanUyc0ctek40ZkNjMkZzdGlr?oc=5",
-   "publicado": "2026-12-29T09:36-03:00",
+   "publicado": "2026-12-29T13:01-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -291,78 +740,10 @@
    "tickers": []
   },
   {
-   "titulo": "Dólar opera estável ante o real com exterior no radar e dados de emprego no Brasil",
-   "fonte": "CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1BMNWMyZ3l3V3prOXlNSzhPcXlCbWtkbW40ZDVwSXJha00zUk4za0JjNEw4WVpGWExKdUZLckl2bS1QZFN3aGgybWw5LS04ZTgtREI2SXlqelRsaXhONkNqaEozaWU3cm1WNnF5ME9IZ0hKX2ZlcmlMM0xwOThwdnVuczRoNzBxcmFGYnI0MjRoVkdHWkhQSVZDbEs0d3UwZGFBZjlR?oc=5",
-   "publicado": "2026-12-29T09:34-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Dólar ronda estabilidade ante o real e se alinha ao exterior",
-   "fonte": "Valor",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWpMQV9XQVN4VURSR19HR21GRk1iNDQ1aUFMTGJHcWQxdzVlZGpxWFpOQkgxVHhOVGR1SXUwblVmVXBFZnh1Tmh0bDhZZGd3LW1reGxVWXliYlg2Sm9vdXNCaFFMZUw0NFRjODhYWU1IRWZkV1I0OS1uR3BfODFFNEZiV3pyem9CaFJLSTA1MHUtYl85aGZTay1ERGJjTV9DUlZrNzlBZnJjTlpLTmxXNjNLRUZpOEI0cnfSAcgBQVVfeXFMTnhScFdhQzFENFc5Y0R3elFKaWpjVUJZWF9hb25XOFhhZjVMdDNiMHJvejlVOExTYWdpd1JYTUU5WVFrYWt3dEdQMnRzZmpfT3A0bWF2RnM0cEdzQU8yQXJQLWFpZnVDVkc1UDlFbkROWTZrNHphNlRuMGd1T0d2UjFOMjgwa01sWXYxUVZKdUFNbzR2SjVXNjlRd1VBYW5HOG1HMjZvNVNmZjNVbHVhVzNTLUlkdUoxM3FCZFRsWVlwRzNyajJGVlE?oc=5",
-   "publicado": "2026-12-29T09:25-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ibovespa futuro segue em queda com pressão exterior e novas projeções econômicas",
+   "titulo": "Banco do Brasil (BBAS3): ações sobem mais de 1% com notícia sobre novo CEO",
    "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRG5MQmh2ZVhmeVhvODdEbF8wemhrQkszQWJoTkJBTDI5OXNabVpMdmV5UnZIRjFFaUpZSXJuTUFDbHpMNS1jTHVpSjh1UVlxZVZGU2FkbUsyTFFhR3BkdVFScU5FUlZKS295ckpPb3pQdUlDOTh3R2NjdmZPV2VmTTQzLTJTaC1nSUxOZkZjNDhTZ3BWSkhBT3JDOWhHUEdUWDlKck84LXNfN3h3aUlJWUJqWGF5NWhka0dv0gHAAUFVX3lxTE5FcHZsTWRJN0ozTjFMc0xrbDduVFpYLTJHNF9MQ0pfSHp0YXhabW9oSTllTGRad3RQVDZZVExWMjNGU2JyM0tGMU1DVWpXa0o1Z3ZNcUZ6RjB2Y2RXbHcxYWJYcHpZeXF6cFhkajh2TFJwLUhPTXktNTVFcjRBVk1ZRlR0NUVvWHRqV29MTl9HWXc1RE9ONG1GQ3lVR1I0VmJQLTZkbmN2NFd5V3FNYTFpOVRYYW1UT2tfVEJBNGR6Rw?oc=5",
-   "publicado": "2026-12-29T09:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Ataque dos EUA a Cuba testa disposição da China de manter apoio econômico à ilha",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ataque-dos-eua-a-cuba-testam-disposicao-da-china-de-manter-apoio-economico-a-ilha.shtml",
-   "publicado": "2026-12-29T09:15-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026?",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcGVNaEUzOGdLOXJQWDdyVHpyUWdSNUFYaXd2NlVwUGE4YjJnOU4xUjk3empUR1Vac3M2Tk5oZnU5THFUem1NTEsxaXZKaDRXLUg1a005TzBEbmgxS2V1ZG45WV9nSlJjS1hoNkxrSlFFclhEM2pBSzFEZmlWYjRwRXRzZXk2VkZTOURKZGF0YkczX2Q2VlEzNkRZdGM4QTctN0l6bzdMQ3A5c09NVzNwMEQ3eGUya215ZElmSExueHg2ZEVRRTFaVkxaUzhXd1hrMTNlSXN2WDlhLWxrTzg4R2ZZdw?oc=5",
-   "publicado": "2026-12-29T08:24-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Para 2027, vale a pena reavaliar os gostos e preferências",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/para-2027-vale-a-pena-reavaliar-os-gostos-e-preferencias.shtml",
-   "publicado": "2026-12-29T07:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "BBAS3 está barata ou ainda pode cair? O que dizem os fundamentos e os gráficos",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeWphOUt1SVJuSHFCb2poUVU5Ui1xWGF5NWVGQWgzZ1NjVDk0RzF2OXBWcXVJdWRaV3RJX1k0akg0UC1vQ2I0UTk3bnpYRGRTNEZZaTl5VG5PYk9pZzB0LW5wS05TXzh5OWhtRDg1LXM3WFhVSzYyVUN2RUlqNGFzWUkzbmJuX1hEYTFRVkNqZGtCbS1aYVl3bNIBngFBVV95cUxQdHJGRVhqMzQ3WWR2NVpaOTBVRW9XalU1NE40T3duV1JGTjNPSTRyYUxYS1EzV0pFUmMtS3dwR1JJRkF5RVY1aHJ1MUFYLVJja2laT3lGVDZDUDJHNzRBMi1lZGFqSG1mZHZyTWZ3UEFWUlEzMDByN21PTFpQaDF2by1SMjRsTjhucDFtM0FYVHZzMzhxNnhoODYxZUh4QQ?oc=5",
-   "publicado": "2026-12-29T07:00-03:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVms0Z29iaTZGeG1oQlE0RUpVcHJtNTkybE8zRmRCdHZ3RzBfdktnT3ZXQkRzcHJVdzB6bTdZakRmNnRBSHp4b1p5SHZUUnJ3OVZrRTZNaXJfOVJNWVo2MFh1Q21RZXhZTEZIdm9rRVVOMkVxTERqVGEzeGZrNjlXetIBhgFBVV95cUxNOUM4S3djRnBFNlEtbmMyMk1hT0lMWTJ4bFFyc0hnc1NFZml4LUlndnQ5eXQxZ3duMjM2eF81OG9UYjJjTEpGRndMTGtyOXhnWFJMaEJLc1IyVlVydm5hczI5UFZuNU9RRUY3RFgtUGZ2dFp1QXF6ZEo5RkZRU3l5OERSU0pDdw?oc=5",
+   "publicado": "2026-12-29T12:58-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -370,6 +751,79 @@
    "tickers": [
     "BBAS3"
    ]
+  },
+  {
+   "titulo": "Ibovespa ganha força com Petrobras e bancos; dólar fica parado no penúltimo pregão do ano",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5",
+   "publicado": "2026-12-29T12:24-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": [
+    "PETR4"
+   ]
+  },
+  {
+   "titulo": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "publicado": "2026-12-29T11:59-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Donos de franquias de restaurantes nos EUA vão à falência em meio a inflação e dívidas",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/donos-de-franquias-de-restaurantes-nos-eua-vao-a-falencia-em-meio-a-inflacao-e-dividas.shtml",
+   "publicado": "2026-12-29T11:55-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Magazine Luiza nega acordo com JD.com, e ações recuam até 12,5%",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/magazine-luiza-nega-acordo-com-jdcom-e-acoes-recuam-ate-98.shtml",
+   "publicado": "2026-12-29T11:38-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "MGLU3"
+   ]
+  },
+  {
+   "titulo": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
+   "publicado": "2026-12-29T11:34-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "BBAS3"
+   ]
+  },
+  {
+   "titulo": "Desemprego recua a 5% em novembro e mantém pressão sobre o BC no combate à inflação",
+   "fonte": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com.br/brasil/desemprego-recua-a-5-em-novembro-e-mantem-pressao-sobre-o-bc-no-combate-a-inflacao/",
+   "publicado": "2026-12-29T11:23-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "DI"
+   ],
+   "tickers": []
   }
  ]
 }
