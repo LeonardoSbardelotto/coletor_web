@@ -1,551 +1,23 @@
 {
- "mercado": {
-  "data": "2026-12-30",
-  "atualizado_em": "2026-12-30T14:00-03:00",
-  "ibov": {
-   "anterior": 168224.94,
-   "pontos": [
-    [
-     "10:00",
-     168658.0
-    ],
-    [
-     "10:05",
-     168701.0
-    ],
-    [
-     "10:10",
-     168501.0
-    ],
-    [
-     "10:15",
-     168469.0
-    ],
-    [
-     "10:20",
-     168877.0
-    ],
-    [
-     "10:25",
-     168602.0
-    ],
-    [
-     "10:30",
-     168579.0
-    ],
-    [
-     "10:35",
-     168220.0
-    ],
-    [
-     "10:40",
-     168012.0
-    ],
-    [
-     "10:45",
-     168133.0
-    ],
-    [
-     "10:50",
-     168367.0
-    ],
-    [
-     "10:55",
-     168486.0
-    ],
-    [
-     "11:00",
-     168328.0
-    ],
-    [
-     "11:05",
-     168576.0
-    ],
-    [
-     "11:10",
-     168853.0
-    ],
-    [
-     "11:15",
-     168845.0
-    ],
-    [
-     "11:20",
-     168713.0
-    ],
-    [
-     "11:25",
-     168781.0
-    ],
-    [
-     "11:30",
-     168678.0
-    ],
-    [
-     "11:35",
-     168699.0
-    ],
-    [
-     "11:40",
-     168846.0
-    ],
-    [
-     "11:45",
-     168529.0
-    ],
-    [
-     "11:50",
-     168284.0
-    ],
-    [
-     "11:55",
-     168460.0
-    ],
-    [
-     "12:00",
-     168307.0
-    ],
-    [
-     "12:05",
-     168490.0
-    ],
-    [
-     "12:10",
-     168453.0
-    ],
-    [
-     "12:15",
-     168441.0
-    ],
-    [
-     "12:20",
-     168376.0
-    ],
-    [
-     "12:25",
-     168269.0
-    ],
-    [
-     "12:30",
-     168250.0
-    ],
-    [
-     "12:35",
-     168406.0
-    ],
-    [
-     "12:40",
-     168391.0
-    ],
-    [
-     "12:45",
-     168544.0
-    ],
-    [
-     "12:50",
-     168530.0
-    ],
-    [
-     "12:55",
-     168443.0
-    ],
-    [
-     "13:00",
-     168404.0
-    ],
-    [
-     "13:05",
-     168431.0
-    ],
-    [
-     "13:10",
-     168410.0
-    ],
-    [
-     "13:15",
-     168573.0
-    ],
-    [
-     "13:20",
-     168472.0
-    ],
-    [
-     "13:25",
-     168645.0
-    ],
-    [
-     "13:30",
-     168491.0
-    ],
-    [
-     "13:35",
-     168347.0
-    ],
-    [
-     "13:40",
-     168312.0
-    ],
-    [
-     "13:45",
-     168322.0
-    ]
-   ]
-  },
-  "dolar": {
-   "anterior": 5.6739,
-   "pontos": [
-    [
-     "09:00",
-     5.6788
-    ],
-    [
-     "09:05",
-     5.664
-    ],
-    [
-     "09:10",
-     5.6475
-    ],
-    [
-     "09:15",
-     5.6534
-    ],
-    [
-     "09:20",
-     5.6431
-    ],
-    [
-     "09:25",
-     5.6452
-    ],
-    [
-     "09:30",
-     5.6487
-    ],
-    [
-     "09:35",
-     5.6579
-    ],
-    [
-     "09:40",
-     5.6584
-    ],
-    [
-     "09:45",
-     5.6556
-    ],
-    [
-     "09:50",
-     5.656
-    ],
-    [
-     "09:55",
-     5.6569
-    ],
-    [
-     "10:00",
-     5.6711
-    ],
-    [
-     "10:05",
-     5.6708
-    ],
-    [
-     "10:10",
-     5.67
-    ],
-    [
-     "10:15",
-     5.6695
-    ],
-    [
-     "10:20",
-     5.6679
-    ],
-    [
-     "10:25",
-     5.6813
-    ],
-    [
-     "10:30",
-     5.6818
-    ],
-    [
-     "10:35",
-     5.6783
-    ],
-    [
-     "10:40",
-     5.6815
-    ],
-    [
-     "10:45",
-     5.6878
-    ],
-    [
-     "10:50",
-     5.6898
-    ],
-    [
-     "10:55",
-     5.69
-    ],
-    [
-     "11:00",
-     5.6893
-    ],
-    [
-     "11:05",
-     5.6843
-    ],
-    [
-     "11:10",
-     5.6785
-    ],
-    [
-     "11:15",
-     5.6825
-    ],
-    [
-     "11:20",
-     5.6794
-    ],
-    [
-     "11:25",
-     5.6848
-    ],
-    [
-     "11:30",
-     5.6848
-    ],
-    [
-     "11:35",
-     5.6773
-    ],
-    [
-     "11:40",
-     5.6738
-    ],
-    [
-     "11:45",
-     5.669
-    ],
-    [
-     "11:50",
-     5.6754
-    ],
-    [
-     "11:55",
-     5.673
-    ],
-    [
-     "12:00",
-     5.6758
-    ],
-    [
-     "12:05",
-     5.6769
-    ],
-    [
-     "12:10",
-     5.6792
-    ],
-    [
-     "12:15",
-     5.678
-    ],
-    [
-     "12:20",
-     5.6782
-    ],
-    [
-     "12:25",
-     5.6822
-    ],
-    [
-     "12:30",
-     5.6852
-    ],
-    [
-     "12:35",
-     5.6835
-    ],
-    [
-     "12:40",
-     5.6811
-    ],
-    [
-     "12:45",
-     5.6802
-    ],
-    [
-     "12:50",
-     5.6814
-    ],
-    [
-     "12:55",
-     5.6849
-    ],
-    [
-     "13:00",
-     5.687
-    ],
-    [
-     "13:05",
-     5.6881
-    ],
-    [
-     "13:10",
-     5.6872
-    ],
-    [
-     "13:15",
-     5.6851
-    ],
-    [
-     "13:20",
-     5.6849
-    ],
-    [
-     "13:25",
-     5.6839
-    ],
-    [
-     "13:30",
-     5.6959
-    ],
-    [
-     "13:35",
-     5.7012
-    ],
-    [
-     "13:40",
-     5.703
-    ],
-    [
-     "13:45",
-     5.7036
-    ],
-    [
-     "13:50",
-     5.7019
-    ],
-    [
-     "13:55",
-     5.7079
-    ],
-    [
-     "14:00",
-     5.7079
-    ]
-   ]
-  },
-  "marcadores": [
-   {
-    "hora": "11:05",
-    "titulo": "Gastos com IA devem fazer cinco big techs superar o restante do S&P 500",
-    "fonte": "Folha",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [],
-    "ibov30": 0.06,
-    "dolar30": 0.01
-   },
-   {
-    "hora": "11:14",
-    "titulo": "Tempo real: Ibovespa sobe no último pregão de 2026 de olho no Caged e na ata do Fed",
-    "fonte": "Money Times",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hd1dSdi1PdTJucWRuVVpLanJrYzBHN0hsalA5aUQyTVM0empOOXN4eVBmbi0yYXoxQ0gwaktlTjExeHFBQTJxc0MwVGdCaHhLVC1yenNQN2RmUkZrTGZxUHc0NWNzSU1KS0NpTFNPOS1fQQ?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WIN",
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "ibov30": -0.0,
-    "dolar30": -0.08
-   },
-   {
-    "hora": "12:03",
-    "titulo": "Depois de despencar mais de 20% na véspera, Magalu é a segunda ação com maior alta no Ibovespa hoje",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ19feC1LeHVIYjJYOFlyeUVySm1HU2Vod2VYZURzM2pUdmR1cnFDX1NfRkdBSEVqd3VYTVViR0xMcTdmdXhoQW1UbzJ2ZnRLV2RJVHFUUWNlR25qQ3RUdnVVdllyVlVaemtUV29raXpkb0p2V2FOSzJtWWhaMTJwUjlXSDhUQzdFR3hKcThNblQtRVYwZy1BVjdzX3JwQ2tId0hvSjBOS0RSSkYydEdsQTc5OV9NcXJDa3Y5RERycXQyQWhjY0Y3MF9ZSl9CMlhXT3g4eVJ6OTJmNEQ3VEt5WDhyVFZGNWdCQXluddIB8gFBVV95cUxPSXQ4OWg5bDVIcThmdXNjOU5uTG1xNkxwRXpWd3AzY1F4MWcwMUl0WVJqMGV5R3F4SEFVdzQzN0JtVjMtLUEyM3BjTU9EbVduRjV3R3pCSDNkN28zQnU0cE40d2daazBncUZocVV3ZWhsUGJ3OHhIMzRyTHFMdDhsVEpZZ0NKMWw3TEM3dVp4YUI4dFcwU0gybzJDTnFuLVNENEY4LTZmUzJiUndzNURqWVpNcWJKQzBHNFF2eDUwOTZ0SC14WTduYjZiTTFFU2tSYmtPdzUzR0lva3RxbDlSR0s5WjJrSXROZENhYndldXlDQQ?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "MGLU3"
-    ],
-    "ibov30": -0.03,
-    "dolar30": 0.17
-   },
-   {
-    "hora": "12:24",
-    "titulo": "Dólar hoje recupera alta em dia de disputa pela Ptax",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FieU8wN2s5ZkZBcVRheUFNZ2hvUWhBdzRxZnd0NllMN0p3QTlKNnNpNlZSa2NTcXc4Q2VxekI2N19ueUl1ZkJHUkFzV1NxZUtrUG1RNFF2ejg1WTE2UzdzeVI0THdBYzVFWll1QndqSlZTNVFHTldaRWZma1pjbnMzVVc3Rmprdnl2WHRQZEthU3pQRGtfNWFzNTBSdWl1TVHSAacBQVVfeXFMUGVubGdmTy1vNV9IaE1udFo3cUdZWlNZY0RwdHpyZXBXV05rRUdFbTNlV3VXeWd6aUV0OHhzMW1odWJHNnNCUEZwNy1LOG9xdVhWUEdCcmR4UnBuczZjVzNfREsxckxsVDhNZ2ppbmJGcnRRX0l1UnMyY3phc2pOUVdXUFdVVFEyOUhYU3FHaTQyS2hqanotMlVCYnN4TUt5cDI4Q2c2akU?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "ibov30": 0.09,
-    "dolar30": 0.06
-   },
-   {
-    "hora": "12:44",
-    "titulo": "Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise",
-    "fonte": "Estadão",
-    "url": "https://www.estadao.com.br/economia/agronegocios/cabe-a-rossano-maranhao-resgatar-confianca-entre-o-banco-do-brasil-e-o-agronegocio-leia-analise/",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "BBAS3"
-    ],
-    "ibov30": 0.01,
-    "dolar30": 0.11
-   },
-   {
-    "hora": "13:03",
-    "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-    "fonte": "InfoMoney",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlBpUjdyQWtRcGdqUlR0ZV9BYXUwejc3N2ZBd0FOdUEwRGRtZW9paVpEQ0xIdndwZHRwblYxbnpvd3NGbmZEWjRxUGtCMGhMcE1yYUlxcFdQMFNOUWlLRUcyNUwtZ1pPSlNxMHFaOE1UU0FUblNhekN4YzhwZUhvTUN30gGHAUFVX3lxTE5CTnI5b2s0VFFGRGI1VUpwX25aZVlhNVdHWl9LNzNwM2UzZVY5dEtWVVVtOXc4d1VDcDJmcHBJbGRzSXB4cUxVekNKNG1MaE9lMFFsUWZETkpoTkhncXYyZXJYTjdTcmNoZmloOThGcXMwMURRTm1PbFp2bXJPeHkxNHJMM21vSQ?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WIN"
-    ],
-    "tickers": [
-     "PETR4"
-    ],
-    "ibov30": 0.05,
-    "dolar30": 0.16
-   }
-  ]
- },
+ "mercado": {},
  "hoje": [
   {
-   "titulo": "Gastos com IA devem fazer cinco big techs superar o restante do S&P 500",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml",
-   "publicado": "2026-12-30T11:05-03:00",
-   "impacto": "medio",
+   "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "publicado": "2026-12-30T16:43-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
+    "WDO",
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Tempo real: Ibovespa sobe no último pregão de 2026 de olho no Caged e na ata do Fed",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hd1dSdi1PdTJucWRuVVpLanJrYzBHN0hsalA5aUQyTVM0empOOXN4eVBmbi0yYXoxQ0gwaktlTjExeHFBQTJxc0MwVGdCaHhLVC1yenNQN2RmUkZrTGZxUHc0NWNzSU1KS0NpTFNPOS1fQQ?oc=5",
-   "publicado": "2026-12-30T11:14-03:00",
+   "titulo": "Ibovespa perde os 168 mil pontos e dólar supera R$ 5,70 após divulgação da ata do Fed",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmRaTDktQWJ2c2RyY0VXYUtKTHlrZ0FqTTVDb1hWaUF0aU5NZEk3cmY5Ukt4WlQ2T2p5WHFqTlU3dkNkcU5ubEZRaUZXNHRYMW9nZnFCendfTUt4S1ltdUJpbEFhSWM1VnFYV0l3VG9aUnVpNXRiM2praWJCUTNFeWxrVGJlUmN4OHVpOVNLVXh4TkFPOFJhMUxwZ1FNQ1Fwd3g4cFZybFZ5T2lOMjNyb3BIUlh1WW9CU2s3TDlLNlB0S2cxLXRIVGV0QmRSRDc50gHWAUFVX3lxTE5XbXRRQ2FSWTRoUmlmU0psbWhjRXNhUWdqQ19jLUh3MFF1azE0cnBpeXlXYndfbUlDTjYzQzdxblVtR19XeFNUY2twTkJScWIwd19LVmhoM3A1Tzk2d1JldEtjRkFnbFBhQzMweGxSRjAtbGpFbGpLM0pRd2p3UlhLUXJBejlGUkZvZVZocTJuNUs5aG9PZVJ1SlRfcHY5MFRYdHpvWDdRTE9CM21lbW15bWU4aFpSZFNHUUdLMEdLTkwtd3lqNllwWU1kNThyZTlTUGctVlE?oc=5",
+   "publicado": "2026-12-30T17:12-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -555,23 +27,10 @@
    "tickers": []
   },
   {
-   "titulo": "Depois de despencar mais de 20% na véspera, Magalu é a segunda ação com maior alta no Ibovespa hoje",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ19feC1LeHVIYjJYOFlyeUVySm1HU2Vod2VYZURzM2pUdmR1cnFDX1NfRkdBSEVqd3VYTVViR0xMcTdmdXhoQW1UbzJ2ZnRLV2RJVHFUUWNlR25qQ3RUdnVVdllyVlVaemtUV29raXpkb0p2V2FOSzJtWWhaMTJwUjlXSDhUQzdFR3hKcThNblQtRVYwZy1BVjdzX3JwQ2tId0hvSjBOS0RSSkYydEdsQTc5OV9NcXJDa3Y5RERycXQyQWhjY0Y3MF9ZSl9CMlhXT3g4eVJ6OTJmNEQ3VEt5WDhyVFZGNWdCQXluddIB8gFBVV95cUxPSXQ4OWg5bDVIcThmdXNjOU5uTG1xNkxwRXpWd3AzY1F4MWcwMUl0WVJqMGV5R3F4SEFVdzQzN0JtVjMtLUEyM3BjTU9EbVduRjV3R3pCSDNkN28zQnU0cE40d2daazBncUZocVV3ZWhsUGJ3OHhIMzRyTHFMdDhsVEpZZ0NKMWw3TEM3dVp4YUI4dFcwU0gybzJDTnFuLVNENEY4LTZmUzJiUndzNURqWVpNcWJKQzBHNFF2eDUwOTZ0SC14WTduYjZiTTFFU2tSYmtPdzUzR0lva3RxbDlSR0s5WjJrSXROZENhYndldXlDQQ?oc=5",
-   "publicado": "2026-12-30T12:03-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "MGLU3"
-   ]
-  },
-  {
-   "titulo": "Dólar hoje recupera alta em dia de disputa pela Ptax",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FieU8wN2s5ZkZBcVRheUFNZ2hvUWhBdzRxZnd0NllMN0p3QTlKNnNpNlZSa2NTcXc4Q2VxekI2N19ueUl1ZkJHUkFzV1NxZUtrUG1RNFF2ejg1WTE2UzdzeVI0THdBYzVFWll1QndqSlZTNVFHTldaRWZma1pjbnMzVVc3Rmprdnl2WHRQZEthU3pQRGtfNWFzNTBSdWl1TVHSAacBQVVfeXFMUGVubGdmTy1vNV9IaE1udFo3cUdZWlNZY0RwdHpyZXBXV05rRUdFbTNlV3VXeWd6aUV0OHhzMW1odWJHNnNCUEZwNy1LOG9xdVhWUEdCcmR4UnBuczZjVzNfREsxckxsVDhNZ2ppbmJGcnRRX0l1UnMyY3phc2pOUVdXUFdVVFEyOUhYU3FHaTQyS2hqanotMlVCYnN4TUt5cDI4Q2c2akU?oc=5",
-   "publicado": "2026-12-30T12:24-03:00",
+   "titulo": "Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZ1Q09CYkVheko1Ykl5S0prWFZTT1o4UVBGdXZuR2J1N1l1Sjk3SGlicUhGVGN4NnE1Q1dKXzdHNEZZVk9RYzZnS2t3SEJKQndnSmxjc215M2lYTlluMWd4NDNKMG9ObGpDeHdEb0pkOW9qdHRRUTZ6VXpMR1BrR3RZQ055dFJqVzNGV2w0TWFSRlRCYXpLVzJrYnNMaWZxU04zZFJQZE5GRERBdmhCWFNHODFTQQ?oc=5",
+   "publicado": "2026-12-30T17:30-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -579,112 +38,171 @@
    "tickers": []
   },
   {
-   "titulo": "Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise",
+   "titulo": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/maioria-dos-membros-do-fed-considera-necessaria-a-continuidade-da-alta-de-juros-nos-eua-em-2027.shtml",
+   "publicado": "2026-12-30T17:40-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
    "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/agronegocios/cabe-a-rossano-maranhao-resgatar-confianca-entre-o-banco-do-brasil-e-o-agronegocio-leia-analise/",
-   "publicado": "2026-12-30T12:44-03:00",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
+   "publicado": "2026-12-30T18:02-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "publicado": "2026-12-30T18:17-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar e Bolsa viveram dois anos em um. Qual cenário deve prevalecer em 2027?",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkdLMjRyMnVjeEJZVFpZVVFkM1NtcTlnYnpDTVVXdG15NG1uUm1CZUprZ3hQUTBFSG42WnR4bkFWMV95V3ptWE9xNmZvMFRxMWdHYjl4UVlwdFgzUXJid25OalNJbFJrNTdwT3JNc1BzM0dFLXF6NktQMlY2M0VFVzF2S2U3TVFnQUpUenB2VzJaZ1V6ZW9LNEREQ3U5LWlFM0Y4UmhBMG5TcUlodjBOVzc1RXVUVTY4WEo2Zk9xZw?oc=5",
+   "publicado": "2026-12-30T18:32-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa termina último pregão do ano estável e registra pior variação anual desde 2024",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcVJfYlg1TjM2enBxeG00V3Y0M21Pa00zcUFBZGRPaHdlSEZhQzN2YWpFRmQ5VnhCblV2WU5MZVA3d1ptN1BQR3UwV0ZuNVRyTGFROTdDUTVJTVp1ak5taFJKZ25EWjdQZC1yTUdyeFJSaHg0c1ZVNFhjR1RqcTBlbmc2WE0wdkpINm03b3Q3UEJKTVh2VHZQMXlqNks5SFFyX25tYU5UVExNa2Q4UFVvOTl5VS1LZ3BIMlJmczIyd2Y5ck9iYXdEdkpmRy00SFR6T3lHa0Y5d2xQbVZIWkHSAewBQVVfeXFMT1lKTGRkT0NwNEZOTUczd0lIbWdPYWdSVUE5Z3pFVGFmaVlENkFXVG95aVZ3QllLSmt2MV9GRUtBd3RZdDBCXzlsS1JNcjhtSUNtZG5jZFNodjlsc2FVUjlqeHJqdFJPNFowR2tmNzgwMFYzTklPT0lmX1ZmTW8wMUtucXBqU3AwbzdpeXUyTUpLYkRER1ZmNmFIR3dZSWdKZjhwLTRqWW9odkt2UXhOYVJ6UUk5Vm9ScWFhY2VtbUxlck1IMTMwVk5xcVp5OEFUVF9WQkpGVFhoRTdrNnBFYTVtWW00Sk16UmdHVDk?oc=5",
+   "publicado": "2026-12-30T18:34-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa contraria rali de Natal e cai 5,74% em dezembro; o que esperar de janeiro?",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVndqSWxLLUdxekxSZmIwZElVVzZsNEVsN1MybUQzdHQ3ODZOLUVyVE5YNUdGUDhONW9qUHV5MWJDM1pQWlhRbk54cThVLXBqRlgxczY1V21YMmp0SzV6YzB6TXBnOFZaYmhCY3hjdHF3Rm40ajRrLWxsTW5rRVNLS3dSSHVDdThFY1ZMOTExMjFlTGVLVGE1S0NzM0JqdXJ1ckVHckJ5WmJWUDI1MGp5LVdXSGlDQ2tER21jSXkyV1B2Mml0OHJLcEY4UmJ4d3lSalHSAdcBQVVfeXFMTjZCdVZOZ0FzZU9RZ2k2c25MaGtJdk5panItQ0YzT0FmWG82SC01NGJYR3NfOXpwTkY1TTQzSlJURl9La0wxOVpOVXlLRUpRV2JKWWh3QV9hUnZGTDNLSk92WWpvQ19FWGlTeS1oUmhxSGxmQVhzRndacGdyZmxIYW16VGFXbld0aE1DMVplRmZ2dGhuSkNZcDhhcVhBbjh6cXFrRi1fcG9fa2xudmFmazctOGNER1ZocGRVdnM1a3hMd3o5NkVNNFlWbVp0NDVnZkY1RnpyV3M?oc=5",
+   "publicado": "2026-12-30T18:35-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa fecha em queda de 0,07% com cautela após ata do Fed, mas acumula alta de 4,33% em 2026",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOE9rZk9sczA5Z2J3MHR2T1RuOUtCeDdvYW1LVndpbHY1NU5fWjNZSFdLUVdoVUo1MlhCd3huQVhHelE3dEY0eExKTVZONFg3MTZ4R1d5bjJVd1JDWGNFQ3RDdU5KR1ZkZjBSWFVWbFg1c1FrQnF5MlVpMHp3akdNODBpLVN5Rmk4ZTVUc3ZWZVYyMllZRzJISXl0UUVxVGRNZFJMRlQwckpUV1NJb0xVTjRXRFl0bVE?oc=5",
+   "publicado": "2026-12-30T18:39-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0JyX0dVbmQxa3JORzRhT2NhUVV4V3RHYldua3I1N0tpRkN1c3prcVBVTFBGT3JQYVZQeVRLdld4NUM0ODE3Y0RxbFFUZndpSFVlbXdIcEp5RGlCalF3TFZRVUlub2ZTNUNKY0d1ZTlmemVQVG1qQWZ5TGx3WDU1NnFfdnZKNW1KVXVMeW91d3p2Qm1NUzNtR2ZsRmhfNzhMVDBnc1g1VHM3eVo1bEhnSmtlbHFlTzAtRzFva25R?oc=5",
+   "publicado": "2026-12-30T19:01-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "As 10 ações que mais subiram e caíram na bolsa em 2026: Ultrapar lidera e Hapvida afunda",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPak5hbG04Qnh5bzJveFJfLXpSc1ptRm96eFREbVVuR0V0UV9pQlFQaS1jaGNLWnFqU1hueGNmTHc2MlhsbEhQbnBQWEx3UFFjRzZLUW8wMUdkSzhJTlVWTEotMVNxal8yTzV5eWdwQlp5WmNCdEpYM2JTb2VNV3h4OE5XTkpIeEFVSXVJZF94UVNDSWJNTFFQZU1ISnNsZlN0dzg0b2tfbWpjV2RVckpLSHoxRzBJSlp2ZGFwOWFGVQ?oc=5",
+   "publicado": "2026-12-30T19:05-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "BBAS3"
+    "HAPV3",
+    "UGPA3"
    ]
   },
   {
-   "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlBpUjdyQWtRcGdqUlR0ZV9BYXUwejc3N2ZBd0FOdUEwRGRtZW9paVpEQ0xIdndwZHRwblYxbnpvd3NGbmZEWjRxUGtCMGhMcE1yYUlxcFdQMFNOUWlLRUcyNUwtZ1pPSlNxMHFaOE1UU0FUblNhekN4YzhwZUhvTUN30gGHAUFVX3lxTE5CTnI5b2s0VFFGRGI1VUpwX25aZVlhNVdHWl9LNzNwM2UzZVY5dEtWVVVtOXc4d1VDcDJmcHBJbGRzSXB4cUxVekNKNG1MaE9lMFFsUWZETkpoTkhncXYyZXJYTjdTcmNoZmloOThGcXMwMURRTm1PbFp2bXJPeHkxNHJMM21vSQ?oc=5",
-   "publicado": "2026-12-30T13:03-03:00",
-   "impacto": "medio",
+   "titulo": "Ouro fecha em queda pressionado por juros longos dos Treasuries e dólar forte",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWEpDNEw1Uy1hRW10S193YXR2dkFYTWVJRlRSb0xlZjBrUFVKXzl0dVZuNDRzb3dpSm9rRExfU2diOUIzc01wSDhQZ2FQcms2RXNvOEZORVdpNEhRN2gtMWtHd0hrZXllQ2Y2WW53cWp1UXhRMUdTWFVueWFqNlZoVFBDbFdqY0ZhRTFPQlVJOGxBY2V6U1RPWE10WGRwS2RmUHJ4b1VzUURDQ0Z6TDN4YjBfYmNoOGdhVlNnNkQ4NVFUNG5rMmJwNkxR?oc=5",
+   "publicado": "2026-12-30T19:25-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
+    "WDO",
+    "DI"
    ],
-   "tickers": [
-    "PETR4"
-   ]
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-30T14:00-03:00",
+ "atualizado_em": "2026-12-30T19:29-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
+  "Exame",
   "Folha",
-  "InfoMoney",
-  "Money Times"
+  "Money Times",
+  "Valor"
  ],
  "noticias": [
   {
-   "titulo": "Ibovespa oscila no último pregão do ano com pressão de Petrobras",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZlBpUjdyQWtRcGdqUlR0ZV9BYXUwejc3N2ZBd0FOdUEwRGRtZW9paVpEQ0xIdndwZHRwblYxbnpvd3NGbmZEWjRxUGtCMGhMcE1yYUlxcFdQMFNOUWlLRUcyNUwtZ1pPSlNxMHFaOE1UU0FUblNhekN4YzhwZUhvTUN30gGHAUFVX3lxTE5CTnI5b2s0VFFGRGI1VUpwX25aZVlhNVdHWl9LNzNwM2UzZVY5dEtWVVVtOXc4d1VDcDJmcHBJbGRzSXB4cUxVekNKNG1MaE9lMFFsUWZETkpoTkhncXYyZXJYTjdTcmNoZmloOThGcXMwMURRTm1PbFp2bXJPeHkxNHJMM21vSQ?oc=5",
-   "publicado": "2026-12-30T13:03-03:00",
-   "impacto": "medio",
+   "titulo": "Ouro fecha em queda pressionado por juros longos dos Treasuries e dólar forte",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWEpDNEw1Uy1hRW10S193YXR2dkFYTWVJRlRSb0xlZjBrUFVKXzl0dVZuNDRzb3dpSm9rRExfU2diOUIzc01wSDhQZ2FQcms2RXNvOEZORVdpNEhRN2gtMWtHd0hrZXllQ2Y2WW53cWp1UXhRMUdTWFVueWFqNlZoVFBDbFdqY0ZhRTFPQlVJOGxBY2V6U1RPWE10WGRwS2RmUHJ4b1VzUURDQ0Z6TDN4YjBfYmNoOGdhVlNnNkQ4NVFUNG5rMmJwNkxR?oc=5",
+   "publicado": "2026-12-30T19:25-03:00",
+   "impacto": "alto",
    "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "PETR4"
-   ]
-  },
-  {
-   "titulo": "Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/agronegocios/cabe-a-rossano-maranhao-resgatar-confianca-entre-o-banco-do-brasil-e-o-agronegocio-leia-analise/",
-   "publicado": "2026-12-30T12:44-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "BBAS3"
-   ]
-  },
-  {
-   "titulo": "Dólar hoje recupera alta em dia de disputa pela Ptax",
-   "fonte": "InfoMoney",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FieU8wN2s5ZkZBcVRheUFNZ2hvUWhBdzRxZnd0NllMN0p3QTlKNnNpNlZSa2NTcXc4Q2VxekI2N19ueUl1ZkJHUkFzV1NxZUtrUG1RNFF2ejg1WTE2UzdzeVI0THdBYzVFWll1QndqSlZTNVFHTldaRWZma1pjbnMzVVc3Rmprdnl2WHRQZEthU3pQRGtfNWFzNTBSdWl1TVHSAacBQVVfeXFMUGVubGdmTy1vNV9IaE1udFo3cUdZWlNZY0RwdHpyZXBXV05rRUdFbTNlV3VXeWd6aUV0OHhzMW1odWJHNnNCUEZwNy1LOG9xdVhWUEdCcmR4UnBuczZjVzNfREsxckxsVDhNZ2ppbmJGcnRRX0l1UnMyY3phc2pOUVdXUFdVVFEyOUhYU3FHaTQyS2hqanotMlVCYnN4TUt5cDI4Q2c2akU?oc=5",
-   "publicado": "2026-12-30T12:24-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
+    "WDO",
+    "DI"
    ],
    "tickers": []
   },
   {
-   "titulo": "Depois de despencar mais de 20% na véspera, Magalu é a segunda ação com maior alta no Ibovespa hoje",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ19feC1LeHVIYjJYOFlyeUVySm1HU2Vod2VYZURzM2pUdmR1cnFDX1NfRkdBSEVqd3VYTVViR0xMcTdmdXhoQW1UbzJ2ZnRLV2RJVHFUUWNlR25qQ3RUdnVVdllyVlVaemtUV29raXpkb0p2V2FOSzJtWWhaMTJwUjlXSDhUQzdFR3hKcThNblQtRVYwZy1BVjdzX3JwQ2tId0hvSjBOS0RSSkYydEdsQTc5OV9NcXJDa3Y5RERycXQyQWhjY0Y3MF9ZSl9CMlhXT3g4eVJ6OTJmNEQ3VEt5WDhyVFZGNWdCQXluddIB8gFBVV95cUxPSXQ4OWg5bDVIcThmdXNjOU5uTG1xNkxwRXpWd3AzY1F4MWcwMUl0WVJqMGV5R3F4SEFVdzQzN0JtVjMtLUEyM3BjTU9EbVduRjV3R3pCSDNkN28zQnU0cE40d2daazBncUZocVV3ZWhsUGJ3OHhIMzRyTHFMdDhsVEpZZ0NKMWw3TEM3dVp4YUI4dFcwU0gybzJDTnFuLVNENEY4LTZmUzJiUndzNURqWVpNcWJKQzBHNFF2eDUwOTZ0SC14WTduYjZiTTFFU2tSYmtPdzUzR0lva3RxbDlSR0s5WjJrSXROZENhYndldXlDQQ?oc=5",
-   "publicado": "2026-12-30T12:03-03:00",
+   "titulo": "As 10 ações que mais subiram e caíram na bolsa em 2026: Ultrapar lidera e Hapvida afunda",
+   "fonte": "Exame",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPak5hbG04Qnh5bzJveFJfLXpSc1ptRm96eFREbVVuR0V0UV9pQlFQaS1jaGNLWnFqU1hueGNmTHc2MlhsbEhQbnBQWEx3UFFjRzZLUW8wMUdkSzhJTlVWTEotMVNxal8yTzV5eWdwQlp5WmNCdEpYM2JTb2VNV3h4OE5XTkpIeEFVSXVJZF94UVNDSWJNTFFQZU1ISnNsZlN0dzg0b2tfbWpjV2RVckpLSHoxRzBJSlp2ZGFwOWFGVQ?oc=5",
+   "publicado": "2026-12-30T19:05-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
    "tickers": [
-    "MGLU3"
+    "HAPV3",
+    "UGPA3"
    ]
   },
   {
-   "titulo": "China retoma incentivos a veículos elétricos para estimular vendas",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/china-retoma-incentivos-a-veiculos-eletricos-para-estimular-vendas.shtml",
-   "publicado": "2026-12-30T11:39-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Tempo real: Ibovespa sobe no último pregão de 2026 de olho no Caged e na ata do Fed",
+   "titulo": "Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista",
    "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hd1dSdi1PdTJucWRuVVpLanJrYzBHN0hsalA5aUQyTVM0empOOXN4eVBmbi0yYXoxQ0gwaktlTjExeHFBQTJxc0MwVGdCaHhLVC1yenNQN2RmUkZrTGZxUHc0NWNzSU1KS0NpTFNPOS1fQQ?oc=5",
-   "publicado": "2026-12-30T11:14-03:00",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0JyX0dVbmQxa3JORzRhT2NhUVV4V3RHYldua3I1N0tpRkN1c3prcVBVTFBGT3JQYVZQeVRLdld4NUM0ODE3Y0RxbFFUZndpSFVlbXdIcEp5RGlCalF3TFZRVUlub2ZTNUNKY0d1ZTlmemVQVG1qQWZ5TGx3WDU1NnFfdnZKNW1KVXVMeW91d3p2Qm1NUzNtR2ZsRmhfNzhMVDBnc1g1VHM3eVo1bEhnSmtlbHFlTzAtRzFva25R?oc=5",
+   "publicado": "2026-12-30T19:01-03:00",
    "impacto": "alto",
    "ativos": [
     "WIN",
@@ -694,13 +212,118 @@
    "tickers": []
   },
   {
-   "titulo": "Gastos com IA devem fazer cinco big techs superar o restante do S&P 500",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/boom-da-ia-leva-cinco-big-techs-a-caminho-de-gastar-mais-que-todo-o-restante-do-sp-500-somado.shtml",
-   "publicado": "2026-12-30T11:05-03:00",
+   "titulo": "Ibovespa fecha em queda de 0,07% com cautela após ata do Fed, mas acumula alta de 4,33% em 2026",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOE9rZk9sczA5Z2J3MHR2T1RuOUtCeDdvYW1LVndpbHY1NU5fWjNZSFdLUVdoVUo1MlhCd3huQVhHelE3dEY0eExKTVZONFg3MTZ4R1d5bjJVd1JDWGNFQ3RDdU5KR1ZkZjBSWFVWbFg1c1FrQnF5MlVpMHp3akdNODBpLVN5Rmk4ZTVUc3ZWZVYyMllZRzJISXl0UUVxVGRNZFJMRlQwckpUV1NJb0xVTjRXRFl0bVE?oc=5",
+   "publicado": "2026-12-30T18:39-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa contraria rali de Natal e cai 5,74% em dezembro; o que esperar de janeiro?",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVndqSWxLLUdxekxSZmIwZElVVzZsNEVsN1MybUQzdHQ3ODZOLUVyVE5YNUdGUDhONW9qUHV5MWJDM1pQWlhRbk54cThVLXBqRlgxczY1V21YMmp0SzV6YzB6TXBnOFZaYmhCY3hjdHF3Rm40ajRrLWxsTW5rRVNLS3dSSHVDdThFY1ZMOTExMjFlTGVLVGE1S0NzM0JqdXJ1ckVHckJ5WmJWUDI1MGp5LVdXSGlDQ2tER21jSXkyV1B2Mml0OHJLcEY4UmJ4d3lSalHSAdcBQVVfeXFMTjZCdVZOZ0FzZU9RZ2k2c25MaGtJdk5panItQ0YzT0FmWG82SC01NGJYR3NfOXpwTkY1TTQzSlJURl9La0wxOVpOVXlLRUpRV2JKWWh3QV9hUnZGTDNLSk92WWpvQ19FWGlTeS1oUmhxSGxmQVhzRndacGdyZmxIYW16VGFXbld0aE1DMVplRmZ2dGhuSkNZcDhhcVhBbjh6cXFrRi1fcG9fa2xudmFmazctOGNER1ZocGRVdnM1a3hMd3o5NkVNNFlWbVp0NDVnZkY1RnpyV3M?oc=5",
+   "publicado": "2026-12-30T18:35-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa termina último pregão do ano estável e registra pior variação anual desde 2024",
+   "fonte": "Valor",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcVJfYlg1TjM2enBxeG00V3Y0M21Pa00zcUFBZGRPaHdlSEZhQzN2YWpFRmQ5VnhCblV2WU5MZVA3d1ptN1BQR3UwV0ZuNVRyTGFROTdDUTVJTVp1ak5taFJKZ25EWjdQZC1yTUdyeFJSaHg0c1ZVNFhjR1RqcTBlbmc2WE0wdkpINm03b3Q3UEJKTVh2VHZQMXlqNks5SFFyX25tYU5UVExNa2Q4UFVvOTl5VS1LZ3BIMlJmczIyd2Y5ck9iYXdEdkpmRy00SFR6T3lHa0Y5d2xQbVZIWkHSAewBQVVfeXFMT1lKTGRkT0NwNEZOTUczd0lIbWdPYWdSVUE5Z3pFVGFmaVlENkFXVG95aVZ3QllLSmt2MV9GRUtBd3RZdDBCXzlsS1JNcjhtSUNtZG5jZFNodjlsc2FVUjlqeHJqdFJPNFowR2tmNzgwMFYzTklPT0lmX1ZmTW8wMUtucXBqU3AwbzdpeXUyTUpLYkRER1ZmNmFIR3dZSWdKZjhwLTRqWW9odkt2UXhOYVJ6UUk5Vm9ScWFhY2VtbUxlck1IMTMwVk5xcVp5OEFUVF9WQkpGVFhoRTdrNnBFYTVtWW00Sk16UmdHVDk?oc=5",
+   "publicado": "2026-12-30T18:34-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar e Bolsa viveram dois anos em um. Qual cenário deve prevalecer em 2027?",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkdLMjRyMnVjeEJZVFpZVVFkM1NtcTlnYnpDTVVXdG15NG1uUm1CZUprZ3hQUTBFSG42WnR4bkFWMV95V3ptWE9xNmZvMFRxMWdHYjl4UVlwdFgzUXJid25OalNJbFJrNTdwT3JNc1BzM0dFLXF6NktQMlY2M0VFVzF2S2U3TVFnQUpUenB2VzJaZ1V6ZW9LNEREQ3U5LWlFM0Y4UmhBMG5TcUlodjBOVzc1RXVUVTY4WEo2Zk9xZw?oc=5",
+   "publicado": "2026-12-30T18:32-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "publicado": "2026-12-30T18:17-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
+   "publicado": "2026-12-30T18:02-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Maioria dos membros do Fed considera necessária a continuidade da alta de juros nos EUA em 2027",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/maioria-dos-membros-do-fed-considera-necessaria-a-continuidade-da-alta-de-juros-nos-eua-em-2027.shtml",
+   "publicado": "2026-12-30T17:40-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZ1Q09CYkVheko1Ykl5S0prWFZTT1o4UVBGdXZuR2J1N1l1Sjk3SGlicUhGVGN4NnE1Q1dKXzdHNEZZVk9RYzZnS2t3SEJKQndnSmxjc215M2lYTlluMWd4NDNKMG9ObGpDeHdEb0pkOW9qdHRRUTZ6VXpMR1BrR3RZQ055dFJqVzNGV2w0TWFSRlRCYXpLVzJrYnNMaWZxU04zZFJQZE5GRERBdmhCWFNHODFTQQ?oc=5",
+   "publicado": "2026-12-30T17:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa perde os 168 mil pontos e dólar supera R$ 5,70 após divulgação da ata do Fed",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmRaTDktQWJ2c2RyY0VXYUtKTHlrZ0FqTTVDb1hWaUF0aU5NZEk3cmY5Ukt4WlQ2T2p5WHFqTlU3dkNkcU5ubEZRaUZXNHRYMW9nZnFCendfTUt4S1ltdUJpbEFhSWM1VnFYV0l3VG9aUnVpNXRiM2praWJCUTNFeWxrVGJlUmN4OHVpOVNLVXh4TkFPOFJhMUxwZ1FNQ1Fwd3g4cFZybFZ5T2lOMjNyb3BIUlh1WW9CU2s3TDlLNlB0S2cxLXRIVGV0QmRSRDc50gHWAUFVX3lxTE5XbXRRQ2FSWTRoUmlmU0psbWhjRXNhUWdqQ19jLUh3MFF1azE0cnBpeXlXYndfbUlDTjYzQzdxblVtR19XeFNUY2twTkJScWIwd19LVmhoM3A1Tzk2d1JldEtjRkFnbFBhQzMweGxSRjAtbGpFbGpLM0pRd2p3UlhLUXJBejlGUkZvZVZocTJuNUs5aG9PZVJ1SlRfcHY5MFRYdHpvWDdRTE9CM21lbW15bWU4aFpSZFNHUUdLMEdLTkwtd3lqNllwWU1kNThyZTlTUGctVlE?oc=5",
+   "publicado": "2026-12-30T17:12-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WIN",
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "publicado": "2026-12-30T16:43-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
    ],
    "tickers": []
   }
