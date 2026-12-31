@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T17:11-03:00",
+ "atualizado_em": "2026-12-30T22:17-03:00",
  "fonte": "brapi.dev (atraso de ~30 min)",
  "itens": [
   {
@@ -13,25 +13,25 @@
   {
    "ticker": "PETR4",
    "nome": "Petrobras",
-   "preco": 41.72,
-   "var_pct": -0.93,
-   "hora": "2026-12-30T20:10:30.000Z",
+   "preco": 41.8,
+   "var_pct": -0.74,
+   "hora": "2026-12-30T21:00:00.000Z",
    "mcap": 577684238246.0
   },
   {
    "ticker": "VALE3",
    "nome": "Vale",
-   "preco": 54.6,
-   "var_pct": -0.44,
-   "hora": "2026-12-30T20:10:30.000Z",
+   "preco": 54.06,
+   "var_pct": -1.42,
+   "hora": "2026-12-30T21:00:00.000Z",
    "mcap": 218566682292.0
   },
   {
    "ticker": "ITUB4",
    "nome": "Itaú",
-   "preco": 39.38,
-   "var_pct": 0.15,
-   "hora": "2026-12-30T20:09:30.000Z",
+   "preco": 39.47,
+   "var_pct": 0.38,
+   "hora": "2026-12-30T21:00:00.000Z",
    "mcap": 461891494790.0
   },
   {
@@ -91,13 +91,13 @@
    "mcap": 52046933726.0
   }
  ],
- "mapa_em": "2026-12-30T17:11-03:00",
+ "mapa_em": "2026-12-30T22:17-03:00",
  "mapa": [
   {
    "ticker": "PETR4",
    "setor": "Petróleo e gás",
-   "preco": 41.72,
-   "var_pct": -0.93,
+   "preco": 41.8,
+   "var_pct": -0.74,
    "mcap": 577684238246.0
   },
   {
@@ -131,8 +131,8 @@
   {
    "ticker": "VALE3",
    "setor": "Mineração e siderurgia",
-   "preco": 54.6,
-   "var_pct": -0.44,
+   "preco": 54.06,
+   "var_pct": -1.42,
    "mcap": 218566682292.0
   },
   {
@@ -152,8 +152,8 @@
   {
    "ticker": "ITUB4",
    "setor": "Bancos e financeiro",
-   "preco": 39.38,
-   "var_pct": 0.15,
+   "preco": 39.47,
+   "var_pct": 0.38,
    "mcap": 461891494790.0
   },
   {
@@ -257,8 +257,8 @@
   {
    "ticker": "MGLU3",
    "setor": "Consumo e varejo",
-   "preco": 8.27,
-   "var_pct": 2.35,
+   "preco": 8.29,
+   "var_pct": 2.6,
    "mcap": 6267616093.0
   },
   {
