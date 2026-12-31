@@ -1,55 +1,238 @@
 {
- "mercado": {},
+ "mercado": {
+  "data": "2026-12-31",
+  "atualizado_em": "2026-12-31T14:12-03:00",
+  "dolar": {
+   "anterior": 5.7054,
+   "pontos": [
+    [
+     "11:45",
+     5.7164
+    ],
+    [
+     "11:50",
+     5.7164
+    ],
+    [
+     "12:55",
+     5.7164
+    ],
+    [
+     "12:59",
+     5.7164
+    ]
+   ]
+  },
+  "marcadores": [
+   {
+    "hora": "12:08",
+    "titulo": "Aéreas dos Estados Unidos pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+    "fonte": "Estadão",
+    "url": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "dolar30": null
+   },
+   {
+    "hora": "12:30",
+    "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
+    "fonte": "Estadão",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
+    "impacto": "alto",
+    "ativos": [
+     "WDO",
+     "DI"
+    ],
+    "tickers": [],
+    "dolar30": 0.0
+   },
+   {
+    "hora": "12:46",
+    "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+    "fonte": "Agência Brasil",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVjSzNBWmQtek4zcmhwRGdQZ0tVS1JRRFppaDA5enE1eHNaTVU0VGFkWElneDRSYUc4XzJuRzR1akNkUmotUWhjdThFQm94dWdtSFJxZ2RxdW9QR1JZbmM0bVByOXp1eVJLWkZUaUE3eDBrY2dBOFJKUkhHZ20zMFE5WmY5NGswc0xaN0ljNGEyVDBZYUtpQndBQy01cXNRSGpDSTBKMlVRSERsSElpQ3Y1ZEJOY2t6dFVieElSNmQ?oc=5",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "dolar30": null
+   },
+   {
+    "hora": "13:15",
+    "titulo": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "dolar30": null
+   },
+   {
+    "hora": "14:08",
+    "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
+    "fonte": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "impacto": "medio",
+    "ativos": [
+     "WDO"
+    ],
+    "tickers": [],
+    "dolar30": null
+   }
+  ]
+ },
  "hoje": [
   {
-   "titulo": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTNGNWdaRUVLRGNNQUFIYkJJR0NyUlU5WWdLUmgzS09ib2NaMXZwelUzdnFIZ0Z4V0w0cE1teWtfd3lBLWZrYkxJN3k4TUgzaUk1UTNoVGdmZzYyVEs3X0Q3ZkFsM1N0dm1zSERWSzdfenV2ak5TbkdqelVvdGUwT2pETGdpaG52ZFQxYlBOeWFtX3Jaa3pmWk5tbHJtcnFNekpISnN6ZWtPLWdXb09PZFhLMXN0OWdUWDhVRDMxSkhGR0VO?oc=5",
-   "publicado": "2026-12-31T06:30-03:00",
+   "titulo": "Aéreas dos Estados Unidos pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+   "publicado": "2026-12-31T12:08-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
+   "publicado": "2026-12-31T12:30-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+   "fonte": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVjSzNBWmQtek4zcmhwRGdQZ0tVS1JRRFppaDA5enE1eHNaTVU0VGFkWElneDRSYUc4XzJuRzR1akNkUmotUWhjdThFQm94dWdtSFJxZ2RxdW9QR1JZbmM0bVByOXp1eVJLWkZUaUE3eDBrY2dBOFJKUkhHZ20zMFE5WmY5NGswc0xaN0ljNGEyVDBZYUtpQndBQy01cXNRSGpDSTBKMlVRSERsSElpQ3Y1ZEJOY2t6dFVieElSNmQ?oc=5",
+   "publicado": "2026-12-31T12:46-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+   "publicado": "2026-12-31T13:15-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
-   "tickers": [
-    "B3SA3"
-   ]
+   "tickers": []
+  },
+  {
+   "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "publicado": "2026-12-31T14:08-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-31T07:31-03:00",
+ "atualizado_em": "2026-12-31T14:12-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
-  "Exame",
-  "Folha",
-  "InfoMoney",
-  "Money Times"
+  "Folha"
  ],
  "noticias": [
   {
-   "titulo": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
-   "fonte": "Money Times",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTNGNWdaRUVLRGNNQUFIYkJJR0NyUlU5WWdLUmgzS09ib2NaMXZwelUzdnFIZ0Z4V0w0cE1teWtfd3lBLWZrYkxJN3k4TUgzaUk1UTNoVGdmZzYyVEs3X0Q3ZkFsM1N0dm1zSERWSzdfenV2ak5TbkdqelVvdGUwT2pETGdpaG52ZFQxYlBOeWFtX3Jaa3pmWk5tbHJtcnFNekpISnN6ZWtPLWdXb09PZFhLMXN0OWdUWDhVRDMxSkhGR0VO?oc=5",
-   "publicado": "2026-12-31T06:30-03:00",
+   "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "publicado": "2026-12-31T14:08-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "publicado": "2026-12-31T14:03-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "publicado": "2026-12-31T13:52-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+   "publicado": "2026-12-31T13:15-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
    ],
-   "tickers": [
-    "B3SA3"
-   ]
+   "tickers": []
   },
   {
-   "titulo": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "publicado": "2026-12-31T05:40-03:00",
+   "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+   "fonte": "Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVjSzNBWmQtek4zcmhwRGdQZ0tVS1JRRFppaDA5enE1eHNaTVU0VGFkWElneDRSYUc4XzJuRzR1akNkUmotUWhjdThFQm94dWdtSFJxZ2RxdW9QR1JZbmM0bVByOXp1eVJLWkZUaUE3eDBrY2dBOFJKUkhHZ20zMFE5WmY5NGswc0xaN0ljNGEyVDBZYUtpQndBQy01cXNRSGpDSTBKMlVRSERsSElpQ3Y1ZEJOY2t6dFVieElSNmQ?oc=5",
+   "publicado": "2026-12-31T12:46-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
+   "publicado": "2026-12-31T12:30-03:00",
+   "impacto": "alto",
+   "ativos": [
+    "WDO",
+    "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Aéreas dos Estados Unidos pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+   "fonte": "Estadão",
+   "url": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+   "publicado": "2026-12-31T12:08-03:00",
+   "impacto": "medio",
+   "ativos": [
     "WDO"
    ],
    "tickers": []
