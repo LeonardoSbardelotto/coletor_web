@@ -1,7 +1,7 @@
 {
  "mercado": {
   "data": "2026-12-31",
-  "atualizado_em": "2026-12-31T14:12-03:00",
+  "atualizado_em": "2026-12-31T15:04-03:00",
   "dolar": {
    "anterior": 5.7054,
    "pontos": [
@@ -37,31 +37,6 @@
     "dolar30": null
    },
    {
-    "hora": "12:30",
-    "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
-    "fonte": "Estadão",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
-    "impacto": "alto",
-    "ativos": [
-     "WDO",
-     "DI"
-    ],
-    "tickers": [],
-    "dolar30": 0.0
-   },
-   {
-    "hora": "12:46",
-    "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-    "fonte": "Agência Brasil",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVjSzNBWmQtek4zcmhwRGdQZ0tVS1JRRFppaDA5enE1eHNaTVU0VGFkWElneDRSYUc4XzJuRzR1akNkUmotUWhjdThFQm94dWdtSFJxZ2RxdW9QR1JZbmM0bVByOXp1eVJLWkZUaUE3eDBrY2dBOFJKUkhHZ20zMFE5WmY5NGswc0xaN0ljNGEyVDBZYUtpQndBQy01cXNRSGpDSTBKMlVRSERsSElpQ3Y1ZEJOY2t6dFVieElSNmQ?oc=5",
-    "impacto": "medio",
-    "ativos": [
-     "WDO"
-    ],
-    "tickers": [],
-    "dolar30": null
-   },
-   {
     "hora": "13:15",
     "titulo": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
     "fonte": "CNBC",
@@ -84,6 +59,18 @@
     ],
     "tickers": [],
     "dolar30": null
+   },
+   {
+    "hora": "14:17",
+    "titulo": "Quanto vale para Lula a cabeça de Marina Silva?",
+    "fonte": "Folha",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+    "impacto": "medio",
+    "ativos": [
+     "WIN"
+    ],
+    "tickers": [],
+    "dolar30": null
    }
   ]
  },
@@ -93,29 +80,6 @@
    "fonte": "Estadão",
    "url": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
    "publicado": "2026-12-31T12:08-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
-   "publicado": "2026-12-31T12:30-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-   "fonte": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVjSzNBWmQtek4zcmhwRGdQZ0tVS1JRRFppaDA5enE1eHNaTVU0VGFkWElneDRSYUc4XzJuRzR1akNkUmotUWhjdThFQm94dWdtSFJxZ2RxdW9QR1JZbmM0bVByOXp1eVJLWkZUaUE3eDBrY2dBOFJKUkhHZ20zMFE5WmY5NGswc0xaN0ljNGEyVDBZYUtpQndBQy01cXNRSGpDSTBKMlVRSERsSElpQ3Y1ZEJOY2t6dFVieElSNmQ?oc=5",
-   "publicado": "2026-12-31T12:46-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -143,10 +107,21 @@
     "WDO"
    ],
    "tickers": []
+  },
+  {
+   "titulo": "Quanto vale para Lula a cabeça de Marina Silva?",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+   "publicado": "2026-12-31T14:17-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-31T14:12-03:00",
+ "atualizado_em": "2026-12-31T15:04-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -157,6 +132,17 @@
   "Folha"
  ],
  "noticias": [
+  {
+   "titulo": "Quanto vale para Lula a cabeça de Marina Silva?",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+   "publicado": "2026-12-31T14:17-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": []
+  },
   {
    "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
    "fonte": "CNBC",
@@ -200,29 +186,6 @@
    "impacto": "medio",
    "ativos": [
     "WIN"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-   "fonte": "Agência Brasil",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjVjSzNBWmQtek4zcmhwRGdQZ0tVS1JRRFppaDA5enE1eHNaTVU0VGFkWElneDRSYUc4XzJuRzR1akNkUmotUWhjdThFQm94dWdtSFJxZ2RxdW9QR1JZbmM0bVByOXp1eVJLWkZUaUE3eDBrY2dBOFJKUkhHZ20zMFE5WmY5NGswc0xaN0ljNGEyVDBZYUtpQndBQy01cXNRSGpDSTBKMlVRSERsSElpQ3Y1ZEJOY2t6dFVieElSNmQ?oc=5",
-   "publicado": "2026-12-31T12:46-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOC1YaXB5Z1h3aUZrWU5zTUdQbWRPRXQtWXZnRXkyYkZRWTkzTFAwSGprUFpIREd5NndFZ3pEUlV0NW5ScG9XamZyVmNseVBGUndINjZDcGVyVjh6RHluMTlxNzB1aE1fY3d1NnVwNkd1N3laWEc3WVFBTzR5QlJ0eUtaZjRXQnFndFdWWXowR21WM0ZGTG45UWFfYVAtVnU1a29Bdy10OF9nZ2owYnFuSGc4THpKZEJ5eUZSWmk1d0NNT19wajd3c0hkcGYwRUVkUkZ4SHI0cW8zVW8wQnFqTENFOXA?oc=5",
-   "publicado": "2026-12-31T12:30-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
    ],
    "tickers": []
   },
