@@ -2,24 +2,21 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Ibovespa sobe na contramão de Wall Street; Magalu despenca quase 20% e dólar cai a R$ 5,68",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2VUV1hxblFpSUo5T3Z5WFJ1VVJUVFk1S08wLUZZNHZIVVRTLVFlSUtNYUF4d3RnNFNxckpUY3RyRjhmbFFjR0p3aFpGb19PSGdwWW5UcC04dFBpSEtYUE4xM1pkWVAyRXlpVEZ5bC1oeE9mdE5xdDllQ3NyUk10ZjcyY3ZaV05GbkdySXBTN0JkTTRwR19ZY2xBTFhfWThqUkcwZmM5VndxcVJjSkRja3VSVjYweXAxWF9MTTVCb05BbTU4eXRvejNLQkhTUnFJamdxdzNWZWhLUkxXOGN3TlIyQUthdDkxbDNZ?oc=5",
-   "publicado": "2026-12-31T17:41-03:00",
-   "impacto": "alto",
+   "titulo": "Ibovespa caminha para fechar ano turbulento no verde, mas desafios de hoje pavimentam estrada para 2027",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHdNS3k2QllBVS1RRzFZMnlSVkc1TW1YczFNMU1zYmdFdUl0TjJsNkJVOXBOM1dEa0RFNVpwOUVkSG9UaUVaMVU5V05iZlloWThpb0E3S3NPUmo0eTktYWVMbjUzZWxVVnNtOW9PTGVfMDRIUFBKUk52aEI4cFY5S0ZkemRTcmcwMWxscEY0eGcxaDk4ZWFNZlNkOHNWOGx2bi0tSVo0dHRxcU5OWld2QVE4MW94M0FYMEdZMG1FZVpHaEVnUGZHUTFqVlNKVXg2bmRBMDA1cmUyV0hGYUl4Z2lUMVdCd01WcFRB?oc=5",
+   "publicado": "2026-12-31T18:42-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO"
+    "WIN"
    ],
-   "tickers": [
-    "MGLU3"
-   ]
+   "tickers": []
   },
   {
    "titulo": "Trump hikes Canada auto tariffs to 35%",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-   "publicado": "2026-12-31T19:06-03:00",
+   "publicado": "2026-12-31T20:22-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -28,12 +25,13 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2026-12-31T19:40-03:00",
+ "atualizado_em": "2026-12-31T20:32-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
+  "CNN Brasil",
   "Estadão",
   "Folha"
  ],
@@ -42,7 +40,7 @@
    "titulo": "Trump hikes Canada auto tariffs to 35%",
    "fonte": "CNBC",
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-   "publicado": "2026-12-31T19:06-03:00",
+   "publicado": "2026-12-31T20:22-03:00",
    "impacto": "medio",
    "ativos": [
     "WDO"
@@ -50,28 +48,13 @@
    "tickers": []
   },
   {
-   "titulo": "Ibovespa sobe na contramão de Wall Street; Magalu despenca quase 20% e dólar cai a R$ 5,68",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2VUV1hxblFpSUo5T3Z5WFJ1VVJUVFk1S08wLUZZNHZIVVRTLVFlSUtNYUF4d3RnNFNxckpUY3RyRjhmbFFjR0p3aFpGb19PSGdwWW5UcC04dFBpSEtYUE4xM1pkWVAyRXlpVEZ5bC1oeE9mdE5xdDllQ3NyUk10ZjcyY3ZaV05GbkdySXBTN0JkTTRwR19ZY2xBTFhfWThqUkcwZmM5VndxcVJjSkRja3VSVjYweXAxWF9MTTVCb05BbTU4eXRvejNLQkhTUnFJamdxdzNWZWhLUkxXOGN3TlIyQUthdDkxbDNZ?oc=5",
-   "publicado": "2026-12-31T17:41-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": [
-    "MGLU3"
-   ]
-  },
-  {
-   "titulo": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "publicado": "2026-12-31T17:07-03:00",
+   "titulo": "Ibovespa caminha para fechar ano turbulento no verde, mas desafios de hoje pavimentam estrada para 2027",
+   "fonte": "CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHdNS3k2QllBVS1RRzFZMnlSVkc1TW1YczFNMU1zYmdFdUl0TjJsNkJVOXBOM1dEa0RFNVpwOUVkSG9UaUVaMVU5V05iZlloWThpb0E3S3NPUmo0eTktYWVMbjUzZWxVVnNtOW9PTGVfMDRIUFBKUk52aEI4cFY5S0ZkemRTcmcwMWxscEY0eGcxaDk4ZWFNZlNkOHNWOGx2bi0tSVo0dHRxcU5OWld2QVE4MW94M0FYMEdZMG1FZVpHaEVnUGZHUTFqVlNKVXg2bmRBMDA1cmUyV0hGYUl4Z2lUMVdCd01WcFRB?oc=5",
+   "publicado": "2026-12-31T18:42-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO"
+    "WIN"
    ],
    "tickers": []
   }
