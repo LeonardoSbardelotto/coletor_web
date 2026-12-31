@@ -1,63 +1,58 @@
 {
  "mercado": {},
- "hoje": [],
+ "hoje": [
+  {
+   "titulo": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTNGNWdaRUVLRGNNQUFIYkJJR0NyUlU5WWdLUmgzS09ib2NaMXZwelUzdnFIZ0Z4V0w0cE1teWtfd3lBLWZrYkxJN3k4TUgzaUk1UTNoVGdmZzYyVEs3X0Q3ZkFsM1N0dm1zSERWSzdfenV2ak5TbkdqelVvdGUwT2pETGdpaG52ZFQxYlBOeWFtX3Jaa3pmWk5tbHJtcnFNekpISnN6ZWtPLWdXb09PZFhLMXN0OWdUWDhVRDMxSkhGR0VO?oc=5",
+   "publicado": "2026-12-31T06:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "B3SA3"
+   ]
+  }
+ ],
  "enviadas": [],
- "atualizado_em": "2026-12-31T00:42-03:00",
+ "atualizado_em": "2026-12-31T07:31-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha"
+  "Exame",
+  "Folha",
+  "InfoMoney",
+  "Money Times"
  ],
  "noticias": [
   {
-   "titulo": "China's factory activity contracts for a third straight month",
+   "titulo": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
+   "fonte": "Money Times",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTNGNWdaRUVLRGNNQUFIYkJJR0NyUlU5WWdLUmgzS09ib2NaMXZwelUzdnFIZ0Z4V0w0cE1teWtfd3lBLWZrYkxJN3k4TUgzaUk1UTNoVGdmZzYyVEs3X0Q3ZkFsM1N0dm1zSERWSzdfenV2ak5TbkdqelVvdGUwT2pETGdpaG52ZFQxYlBOeWFtX3Jaa3pmWk5tbHJtcnFNekpISnN6ZWtPLWdXb09PZFhLMXN0OWdUWDhVRDMxSkhGR0VO?oc=5",
+   "publicado": "2026-12-31T06:30-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
+   ],
+   "tickers": [
+    "B3SA3"
+   ]
+  },
+  {
+   "titulo": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "publicado": "2026-12-30T23:42-03:00",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "publicado": "2026-12-31T05:40-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN",
     "WDO"
    ],
    "tickers": []
-  },
-  {
-   "titulo": "Companhias aéreas devem ter margem apertada em 2027 com pressão de combustível e dólar",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/companhias-aereas-devem-ter-margem-apertada-em-2027-com-pressao-de-combustivel-e-dolar.shtml",
-   "publicado": "2026-12-30T23:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Da inflação ao desemprego: as principais preocupações na América Latina antes de 2027",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/internacional/da-inflacao-ao-desemprego-as-principais-preocupacoes-na-america-latina-antes-de-2027/",
-   "publicado": "2026-12-30T22:55-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "De BB a WEG: Jefferies recomenda 20 ações para investir na América Latina em 2027",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/mercados/de-bb-a-weg-jefferies-recomenda-20-acoes-para-investir-na-america-latina-em-2027/",
-   "publicado": "2026-12-30T22:36-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "WEGE3"
-   ]
   }
  ]
 }
