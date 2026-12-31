@@ -1,66 +1,8 @@
 {
  "mercado": {},
- "hoje": [
-  {
-   "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-   "publicado": "2026-12-30T21:22-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026?",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcGVNaEUzOGdLOXJQWDdyVHpyUWdSNUFYaXd2NlVwUGE4YjJnOU4xUjk3empUR1Vac3M2Tk5oZnU5THFUem1NTEsxaXZKaDRXLUg1a005TzBEbmgxS2V1ZG45WV9nSlJjS1hoNkxrSlFFclhEM2pBSzFEZmlWYjRwRXRzZXk2VkZTOURKZGF0YkczX2Q2VlEzNkRZdGM4QTctN0l6bzdMQ3A5c09NVzNwMEQ3eGUya215ZElmSExueHg2ZEVRRTFaVkxaUzhXd1hrMTNlSXN2WDlhLWxrTzg4R2ZZdw?oc=5",
-   "publicado": "2026-12-30T22:12-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "De BB a WEG: Jefferies recomenda 20 ações para investir na América Latina em 2027",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/mercados/de-bb-a-weg-jefferies-recomenda-20-acoes-para-investir-na-america-latina-em-2027/",
-   "publicado": "2026-12-30T22:36-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN"
-   ],
-   "tickers": [
-    "WEGE3"
-   ]
-  },
-  {
-   "titulo": "Da inflação ao desemprego: as principais preocupações na América Latina antes de 2027",
-   "fonte": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com.br/internacional/da-inflacao-ao-desemprego-as-principais-preocupacoes-na-america-latina-antes-de-2027/",
-   "publicado": "2026-12-30T22:55-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Companhias aéreas devem ter margem apertada em 2027 com pressão de combustível e dólar",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/companhias-aereas-devem-ter-margem-apertada-em-2027-com-pressao-de-combustivel-e-dolar.shtml",
-   "publicado": "2026-12-30T23:00-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  }
- ],
+ "hoje": [],
  "enviadas": [],
- "atualizado_em": "2026-12-30T23:59-03:00",
+ "atualizado_em": "2026-12-31T00:42-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -116,28 +58,6 @@
    "tickers": [
     "WEGE3"
    ]
-  },
-  {
-   "titulo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026?",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcGVNaEUzOGdLOXJQWDdyVHpyUWdSNUFYaXd2NlVwUGE4YjJnOU4xUjk3empUR1Vac3M2Tk5oZnU5THFUem1NTEsxaXZKaDRXLUg1a005TzBEbmgxS2V1ZG45WV9nSlJjS1hoNkxrSlFFclhEM2pBSzFEZmlWYjRwRXRzZXk2VkZTOURKZGF0YkczX2Q2VlEzNkRZdGM4QTctN0l6bzdMQ3A5c09NVzNwMEQ3eGUya215ZElmSExueHg2ZEVRRTFaVkxaUzhXd1hrMTNlSXN2WDlhLWxrTzg4R2ZZdw?oc=5",
-   "publicado": "2026-12-30T22:12-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-   "fonte": "Agência Brasil",
-   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-   "publicado": "2026-12-30T21:22-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WDO"
-   ],
-   "tickers": []
   }
  ]
 }
