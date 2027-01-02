@@ -2,23 +2,10 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/jose-marcio-camargo/sem-reformas-estruturais-estamos-caminhando-para-a-recessao-a-inflacao-ou-ambas/",
-   "publicado": "2027-01-01T22:00-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
    "titulo": "A ilusão da proteção cambial: como investir em dólar para salvar o patrimônio da inflação",
    "fonte": "Estadão",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTDFIeXJuNjl2aDYyc3pnYmpFaTFVVE5CT2NQNGZrUU9DSFdfWlhxUzZ2MUFHWS1wWmVNNFFfOWtrRmNSaXRUMFFKcnE2Nlh2XzlXekljby0zNVVJc3lRZHR0RUNfM2JYQUZlSmRlVHBlZi1Wd2xSU1duRXRPdFVHeERGN1VEUl9penhidU1wQldTSUY2VGJUci1lOFBYMTNZZ3d6dzFPMXBWdkItTC1jNTVla3hTV29BU0RtcnZ6NEh1TTVkOGFGdUJFQ3B2c0tCSEJrUjVndnNfbGhzazRPanQzZzYtbHRKc2dybTM3b1VTUQ?oc=5",
-   "publicado": "2027-01-01T22:25-03:00",
+   "publicado": "2027-01-02T00:25-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
@@ -28,26 +15,47 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2027-01-01T22:30-03:00",
+ "atualizado_em": "2027-01-02T00:29-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
   "Bloomberg Línea",
   "CNBC",
   "Estadão",
-  "Folha",
-  "InfoMoney"
+  "Folha"
  ],
  "noticias": [
   {
    "titulo": "A ilusão da proteção cambial: como investir em dólar para salvar o patrimônio da inflação",
    "fonte": "Estadão",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTDFIeXJuNjl2aDYyc3pnYmpFaTFVVE5CT2NQNGZrUU9DSFdfWlhxUzZ2MUFHWS1wWmVNNFFfOWtrRmNSaXRUMFFKcnE2Nlh2XzlXekljby0zNVVJc3lRZHR0RUNfM2JYQUZlSmRlVHBlZi1Wd2xSU1duRXRPdFVHeERGN1VEUl9penhidU1wQldTSUY2VGJUci1lOFBYMTNZZ3d6dzFPMXBWdkItTC1jNTVla3hTV29BU0RtcnZ6NEh1TTVkOGFGdUJFQ3B2c0tCSEJrUjVndnNfbGhzazRPanQzZzYtbHRKc2dybTM3b1VTUQ?oc=5",
-   "publicado": "2027-01-01T22:25-03:00",
+   "publicado": "2027-01-02T00:25-03:00",
    "impacto": "alto",
    "ativos": [
     "WDO",
     "DI"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Economistas propõem rever reservas internacionais e dizem que câmbio virou 'bet de luxo'",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/economistas-propoem-rever-reservas-internacionais-e-dizem-que-cambio-virou-bet-de-luxo.shtml",
+   "publicado": "2027-01-01T23:00-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WDO"
+   ],
+   "tickers": []
+  },
+  {
+   "titulo": "Ibovespa contraria rali de Natal e cai 5,74% em dezembro; o que esperar de janeiro?",
+   "fonte": "Estadão",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbXQ4R3JSRFVhOXNZZmFWcFpYcnRobm1VeHhMcHRyRHEzY25xRXc4NmhBSnBNVTl0U0k1cmozejVRdEp3aEpoWVVIOFI3ZDBDQ0xTNFZDRlhHdzE2VXRBX1h5WlYyVkpIWVAtbXV6TGVsWU9DdkhVeGdJR3RyaXFmRHlhMThMNEY4Qnh4Q01RS2kzaE5fMUpTUWliOWdZMG9vSVprbjNMVUZEamFuNzFoZXNTR3lwbUtYbXVCUFVsSFJ1Q1RwZkNrRGVxdktkTlRCNEh6WnFIZFA5TzNq?oc=5",
+   "publicado": "2027-01-01T22:50-03:00",
+   "impacto": "medio",
+   "ativos": [
+    "WIN"
    ],
    "tickers": []
   },
