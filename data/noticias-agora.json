@@ -2,20 +2,19 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "A ilusão da proteção cambial: como investir em dólar para salvar o patrimônio da inflação",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTDFIeXJuNjl2aDYyc3pnYmpFaTFVVE5CT2NQNGZrUU9DSFdfWlhxUzZ2MUFHWS1wWmVNNFFfOWtrRmNSaXRUMFFKcnE2Nlh2XzlXekljby0zNVVJc3lRZHR0RUNfM2JYQUZlSmRlVHBlZi1Wd2xSU1duRXRPdFVHeERGN1VEUl9penhidU1wQldTSUY2VGJUci1lOFBYMTNZZ3d6dzFPMXBWdkItTC1jNTVla3hTV29BU0RtcnZ6NEh1TTVkOGFGdUJFQ3B2c0tCSEJrUjVndnNfbGhzazRPanQzZzYtbHRKc2dybTM3b1VTUQ?oc=5",
-   "publicado": "2027-01-02T00:25-03:00",
-   "impacto": "alto",
+   "titulo": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "publicado": "2027-01-02T10:24-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WDO",
-    "DI"
+    "WIN"
    ],
    "tickers": []
   }
  ],
  "enviadas": [],
- "atualizado_em": "2027-01-02T00:29-03:00",
+ "atualizado_em": "2027-01-02T12:42-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -26,49 +25,37 @@
  ],
  "noticias": [
   {
-   "titulo": "A ilusão da proteção cambial: como investir em dólar para salvar o patrimônio da inflação",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTDFIeXJuNjl2aDYyc3pnYmpFaTFVVE5CT2NQNGZrUU9DSFdfWlhxUzZ2MUFHWS1wWmVNNFFfOWtrRmNSaXRUMFFKcnE2Nlh2XzlXekljby0zNVVJc3lRZHR0RUNfM2JYQUZlSmRlVHBlZi1Wd2xSU1duRXRPdFVHeERGN1VEUl9penhidU1wQldTSUY2VGJUci1lOFBYMTNZZ3d6dzFPMXBWdkItTC1jNTVla3hTV29BU0RtcnZ6NEh1TTVkOGFGdUJFQ3B2c0tCSEJrUjVndnNfbGhzazRPanQzZzYtbHRKc2dybTM3b1VTUQ?oc=5",
-   "publicado": "2027-01-02T00:25-03:00",
-   "impacto": "alto",
-   "ativos": [
-    "WDO",
-    "DI"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Economistas propõem rever reservas internacionais e dizem que câmbio virou 'bet de luxo'",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/economistas-propoem-rever-reservas-internacionais-e-dizem-que-cambio-virou-bet-de-luxo.shtml",
-   "publicado": "2027-01-01T23:00-03:00",
+   "titulo": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "publicado": "2027-01-02T12:38-03:00",
    "impacto": "medio",
    "ativos": [
+    "WIN",
     "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Ibovespa contraria rali de Natal e cai 5,74% em dezembro; o que esperar de janeiro?",
-   "fonte": "Estadão",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbXQ4R3JSRFVhOXNZZmFWcFpYcnRobm1VeHhMcHRyRHEzY25xRXc4NmhBSnBNVTl0U0k1cmozejVRdEp3aEpoWVVIOFI3ZDBDQ0xTNFZDRlhHdzE2VXRBX1h5WlYyVkpIWVAtbXV6TGVsWU9DdkhVeGdJR3RyaXFmRHlhMThMNEY4Qnh4Q01RS2kzaE5fMUpTUWliOWdZMG9vSVprbjNMVUZEamFuNzFoZXNTR3lwbUtYbXVCUFVsSFJ1Q1RwZkNrRGVxdktkTlRCNEh6WnFIZFA5TzNq?oc=5",
-   "publicado": "2027-01-01T22:50-03:00",
+   "titulo": "Marcas ocidentais perdem espaço na China com avanço de rivais locais e economia fraca",
+   "fonte": "Folha",
+   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/marcas-ocidentais-perdem-espaco-na-china-com-avanco-de-rivais-locais-e-economia-fraca.shtml",
+   "publicado": "2027-01-02T12:27-03:00",
    "impacto": "medio",
    "ativos": [
-    "WIN"
+    "WIN",
+    "WDO"
    ],
    "tickers": []
   },
   {
-   "titulo": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas",
-   "fonte": "Estadão",
-   "url": "https://www.estadao.com.br/economia/jose-marcio-camargo/sem-reformas-estruturais-estamos-caminhando-para-a-recessao-a-inflacao-ou-ambas/",
-   "publicado": "2027-01-01T22:00-03:00",
-   "impacto": "alto",
+   "titulo": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "publicado": "2027-01-02T10:24-03:00",
+   "impacto": "medio",
    "ativos": [
-    "WIN",
-    "WDO",
-    "DI"
+    "WIN"
    ],
    "tickers": []
   }
