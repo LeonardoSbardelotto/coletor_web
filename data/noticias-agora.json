@@ -2,10 +2,10 @@
  "mercado": {},
  "hoje": [
   {
-   "titulo": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "titulo": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
-   "publicado": "2027-01-02T10:24-03:00",
+   "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+   "publicado": "2027-01-02T14:28-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
@@ -14,7 +14,7 @@
   }
  ],
  "enviadas": [],
- "atualizado_em": "2027-01-02T12:42-03:00",
+ "atualizado_em": "2027-01-02T17:18-03:00",
  "janela_horas": 3,
  "fontes_ok": [
   "Agência Brasil",
@@ -25,34 +25,10 @@
  ],
  "noticias": [
   {
-   "titulo": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "titulo": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
    "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
-   "publicado": "2027-01-02T12:38-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Marcas ocidentais perdem espaço na China com avanço de rivais locais e economia fraca",
-   "fonte": "Folha",
-   "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/marcas-ocidentais-perdem-espaco-na-china-com-avanco-de-rivais-locais-e-economia-fraca.shtml",
-   "publicado": "2027-01-02T12:27-03:00",
-   "impacto": "medio",
-   "ativos": [
-    "WIN",
-    "WDO"
-   ],
-   "tickers": []
-  },
-  {
-   "titulo": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
-   "fonte": "CNBC",
-   "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
-   "publicado": "2027-01-02T10:24-03:00",
+   "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+   "publicado": "2027-01-02T14:28-03:00",
    "impacto": "medio",
    "ativos": [
     "WIN"
